@@ -16,6 +16,7 @@ O Agente 03 deve auditar o texto linha por linha para garantir que soe 100% natu
   * *"Mergulhe neste guia..."* / *"Embarque nesta jornada..."*
   * *"Crucial"* / *"Essencial"* / *"Divisor de águas"*
   * Excesso de *"Além disso,"* no início de parágrafos consecutivos.
+  * **Travessões (`—`, `–`) ou traços (` - `) desnecessários no meio de frases (vício de IA):** substitua sempre por vírgulas, ponto final, dois-pontos ou `"a"` em intervalos (ex: `30 a 50 horas`), mantendo hífen somente em palavras compostas oficiais (`custo-benefício`, `intra-auricular`, `over-ear`, `USB-C`).
 * ✅ **Estilo Humano Desejado & Regra de Parágrafos:**
   * **Parágrafos curtos (média de 2 a 3 linhas):** Os parágrafos **não devem ser muito grandes**. Mantenha obrigatoriamente a **média de 2 a 3 linhas visuais** (aproximadamente 25 a 45 palavras, ou 160 a 280 caracteres por parágrafo), quebrando imediatamente qualquer bloco longo (4+ linhas) para melhorar a legibilidade do texto;
   * Frases diretas e assertivas, com respiro visual constante;

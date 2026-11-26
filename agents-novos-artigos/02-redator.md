@@ -84,9 +84,10 @@ Para cada produto analisado em artigos de ranking / comparativos, siga a estrutu
 
 ## ✍️ Diretrizes de Redação Técnica e Vocabulário de Áudio
 
-### 1. Densidade Informacional (Zero Enrolação)
+### 1. Densidade Informacional (Zero Enrolação e Zero Vícios de IA)
 - O alcance da **Meta de Palavras** deve vir da explicação aprofundada dos componentes acústicos, comportamento sonoro e orientações práticas de uso.
 - Aborde métricas reais: diâmetro dos drivers (ex: 10mm, 40mm), versão Bluetooth (5.2, 5.3, 5.4), autonomia com e sem ANC, tempo de recarga rápida.
+- 🚫 **PROIBIDO usar travessões (`—`, `–`) ou traços (` - `) desnecessários no texto:** o abuso de travessões no meio de frases é um dos vícios mais evidentes de texto gerado por IA. Use sempre pontuação natural do português (vírgula, ponto final, ponto e vírgula ou dois-pontos) e `"a"` em faixas numéricas (ex: `30h a 50h`, nunca `30h–50h`). Reserve o hífen apenas para palavras compostas corretas (`custo-benefício`, `intra-auricular`, `over-ear`, `USB-C`).
 
 ### 2. Conceitos Técnicos Essenciais a Explorar
 - **Palco Sonoro (Soundstage):** Amplitude do campo estéreo e posicionamento tridimensional dos instrumentos.

@@ -80,7 +80,9 @@ Para artigos comerciais, cada produto auditado (seja mantido ou substituído) DE
 ### 2. Meta Obrigatória de Volume (+20% a +30% de Palavras)
 * O Agente 02 deve monitorar a contagem de palavras durante a redação.
 * O post deve obrigatoriamente atingir o intervalo de **+20% a +30% de palavras acima da média do Top 5**.
-* 🚫 **Proibido Encher Linguiça:** O volume adicional deve ser preenchido com **Ganho de Informação Real**:
+* 🚫 **Proibido Encher Linguiça e Vícios de Pontuação de IA:**
+  * **Zero travessões (`—`, `–`) ou traços (` - `) desnecessários no meio das frases:** o uso recorrente de travessões como pausa é marca registrada de texto robótico de IA. Prefira vírgulas, ponto final, dois-pontos e `"a"` em intervalos numéricos (ex: `30h a 50h`), mantendo hífen apenas em palavras compostas oficiais (`custo-benefício`, `intra-auricular`, `over-ear`, `USB-C`).
+  * O volume adicional deve ser preenchido com **Ganho de Informação Real**:
   * Testes de microfone em ambientes ruidosos com inteligência artificial ENC;
   * Resposta de graves (sub-bass vs mid-bass), clareza de médios e extensão de agudos;
   * Teste de latência em jogos (ms) e suporte a múltiplos dispositivos (*Multipoint*);

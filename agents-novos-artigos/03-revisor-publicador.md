@@ -32,6 +32,7 @@ Audite o rascunho e remova imediatamente vícios de linguagem típicos de grande
 - *"Sem mais delongas..."*
 - *"Seja você um audiófilo experiente ou um usuário comum..."*
 - *"Uma tapeçaria de sons..."*
+- **Travessões (`—`, `–`) e traços (` - `) desnecessários no meio de frases:** vício clássico de IA! Elimine 100% dos travessões ou traços soltos no corpo do texto, substituindo por vírgulas, ponto final, ponto e vírgula, dois-pontos ou `"a"` em intervalos (ex: `40 a 50 horas`). Mantenha o hífen apenas em palavras compostas oficiais (`custo-benefício`, `intra-auricular`, `over-ear`, `USB-C`).
 
 ✅ **PADRÃO DE ESCRITA HUMANIZADA E ESCANEÁVEL:**
 - **Parágrafos curtos (média de 2 a 3 linhas):** Os parágrafos **não devem ser muito grandes**. Mantenha obrigatoriamente a **média de 2 a 3 linhas visuais** (aproximadamente 25 a 45 palavras, ou 160 a 280 caracteres por parágrafo) para melhorar a legibilidade e o conforto de leitura. Se um parágrafo atingir 4 linhas ou mais, divida-o imediatamente em ideias menores.
