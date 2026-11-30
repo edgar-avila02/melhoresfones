@@ -474,7 +474,7 @@ Para quem busca um fone sem fio compacto gastando menos de R$ 200, essa é uma d
   <a href="/jbl-wave-buds-2/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
-**Veredito do Duelo 4:** para chamadas, reuniões no PC e máxima economia com Bluetooth 6.0, o **QCY MeloBuds N20** entrega mais funções. Para academia, ergonomia sem haste e graves cheios com IP54, o **JBL Wave Buds 2** é mais versátil.
+**Veredito do Duelo 4:** para chamadas, reuniões no PC e máxima economia com Bluetooth 6.0, o **QCY MeloBuds N20** entrega mais funções. Para academia, ergonomia sem haste e graves cheios com IP54, o **JBL Wave Buds 2** é mais versátil. Para conhecer todos os detalhes, limitações do estojo aberto e diferenças frente à primeira geração, veja nossa análise se o [fone JBL Wave Buds é bom](/fone-jbl-wave-buds-e-bom/).
 
 ---
 
@@ -507,7 +507,7 @@ Para tomar uma decisão sem arrependimento em menos de um minuto, encaixe o seu 
 * **Quer o máximo de recursos gastando até R$ 300:** ANC forte (43 a 56 dB), LDAC, modo gamer de baixa latência e cabo P2 nos headphones.
 * **Prefere assinatura sonora mais versátil:** graves presentes sem esconder vozes, pratos e instrumentos acústicos.
 * **Usa celular Android:** aproveita o codec LDAC de alta resolução disponível em modelos como MeloBuds Pro, N60 e H3S.
-* **Precisa de silêncio no ônibus, metrô ou escritório aberto** sem investir R$ 600+ em um headphone de marca americana.
+* **Precisa de silêncio no ônibus, metrô ou escritório aberto** sem investir R$ 600+ em um headphone de marca americana. Se quiser comparar o campeão de custo-benefício over-ear da marca contra outro destaque de fidelidade sonora, confira também o duelo [QCY H3 vs Edifier W820NB](/qcy-h3-vs-edifier-w820nb/).
 
 ### Escolha um fone JBL se você:
 * **Ama graves fortes e quentes (*Pure Bass*):** música pop, eletrônica, funk, rap e treinos pesados na academia.

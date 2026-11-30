@@ -70,7 +70,7 @@ Se você usa Android e faz questão de áudio sem fio de altíssima taxa de bits
 ### 4. Conectividade, latência e uso no computador
 O QCY H3 atualizado adota **Bluetooth 5.4** (e o H3S já utiliza **Bluetooth 6.0**), contra **Bluetooth 5.2** no H4. Isso significa pareamento mais rápido e sinal mais firme em escritórios lotados de redes Wi-Fi.
 
-Todos eles contam com **conexão multiponto** (ficam pareados no celular e no computador ao mesmo tempo) e entrada P2 para jogar sem atraso. Se quiser configurar o áudio e o microfone sem erro no Windows ou Mac, [veja o guia completo](/conectar-fone-qcy-no-pc/) de como conectar fone QCY no PC.
+Todos eles contam com **conexão multiponto** (ficam pareados no celular e no computador ao mesmo tempo) e entrada P2 para jogar sem atraso. Se quiser configurar o áudio e o microfone sem erro no Windows ou Mac, [veja o guia completo](/conectar-fone-qcy-no-pc/) de como conectar fone QCY no PC. Para uma visão isolada de cada detalhe do modelo com foco em som e conforto, confira também nosso [QCY H4 review](/qcy-h4-review/) e o comparativo entre gerações anteriores em [QCY H2 vs H3](/qcy-h2-vs-h3/).
 
 ---
 
@@ -233,7 +233,7 @@ Em bateria com ANC ligado (60h vs 35h) e no gesto tátil na concha para modo tra
 Sim. Ambos os modelos possuem entrada auxiliar de 3,5 mm (P2), permitindo conectar diretamente no computador, celular com adaptador ou controle de videogame sem gastar bateria nem sofrer atraso de áudio.
 
 ### Vale mais a pena um headphone QCY ou um JBL na mesma faixa?
-A QCY entrega mais tecnologia embarcada (como ANC e LDAC) cobrando menos, enquanto a JBL oferece assistência técnica tradicional e graves muito característicos. Para ver o duelo completo marca contra marca, confira nosso comparativo [QCY ou JBL](/qcy-ou-jbl/).
+A QCY entrega mais tecnologia embarcada (como ANC e LDAC) cobrando menos, enquanto a JBL oferece assistência técnica tradicional e graves muito característicos. Para ver o duelo completo marca contra marca, confira nosso comparativo [QCY ou JBL](/qcy-ou-jbl/), ou compare o campeão econômico da linha com outra gigante em [QCY H3 vs Edifier W820NB](/qcy-h3-vs-edifier-w820nb/).
 
 ---
 
