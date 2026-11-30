@@ -1,90 +1,99 @@
-# 📱 Guia de Integração e Configuração das Redes Sociais
+# 📱 Guia de Integração: Publicação Automática no Facebook (Melhores Fones)
 
-Este documento explica como obter as chaves de API e configurar os **GitHub Secrets** para que a automação via **GitHub Actions** publique automaticamente na sua **Página do Facebook** e no **Pinterest** sempre que um artigo novo ou atualizado subir para o site.
+Este documento explica como funciona a automação de **novos artigos e atualizações** do portal `melhoresfones.com` para a **Página do Facebook**, usando o agente [`01-especialista-social-media.md`](./01-especialista-social-media.md), o script [`scripts/publish-social.js`](../scripts/publish-social.js) e o workflow [`.github/workflows/social-media.yml`](../.github/workflows/social-media.yml).
 
----
-
-## 🔑 Lista de Chaves Necessárias (GitHub Secrets)
-
-No seu repositório no GitHub, acesse:
-**Settings** > **Secrets and variables** > **Actions** > **New repository secret**.
-
-Você cadastrará as seguintes 5 chaves:
-
-| Nome do Secret | Descrição | Onde Obter |
-| :--- | :--- | :--- |
-| `GEMINI_API_KEY` | Chave da IA do Google para gerar as copys | Google AI Studio (gratuito) |
-| `FB_PAGE_ID` | Identificador numérico da sua Página no Facebook | Configurações da Página no Facebook |
-| `FB_PAGE_ACCESS_TOKEN` | Token permanente de postagem da Página | Meta for Developers |
-| `PINTEREST_ACCESS_TOKEN` | Token de autorização para criar Pins | Pinterest Developer Portal |
-| `PINTEREST_BOARD_ID` | ID da pasta onde os Pins serão salvos | Pinterest Developer Portal / URL da pasta |
+*(O suporte ao Pinterest continua pronto no código como opcional e fica pausado automaticamente enquanto os tokens do Pinterest não forem cadastrados.)*
 
 ---
 
-## 🛠️ Passo a Passo para Obter Cada Token
+## ⚙️ Como a Automação Funciona
 
-### 1. `GEMINI_API_KEY` (Google AI Studio) — 1 minuto
-1. Acesse [https://aistudio.google.com/](https://aistudio.google.com/) e faça login com sua conta Google.
-2. Clique no botão azul **"Get API key"**.
-3. Clique em **"Create API key in new project"**.
-4. Copie a chave gerada e salve no secret com o nome `GEMINI_API_KEY`.
-
----
-
-### 2. Facebook: `FB_PAGE_ID` e `FB_PAGE_ACCESS_TOKEN`
-Para postar automaticamente em uma página do Facebook sem expirar, você precisa de um **Page Access Token de longa duração (Never Expire)**:
-
-#### Passo 2.1: Obter o `FB_PAGE_ID`
-1. Acesse sua Página no Facebook.
-2. Vá em **Configurações** > **Sobre** ou veja na URL da página o número de identificação da página.
-3. Cadastre como `FB_PAGE_ID`.
-
-#### Passo 2.2: Obter o `FB_PAGE_ACCESS_TOKEN`
-1. Acesse o [Meta for Developers](https://developers.facebook.com/) e crie um App (tipo: **Empresa / Outros**).
-2. Adicione o produto **"API do Graph"**.
-3. Acesse o **Explorador da Graph API** (`https://developers.facebook.com/tools/explorer/`).
-4. Em *Permissões*, adicione:
-   - `pages_show_list`
-   - `pages_read_engagement`
-   - `pages_manage_posts`
-5. Gere o Token do Usuário e, no campo de seleção de tokens, mude para o **Token da sua Página**.
-6. Para transformar em um token permanente que nunca expira:
-   - Abra a ferramenta **Access Token Debugger** (`https://developers.facebook.com/tools/debug/accesstoken/`).
-   - Cole o token gerado e clique em **"Extend Access Token"**.
-7. Copie o token final e salve como `FB_PAGE_ACCESS_TOKEN`.
+1. **Publicação automática no `git push` para `main`:**
+   - Sempre que você criar (`A`) ou atualizar (`M`) de 1 a 5 artigos em `src/content/posts/*.md`, o GitHub Actions dispara automaticamente.
+   - O script identifica se cada artigo é **NOVO** ou **ATUALIZADO** e adapta o gancho da copy na IA (`gemini-3.1-flash-lite`).
+   - Antes de postar, o script aguarda até 2m30s até que a URL em `melhoresfones.com` responda `HTTP 200` (evitando cards quebrados 404 enquanto o site faz build).
+2. **Travas anti-spam integradas:**
+   - Commits com `[skip social]` ou `seo(links)` na mensagem são ignorados automaticamente.
+   - Commits alterando **mais de 5 artigos** de uma vez (como atualizações em massa de linkagem interna) são ignorados automaticamente para não lotar a página.
+3. **Disparo manual com 1 clique (`workflow_dispatch`):**
+   - No GitHub, acesse **Actions > Publicação Automática no Facebook (Social Media) > Run workflow**.
+   - Informe apenas o slug (ex: `qcy-ou-jbl`), escolha `novo` ou `atualizado` e opcionalmente marque `dry_run` para testar a copy antes de publicar.
+   - Ideal para quando o deploy no Cloudflare for disparado manualmente depois do `git push`.
 
 ---
 
-### 3. Pinterest: `PINTEREST_ACCESS_TOKEN` e `PINTEREST_BOARD_ID`
+## 🔑 Secrets Necessários no GitHub
 
-#### Passo 3.1: Obter o `PINTEREST_ACCESS_TOKEN`
-1. Acesse o [Pinterest Developer Portal](https://developers.pinterest.com/) com sua conta Business.
-2. Crie uma aplicação (ex: *Melhores Fones Blog*).
-3. Na seção de credenciais / tokens de acesso, gere um token com as permissões:
-   - `boards:read`
-   - `pins:read`
-   - `pins:write`
-4. Copie o token e salve como `PINTEREST_ACCESS_TOKEN`.
+Acesse **Settings > Secrets and variables > Actions > New repository secret** no repositório e cadastre estas 3 chaves obrigatórias:
 
-#### Passo 3.2: Obter o `PINTEREST_BOARD_ID`
-1. Para descobrir o ID da pasta (Board) do Pinterest onde deseja salvar os Pins, faça uma chamada GET rápida na API do Pinterest ou use o endpoint de listagem de boards no próprio console de testes do Pinterest Developer.
-2. Copie o ID da pasta e salve como `PINTEREST_BOARD_ID`.
+| Nome do Secret | Obrigatório? | Descrição |
+| :--- | :---: | :--- |
+| `GEMINI_API_KEY` | Sim | Chave da API do Google AI Studio para gerar as copys |
+| `FB_PAGE_ID` | Sim | ID numérico da sua Página do Facebook (`61557478115290`) |
+| `FB_PAGE_ACCESS_TOKEN` | Sim | Token permanente da Página no Meta for Developers |
+| `PINTEREST_ACCESS_TOKEN` | Opcional | Só cadastrar se quiser ativar o Pinterest depois |
+| `PINTEREST_BOARD_ID` | Opcional | ID da pasta do Pinterest (opcional) |
+
+> **Segurança:** nunca salve tokens em arquivos versionados no Git. Para testes locais, use o arquivo `.env` na raiz do projeto (já ignorado pelo `.gitignore`).
 
 ---
 
-## 🧪 Como Testar Localmente (Opcional)
+## 🛠️ Como Obter o `FB_PAGE_ACCESS_TOKEN` Permanente
 
-Se quiser rodar o script no seu terminal antes de subir para o GitHub:
-1. Crie um arquivo temporário `.env` com as chaves:
-   ```env
-   GEMINI_API_KEY=sua_chave
-   FB_PAGE_ID=seu_id
-   FB_PAGE_ACCESS_TOKEN=seu_token
-   PINTEREST_ACCESS_TOKEN=seu_token
-   PINTEREST_BOARD_ID=seu_id
+> **Dica antes de começar:** entre primeiro em [facebook.com](https://www.facebook.com/) no mesmo navegador (sem bloqueador de pop-ups) com a conta que é **administradora** da Página `Melhores Fones`.
+
+### Caminho 1 (Mais rápido): Graph API Explorer + Token Debugger
+1. Abra [developers.facebook.com/apps/](https://developers.facebook.com/apps/). Se for seu primeiro acesso, conclua o cadastro rápido de desenvolvedor.
+2. Clique em **Criar aplicativo** > selecione **Outro** > tipo **Empresa** > dê o nome `Melhores Fones Auto` e crie.
+3. Abra o **Explorador da Graph API**: [developers.facebook.com/tools/explorer/](https://developers.facebook.com/tools/explorer/).
+4. No painel direito:
+   - Em **Aplicativo da Meta**, selecione `Melhores Fones Auto`.
+   - Em **Usuário ou Página**, deixe **Token de usuário** inicialmente.
+   - Em **Permissões**, adicione:
+     - `pages_show_list`
+     - `pages_read_engagement`
+     - `pages_manage_posts`
+5. Clique em **Gerar token de acesso**, aceite as permissões e selecione a página **Melhores Fones**.
+6. Copie esse token de usuário e abra o **Depurador de Token de Acesso**: [developers.facebook.com/tools/debug/accesstoken/](https://developers.facebook.com/tools/debug/accesstoken/).
+7. Cole o token, clique em **Depurar** e, lá embaixo, clique em **Estender token de acesso** (isso converte o token de usuário para 60 dias).
+8. Volte ao **Explorador da Graph API**, cole esse token estendido no campo **Token de acesso** e faça um `GET` em:
+   ```text
+   me/accounts
    ```
-2. Execute o comando apontando para qualquer artigo:
-   ```bash
-   node scripts/publish-social.js src/content/posts/como-conectar-os-dois-fones-bluetooth.md
-   ```
-3. O script exibirá o status da geração pela IA e da publicação nas duas redes!
+9. Na resposta JSON, localize a página **Melhores Fones** e copie o campo `access_token` dela.
+10. Confira esse token no **Depurador de Token de Acesso**: o campo **Expira** deve mostrar **Nunca** (*Never*). Salve esse token em `FB_PAGE_ACCESS_TOKEN` nos GitHub Secrets.
+
+### Caminho 2 (Alternativo): Usuário do Sistema no Meta Business Suite
+Se preferir gerar um token permanente sem passar pelo Explorer:
+1. Acesse [business.facebook.com/settings/system-users](https://business.facebook.com/settings/system-users).
+2. Crie um **Usuário do sistema** com função **Administrador**.
+3. Clique em **Atribuir ativos** > selecione sua Página do Facebook (controle total) e o App criado.
+4. Clique em **Gerar novo token**, marque `pages_show_list`, `pages_read_engagement` e `pages_manage_posts`, escolha expiração **Nunca** e salve o token como `FB_PAGE_ACCESS_TOKEN`.
+
+---
+
+## 🧪 Comandos de Teste Local
+
+Crie um `.env` local (nunca commitado):
+
+```env
+GEMINI_API_KEY=sua_chave_gemini
+FB_PAGE_ID=61557478115290
+FB_PAGE_ACCESS_TOKEN=seu_token_permanente_da_pagina
+```
+
+Comandos úteis no terminal:
+
+```bash
+# 1. Testar se a conexão e o token da Página do Facebook estão válidos
+node scripts/publish-social.js --check-fb
+
+# 2. Simular geração de copy para artigo NOVO (não publica no Facebook)
+node scripts/publish-social.js qcy-ou-jbl --dry-run
+
+# 3. Simular geração de copy para artigo ATUALIZADO (não publica no Facebook)
+node scripts/publish-social.js melhores-fones-bluetooth-qcy --updated --dry-run
+
+# 4. Publicar um artigo específico de verdade na Página do Facebook
+node scripts/publish-social.js qcy-ou-jbl
+```

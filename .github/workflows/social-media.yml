@@ -1,4 +1,4 @@
-name: Publicação Automática em Redes Sociais
+name: Publicação Automática no Facebook (Social Media)
 
 on:
   push:
@@ -6,17 +6,36 @@ on:
       - main
     paths:
       - 'src/content/posts/**.md'
+  workflow_dispatch:
+    inputs:
+      article_path:
+        description: 'Slug ou caminho do artigo (ex: qcy-ou-jbl ou src/content/posts/qcy-ou-jbl.md)'
+        required: true
+        type: string
+      change_type:
+        description: 'Tipo da publicação'
+        required: true
+        default: 'novo'
+        type: choice
+        options:
+          - novo
+          - atualizado
+      dry_run:
+        description: 'Modo simulação (gera a copy com IA sem publicar no Facebook)'
+        required: false
+        default: false
+        type: boolean
 
 jobs:
   publish-to-social:
-    name: Gerar Copy com IA e Publicar (Facebook & Pinterest)
+    name: Gerar Copy com Agente Social Media e Publicar no Facebook
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout do Repositório
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2 # Permite que o git diff identifique os artigos do último commit
+          fetch-depth: 0
 
       - name: Configurar Node.js
         uses: actions/setup-node@v4
@@ -26,11 +45,20 @@ jobs:
       - name: Instalar Dependências
         run: npm ci
 
-      - name: Executar Agente Especialista e Publicar
+      - name: Executar Agente Social Media e Publicar
         env:
+          GITHUB_BEFORE_SHA: ${{ github.event.before }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
           PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
-        run: node scripts/publish-social.js
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            FLAGS=""
+            if [ "${{ inputs.dry_run }}" = "true" ]; then FLAGS="$FLAGS --dry-run"; fi
+            if [ "${{ inputs.change_type }}" = "atualizado" ]; then FLAGS="$FLAGS --updated"; fi
+            node scripts/publish-social.js $FLAGS "${{ inputs.article_path }}"
+          else
+            node scripts/publish-social.js
+          fi

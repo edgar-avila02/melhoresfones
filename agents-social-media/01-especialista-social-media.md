@@ -37,9 +37,14 @@ O feed do Facebook premia **retenção, comentários e compartilhamentos**. Post
 3. **Call To Action (CTA) Estratégico:**
    - Chamada clara para o leitor acessar o artigo completo no site.
    - Incentivo à interação nos comentários (ex: *"Qual fone você usa hoje? Conta aqui nos comentários!"*).
-4. **Hashtags:**
+4. **Diferenciação entre Artigo Novo e Artigo Atualizado:**
+   - **Artigo Novo:** use ganchos de novidade/descoberta (*"Acabou de sair no Melhores Fones..."*, *"Testamos e colocamos frente a frente..."*).
+   - **Artigo Atualizado:** destaque frescor e atualização real (*"Atualizamos nosso guia completo para 2026 com novos modelos em estoque..."*, *"Os preços e modelos mudaram, por isso atualizamos o ranking completo..."*).
+5. **Regra Anti-IA (Zero Travessões Desnecessários):**
+   - Nunca use travessões (`—`, `–`) ou traços soltos (` - `) no meio de frases. Use pontuação natural (vírgula, ponto final, dois-pontos ou quebra de linha).
+6. **Hashtags:**
    - No máximo 3 a 4 hashtags relevantes no final (ex: `#FoneDeOuvido #FoneBluetooth #Audio #MelhoresFones`).
-5. **Estratégia do Link:**
+7. **Estratégia do Link:**
    - Disponibilizar a copy prevendo duas opções de publicação:
      - **Opção Post com Link:** Link no corpo do texto / Link preview oficial da página.
      - **Opção Primeiro Comentário:** Link reservado para o 1º comentário (com indicação na copy: *"🔗 Passo a passo completo no primeiro comentário!"*).
