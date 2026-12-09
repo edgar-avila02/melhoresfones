@@ -75,10 +75,25 @@ Para cada produto analisado em artigos de ranking / comparativos, siga a estrutu
 
 <div class="wp-block-buttons">
   <div class="wp-block-button">
-    <a class="wp-block-button__link" href="[LINK_DE_AFILIADO_FORNECIDO]" target="_blank" rel="nofollow noopener">Ver preço</a>
+    <a class="wp-block-button__link" href="/[slug-do-pretty-link]/" target="_blank" rel="nofollow noopener">Ver preço</a>
   </div>
 </div>
 ```
+
+### 🔗 Regra Obrigatória de Pretty Links no Corpo do Texto (Produtos vs Artigos)
+
+Todo link de **produto** mencionado no corpo do texto (introdução, comparativos, descrições de cards, FAQs ou veredito final) **DEVE** ser um **Pretty Link cadastrado em `src/data/pretty-links.csv`** escrito em HTML completo com `target="_blank" rel="nofollow noopener"`:
+
+- ✅ **Certo (Link de Produto no texto):**
+  `<a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener"><strong>QCY T13 Pro ANC</strong></a>`
+- ✅ **Certo (Linkagem Interna para Artigo do Blog):**
+  `veja nossa análise completa se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/)`
+- ❌ **Errado (URL bruta de loja ou encurtador):**
+  `https://www.amazon.com.br/dp/...` ou `https://amzn.to/...`
+- ❌ **Errado (Pretty Link em Markdown sem atributos de afiliado):**
+  `**[QCY T13 Pro ANC](/qcy-t13-pro-anc/)**` (abre na mesma aba e perde `rel="nofollow noopener"`)
+- ❌ **Errado (Nome seco de produto apontando para artigo em vez de Pretty Link):**
+  `o [QCY T13](/fone-qcy-t13-e-bom/) entrega som mais limpo` (sempre use o Pretty Link no nome do produto e cite o artigo com âncora editorial clara).
 
 ---
 

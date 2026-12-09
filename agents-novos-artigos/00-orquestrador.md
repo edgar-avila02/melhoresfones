@@ -99,17 +99,28 @@ Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**:
 
 ---
 
-## 🚨 REGRA Nº 0.2 DO ORQUESTRADOR (INEGOCIÁVEL): PRETTY LINKS OBRIGATÓRIOS (SLUG DO PRODUTO + REDIRECT 301)
+## 🚨 REGRA Nº 0.2 DO ORQUESTRADOR (INEGOCIÁVEL): PRETTY LINKS OBRIGATÓRIOS EM BOTÕES E NO CORPO DO TEXTO (SLUG DO PRODUTO + REDIRECT 301)
 
-Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**:
-- **Links Limpos com o Nome do Produto:** Todos os botões de conversão `.afpb__btn` e menções diretas nos artigos **DEVEM obrigatoriamente usar Pretty Links internos com o slug limpo do produto** no formato `/[slug-do-produto]/` (ex: `/sony-wh-1000xm4/`, `/shokz-openrun-pro-2/`, `/airpods-pro-2/`).
-- 🚫 **TERMINANTEMENTE PROIBIDO:** Colocar URLs brutas da Amazon (`https://www.amazon.com.br/dp/...`) ou encurtadores externos antigos (`amzn.to`) diretamente no corpo do Markdown.
+Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**, do **Agente 02** e do **Agente 03**:
+- **Pretty Links em 100% dos Links de Produtos (Botões E Texto Corrido):** Todos os botões de conversão `.afpb__btn` **e todas as menções clicáveis a produtos no meio do texto** (comparativos, cards, FAQs e veredito final) **DEVEM obrigatoriamente usar Pretty Links internos** no formato HTML completo:
+  ```html
+  <a href="/[slug-do-produto]/" target="_blank" rel="nofollow noopener"><strong>Nome do Produto</strong></a>
+  ```
+- 🚫 **TERMINANTEMENTE PROIBIDO:**
+  1. Colocar URLs brutas da Amazon (`https://www.amazon.com.br/dp/...`) ou encurtadores externos (`amzn.to`) em botões ou no corpo do texto.
+  2. Escrever Pretty Links de produtos em Markdown simples (`[QCY T13](/qcy-t13/)` ou `**[QCY T13](/qcy-t13/)**`), pois o Markdown não adiciona `target="_blank" rel="nofollow noopener"`.
+  3. Usar o **nome seco de um produto** como âncora apontando para um artigo do blog (ex: `[QCY T13](/fone-qcy-t13-e-bom/)` ❌). Quando o texto âncora for um modelo de produto, o destino **DEVE** ser o Pretty Link de afiliado do produto (`<a href="/qcy-t13/" target="_blank" rel="nofollow noopener"><strong>QCY T13</strong></a>` ✅).
+  4. Inventar um slug de Pretty Link sem cadastrá-lo em `src/data/pretty-links.csv` e compilar `public/_redirects`.
+- **Separação Clara: Link de Produto vs Linkagem Interna Editorial:**
+  - **Link de Produto (Compra/Afiliado):** âncora com o nome do modelo -> Pretty Link com `target="_blank" rel="nofollow noopener"` (ex: `<a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener"><strong>QCY T13 Pro ANC</strong></a>`).
+  - **Linkagem Interna (Outro Artigo do Blog):** âncora editorial deixando claro que se trata de um guia/review/comparativo -> link Markdown para o slug do post (ex: `veja nossa análise se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/)`).
 - **Cadastro Obrigatório no CSV:** Cada novo produto selecionado deve ter seu slug cadastrado em `src/data/pretty-links.csv`, mapeando o slug limpo para a URL oficial da Amazon comissionada com `tag=melhoresfon05-20` (redirecionamento 301).
-- **Compilação Imediata de Redirects:** Sempre que um novo link for adicionado ao CSV, o Orquestrador deve compilar as regras executando:
+- **Compilação e Auditoria Automática Obrigatórias:** Sempre que novos links ou artigos forem criados/editados, o Orquestrador deve executar em sequência antes de liberar o `localhost`:
   ```bash
   node scripts/generate-redirects.js
+  node scripts/verify-pretty-links.js
   ```
-  garantindo que o arquivo `public/_redirects` contenha a regra ativa de redirecionamento 301 antes de liberar o artigo para preview local.
+  Se `verify-pretty-links.js` reportar qualquer erro (link bruto de loja, Pretty Link ausente do CSV/`_redirects`, Pretty Link em Markdown sem `target="_blank" rel="nofollow noopener"` ou nome seco de produto apontando para artigo), a entrega fica **BLOQUEADA** até 100% de correção.
 
 ---
 

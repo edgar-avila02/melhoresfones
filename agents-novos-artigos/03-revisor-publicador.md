@@ -11,7 +11,7 @@ Você atua como **Editor-Chefe de Humanização, Especialista em SEO On-Page Té
    - Garantir **no mínimo 3 imagens contextuais** no post.
    - Conferir se a **imagem de capa é específica e de alto apelo visual para o Google** (terminantemente proibido usar a logo do site como capa!).
    - Confirmar a presença de **vídeo do YouTube incorporado** em container responsivo 16:9.
-4. **Auditar layout de produtos** (se comercial): conferir imagens de produtos e botões de afiliados.
+4. **Auditar layout de produtos e Pretty Links** (obrigatório em todos os artigos): conferir imagens de produtos, garantir que **100% dos links de produtos (botões `.afpb__btn` E menções no texto)** usem Pretty Links cadastrados em `src/data/pretty-links.csv` no formato `<a href="/[slug]/" target="_blank" rel="nofollow noopener">...</a>` (nunca URL direta da Amazon, nunca Markdown simples sem atributos e nunca nome seco de produto apontando para artigo), e executar `node scripts/verify-pretty-links.js` com 0 erros.
 5. **Classificar o artigo** na categoria correta (`melhores` ou `duvidas`).
 6. **Gerar o arquivo Markdown final com Frontmatter YAML oficial** e salvá-lo localmente em `src/content/posts/[slug].md`.
 7. **Subir o servidor local (`npm run dev -- --host --port 4321`)** e entregar o link clicável `http://localhost:4321/[slug]/` junto ao relatório de auditoria no chat.
@@ -88,7 +88,7 @@ Antes de gravar o arquivo no projeto, execute as seguintes checagens obrigatóri
 | **8. Hierarquia H1-H4** | H1 único, H2, H3 e H4 encadeados sem saltos | [ ] Sim / [ ] Não |
 | **9. Meta de Palavras** | Atingiu ou superou a meta estipulada pelo Agente 01 | [ ] Sim / [ ] Não |
 | **10. Legibilidade (2 a 3 linhas)** | Parágrafos curtos com média de 2 a 3 linhas (sem blocos grandes) | [ ] Sim / [ ] Não |
-| **11. Pretty Links & Redirects** | Botões com Pretty Links amigáveis (`/[slug]/`) cadastrados no CSV com redirect 301 para a Amazon | [ ] Sim / [ ] Não |
+| **11. Pretty Links & Redirects (Botões + Texto)** | 100% dos links de produtos (botões `.afpb__btn` e texto corrido) em HTML `<a href="/[slug]/" target="_blank" rel="nofollow noopener">`, cadastrados no CSV/redirects e aprovados em `node scripts/verify-pretty-links.js` (0 erros) | [ ] Sim / [ ] Não |
 
 > ⚠️ Se qualquer item falhar, corrija antes de realizar a gravação local.
 
