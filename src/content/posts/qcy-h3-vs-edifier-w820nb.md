@@ -332,5 +332,5 @@ Sim, especialmente para quem usa óculos ou tem cabeça maior. As almofadas da E
 
 Na batalha **QCY H3 vs Edifier W820NB**, o vencedor depende da sua prioridade entre **versatilidade por real investido** ou **refinamento acústico e ergonômico**:
 
-* Se você quer **gastar até R$ 300 levando Bluetooth 6.0, 86h de bateria, LDAC e entrada P2**, o **[QCY H3S ANC](/qcy-h3s/)** entrega o melhor custo-benefício geral do comparativo (ou o **[QCY H3 ANC](/qcy-h3/)** na faixa dos R$ 250).
-* Se você prioriza **conforto ultraleve para usar o dia todo e um som naturalmente mais equilibrado e limpo**, o **[Edifier W820NB Plus](/edifier-w820nb-plus/)** (ou o **[W820NB Plus V25](/edifier-w820nb-plus-v25/)** para quem quer 88h e ANC de 49 dB) justifica cada real a mais investido.
+* Se você quer **gastar até R$ 300 levando Bluetooth 6.0, 86h de bateria, LDAC e entrada P2**, o <a href="/qcy-h3s/" target="_blank" rel="nofollow noopener"><strong>QCY H3S ANC</strong></a> entrega o melhor custo-benefício geral do comparativo (ou o <a href="/qcy-h3/" target="_blank" rel="nofollow noopener"><strong>QCY H3 ANC</strong></a> na faixa dos R$ 250).
+* Se você prioriza **conforto ultraleve para usar o dia todo e um som naturalmente mais equilibrado e limpo**, o <a href="/edifier-w820nb-plus/" target="_blank" rel="nofollow noopener"><strong>Edifier W820NB Plus</strong></a> (ou o <a href="/edifier-w820nb-plus-v25/" target="_blank" rel="nofollow noopener"><strong>W820NB Plus V25</strong></a> para quem quer 88h e ANC de 49 dB) justifica cada real a mais investido.

@@ -362,10 +362,10 @@ Sim. Todos os 6 modelos da lista funcionam como fones Bluetooth normais com celu
 
 A melhor escolha depende de onde você vai ouvir suas músicas offline:
 
-* **Melhor custo-benefício geral:** **[I2GO Bass 300](/i2go-bass-300/)**, com cabo P2 incluso, bom som e marca consolidada.
-* **Melhor para viagens e isolamento:** **[Telefunken TF-H800ANC](/telefunken-tf-h800anc/)**, unindo ANC ativo, conchas fechadas e slot microSD.
-* **Melhor para corrida e academia:** **[Fone Condução Óssea MP3/TF IPX5](/fone-conducao-ossea-mp3-tf/)**, com visor digital, resistência ao suor e ouvido aberto.
-* **Melhor visual gamer e versátil:** **[XTRAD LC-849](/xtrad-lc-849/)**, com luz RGB, entrada P2 e leitor SD.
-* **Opções econômicas abaixo de R$ 65:** **[Fone Esportivo Condução SD](/fone-esportivo-conducao-sd/)** (treinos) e **[Headphone Bluetooth Cartão SD](/headphone-bluetooth-cartao-sd/)** (uso casual).
+* **Melhor custo-benefício geral:** <a href="/i2go-bass-300/" target="_blank" rel="nofollow noopener"><strong>I2GO Bass 300</strong></a>, com cabo P2 incluso, bom som e marca consolidada.
+* **Melhor para viagens e isolamento:** <a href="/telefunken-tf-h800anc/" target="_blank" rel="nofollow noopener"><strong>Telefunken TF-H800ANC</strong></a>, unindo ANC ativo, conchas fechadas e slot microSD.
+* **Melhor para corrida e academia:** <a href="/fone-conducao-ossea-mp3-tf/" target="_blank" rel="nofollow noopener"><strong>Fone Condução Óssea MP3/TF IPX5</strong></a>, com visor digital, resistência ao suor e ouvido aberto.
+* **Melhor visual gamer e versátil:** <a href="/xtrad-lc-849/" target="_blank" rel="nofollow noopener"><strong>XTRAD LC-849</strong></a>, com luz RGB, entrada P2 e leitor SD.
+* **Opções econômicas abaixo de R$ 65:** <a href="/fone-esportivo-conducao-sd/" target="_blank" rel="nofollow noopener"><strong>Fone Esportivo Condução SD</strong></a> (treinos) e <a href="/headphone-bluetooth-cartao-sd/" target="_blank" rel="nofollow noopener"><strong>Headphone Bluetooth Cartão SD</strong></a> (uso casual).
 
 Formate seu cartão de até 32 GB em FAT32 com arquivos MP3 na pasta raiz para garantir leitura imediata logo no primeiro uso.

@@ -268,7 +268,7 @@ Abaixo estão os três modelos oficiais da série que mais fazem sentido para pe
 
 ### O que você precisa saber antes de comprar
 * **Case aberta sem tampa:** exige mais cuidado com poeira, moedas e chaves dentro da mochila.
-* **ANC moderado na versão Wave:** bom para reduzir ruído de fundo contínuo, mas se isolamento máximo for prioridade número um até R$ 250, considere comparar também modelos focados em ANC da nossa lista de [melhores fones Bluetooth JBL](/melhor-fone-de-ouvido-bluetooth-jbl/) ou os rivais da QCY no guia dos [melhores fones TWS](/melhores-fones-tws/).
+* **ANC moderado na versão Wave:** bom para reduzir ruído de fundo contínuo, mas se isolamento máximo for prioridade número um até R$ 250, considere comparar também modelos focados em ANC da nossa lista de [melhores fones Bluetooth JBL](/melhor-fone-de-ouvido-bluetooth-jbl/), nossa análise se o [JBL Tune 230NC TWS é bom](/jbl-tune-230nc-tws-e-bom/) ou os rivais da QCY no guia dos [melhores fones TWS](/melhores-fones-tws/).
 
 ---
 
@@ -292,4 +292,4 @@ Com o ANC desligado, ele entrega até **10 horas diretas** nos fones e mais **30
 
 Para quem quer entrar no ecossistema da marca com confiabilidade, garantia oficial no Brasil, aplicativo polido em português, resistência IP54 para academia e graves envolventes sem gastar caro, **o fone JBL Wave Buds é bom sim, especialmente na versão Wave Buds 2**.
 
-Evite pagar caro em restos de estoque da 1ª geração antiga: escolha o **[JBL Wave Buds 2](/jbl-wave-buds-2/)** se você prefere o formato minúsculo sem haste, ou vá no **[JBL Wave Beam 2](/jbl-wave-beam-2/)** caso faça questão de um estojo fechado com tampa para andar jogado na bolsa.
+Evite pagar caro em restos de estoque da 1ª geração antiga: escolha o <a href="/jbl-wave-buds-2/" target="_blank" rel="nofollow noopener"><strong>JBL Wave Buds 2</strong></a> se você prefere o formato minúsculo sem haste, ou vá no <a href="/jbl-wave-beam-2/" target="_blank" rel="nofollow noopener"><strong>JBL Wave Beam 2</strong></a> caso faça questão de um estojo fechado com tampa para andar jogado na bolsa.

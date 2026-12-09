@@ -475,12 +475,12 @@ Sim. Todos os modelos usam Bluetooth universal (AAC e SBC), pareando com iPhone,
 
 A linha 2026 da QCY entrega uma opção clara para cada perfil e orçamento:
 
-* **Conforto, home office e viagens:** **[QCY H3S ANC](/qcy-h3s/)** com 86h de bateria, LDAC e Bluetooth 6.0.
-* **Melhor intra-auricular completo:** **[QCY MeloBuds N70](/qcy-melobuds-n70/)** (50h e palco aberto) ou **[QCY MeloBuds Pro](/qcy-melobuds-pro/)** (sensor intra-auricular).
-* **Isolamento máximo e graves fortes:** **[QCY MeloBuds N60](/qcy-melobuds-n60/)** com ANC até 56 dB e driver duplo.
-* **Headphone bom e barato:** **[QCY H3 ANC](/qcy-h3/)** com 60h de carga, ANC de 43 dB e cabo P2.
+* **Conforto, home office e viagens:** <a href="/qcy-h3s/" target="_blank" rel="nofollow noopener"><strong>QCY H3S ANC</strong></a> com 86h de bateria, LDAC e Bluetooth 6.0.
+* **Melhor intra-auricular completo:** <a href="/qcy-melobuds-n70/" target="_blank" rel="nofollow noopener"><strong>QCY MeloBuds N70</strong></a> (50h e palco aberto) ou <a href="/qcy-melobuds-pro/" target="_blank" rel="nofollow noopener"><strong>QCY MeloBuds Pro</strong></a> (sensor intra-auricular).
+* **Isolamento máximo e graves fortes:** <a href="/qcy-melobuds-n60/" target="_blank" rel="nofollow noopener"><strong>QCY MeloBuds N60</strong></a> com ANC até 56 dB e driver duplo.
+* **Headphone bom e barato:** <a href="/qcy-h3/" target="_blank" rel="nofollow noopener"><strong>QCY H3 ANC</strong></a> com 60h de carga, ANC de 43 dB e cabo P2.
 
 Caso esteja em dúvida entre gerações de headphones da marca ou modelos concorrentes na mesma faixa, confira também nossos comparativos [QCY H2 vs H3](/qcy-h2-vs-h3/), [QCY H4 review](/qcy-h4-review/) e [QCY H3 vs Edifier W820NB](/qcy-h3-vs-edifier-w820nb/).
-* **Chamadas e entrada econômica:** **[QCY MeloBuds N20](/qcy-melobuds-n20/)** (6 microfones e multiponto) ou **[QCY T13 Pro ANC](/qcy-t13-pro-anc/)**.
+* **Chamadas e entrada econômica:** <a href="/qcy-melobuds-n20/" target="_blank" rel="nofollow noopener"><strong>QCY MeloBuds N20</strong></a> (6 microfones e multiponto) ou <a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener"><strong>QCY T13 Pro ANC</strong></a>.
 
 Ajuste as ponteiras de silicone inclusas e instale o app QCY no primeiro uso para extrair o melhor desempenho acústico do seu fone.

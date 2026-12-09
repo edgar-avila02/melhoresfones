@@ -307,4 +307,4 @@ Para ambientes internos fechados, o microfone entrega ótima inteligibilidade no
 
 Este **QCY H4 review** mostra que o modelo continua sendo um headphone extremamente competente em conforto, equilíbrio sonoro e bateria com ANC ativo de até 60 horas.
 
-Se você achou o **[QCY H4 ANC](/qcy-h4/)** em oferta abaixo dos R$ 200, pode fechar a compra sem medo: dificilmente outro fone entrega cancelamento de ruído de 43 dB e entrada P2 nessa faixa de preço. Já se você busca o máximo em qualidade sem fio com LDAC, Bluetooth 6.0 e 86 horas de uso, o **[QCY H3S](/qcy-h3s/)** é o upgrade definitivo para investir hoje.
+Se você achou o <a href="/qcy-h4/" target="_blank" rel="nofollow noopener"><strong>QCY H4 ANC</strong></a> em oferta abaixo dos R$ 200, pode fechar a compra sem medo: dificilmente outro fone entrega cancelamento de ruído de 43 dB e entrada P2 nessa faixa de preço. Já se você busca o máximo em qualidade sem fio com LDAC, Bluetooth 6.0 e 86 horas de uso, o <a href="/qcy-h3s/" target="_blank" rel="nofollow noopener"><strong>QCY H3S</strong></a> é o upgrade definitivo para investir hoje.

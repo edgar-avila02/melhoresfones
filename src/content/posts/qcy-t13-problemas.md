@@ -136,7 +136,7 @@ Se você já fez a limpeza dos pinos, testou outro cabo de carga, atualizou o fi
 * **Chiado metálico constante ou driver mudo** mesmo após limpar a tela do bocal e resetar o fone.
 * **Estojo esquentando excessivamente** durante a recarga com fonte comum de 5V.
 
-Nesses cenários, acione a garantia do vendedor ou da loja oficial com a nota fiscal em mãos. Se o seu fone já passou do período de garantia e você está avaliando um substituto com menos problemas de conectividade, vale comparar as duas marcas mais buscadas no nosso guia [QCY ou JBL](/qcy-ou-jbl/).
+Nesses cenários, acione a garantia do vendedor ou da loja oficial com a nota fiscal em mãos. Se o seu fone já passou do período de garantia e você está avaliando atualizar para a nova versão Pro ou outra marca, veja nossa análise se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/) em 2026 ou compare as duas marcas mais buscadas no guia [QCY ou JBL](/qcy-ou-jbl/).
 
 ---
 

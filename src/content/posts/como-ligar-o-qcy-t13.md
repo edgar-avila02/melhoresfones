@@ -151,7 +151,7 @@ Se você tirou o fone do estojo, segurou o touch por 1,5 segundo e mesmo assim e
 3. **Apenas um lado ligou:** isso acontece quando os dois fones perdem a sincronização estéreo interna. Veja como restaurar a ponte entre eles no nosso guia de [como conectar os dois fones bluetooth](/como-conectar-os-dois-fones-bluetooth/).
 4. **Travamento de firmware:** coloque os dois fones na case aberta e segure o botão interno por **10 segundos** até os LEDs piscarem rapidamente em vermelho/branco (reset de fábrica).
 
-Se o aparelho continuar apresentando falhas de som, cortes no Bluetooth ou problemas de recarga, reunimos todas as correções avançadas no nosso guia de [QCY T13 problemas](/qcy-t13-problemas/). Se você ainda está conhecendo o modelo, pode conferir também nosso [review completo do QCY T13](/qcy-t13-review/).
+Se o aparelho continuar apresentando falhas de som, cortes no Bluetooth ou problemas de recarga, reunimos todas as correções avançadas no nosso guia de [QCY T13 problemas](/qcy-t13-problemas/). Se você ainda está conhecendo o modelo e comparando as versões clássico, ANC e Pro, confira nossa análise completa se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/) e o [review completo do QCY T13](/qcy-t13-review/).
 
 ---
 

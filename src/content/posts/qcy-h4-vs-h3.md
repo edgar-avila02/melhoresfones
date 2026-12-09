@@ -241,8 +241,8 @@ A QCY entrega mais tecnologia embarcada (como ANC e LDAC) cobrando menos, enquan
 
 Entre o **QCY H4** e o **QCY H3**, a escolha mais vantajosa no Brasil em 2026 aponta para a **família H3 atualizada**:
 
-* **Quer gastar o mínimo possível com ANC real:** fique com o **[QCY H3 ANC](/qcy-h3/)** na faixa dos R$ 250.
-* **Quer superar o H4 em bateria, Bluetooth e áudio Hi-Res:** vá direto no **[QCY H3S ANC](/qcy-h3s/)** (86 horas, Bluetooth 6.0 e LDAC).
-* **Prioriza silêncio máximo no transporte e escritório:** escolha o **[QCY H3 Pro ANC](/qcy-h3-pro/)** com cancelamento de até 50 dB.
+* **Quer gastar o mínimo possível com ANC real:** fique com o <a href="/qcy-h3/" target="_blank" rel="nofollow noopener"><strong>QCY H3 ANC</strong></a> na faixa dos R$ 250.
+* **Quer superar o H4 em bateria, Bluetooth e áudio Hi-Res:** vá direto no <a href="/qcy-h3s/" target="_blank" rel="nofollow noopener"><strong>QCY H3S ANC</strong></a> (86 horas, Bluetooth 6.0 e LDAC).
+* **Prioriza silêncio máximo no transporte e escritório:** escolha o <a href="/qcy-h3-pro/" target="_blank" rel="nofollow noopener"><strong>QCY H3 Pro ANC</strong></a> com cancelamento de até 50 dB.
 
 O **QCY H4** só compensa se você encontrá-lo em promoção nacional abaixo do preço do H3S e fizer questão do gesto de mão na concha para ativar o modo transparência rapidamente.

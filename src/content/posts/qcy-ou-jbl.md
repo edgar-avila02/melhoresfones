@@ -210,7 +210,7 @@ Para sair da teoria e facilitar a compra, selecionamos **3 duelos diretos** entr
   <a href="/jbl-wave-beam-2/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
-**Veredito do Duelo 1:** quer **máximo silêncio, LDAC e sensor no ouvido**? Vá de **QCY MeloBuds Pro**. Quer **mais resistência IP54, graves cheios e estabilidade no app**? Escolha o **JBL Wave Beam 2** (ou o irmão mais econômico **[JBL Wave Buds 2](/jbl-wave-buds-2/)**, na casa dos R$ 188, que traz a mesma pegada compacta).
+**Veredito do Duelo 1:** quer **máximo silêncio, LDAC e sensor no ouvido**? Vá de **QCY MeloBuds Pro**. Quer **mais resistência IP54, graves cheios e estabilidade no app**? Escolha o **JBL Wave Beam 2** (ou o irmão mais econômico <a href="/jbl-wave-buds-2/" target="_blank" rel="nofollow noopener"><strong>JBL Wave Buds 2</strong></a>, na casa dos R$ 188, que traz a mesma pegada compacta).
 
 ---
 
@@ -538,8 +538,8 @@ Na faixa até R$ 300, o **QCY MeloBuds Pro** (6 microfones ENC) e o **QCY MeloBu
 
 ## Conclusão: QCY ou JBL, qual comprar em 2026?
 
-Se a sua prioridade é **tecnologia por real investido**, somando cancelamento ativo de ruído de verdade, Bluetooth 6.0, LDAC e entrada auxiliar, a **QCY** vence o comparativo com folga, liderada pelo **[QCY H3S ANC](/qcy-h3s/)** (headphones) e pelo **[QCY MeloBuds Pro](/qcy-melobuds-pro/)** (TWS).
+Se a sua prioridade é **tecnologia por real investido**, somando cancelamento ativo de ruído de verdade, Bluetooth 6.0, LDAC e entrada auxiliar, a **QCY** vence o comparativo com folga, liderada pelo <a href="/qcy-h3s/" target="_blank" rel="nofollow noopener"><strong>QCY H3S ANC</strong></a> (headphones) e pelo <a href="/qcy-melobuds-pro/" target="_blank" rel="nofollow noopener"><strong>QCY MeloBuds Pro</strong></a> (TWS).
 
-Se você prefere **graves encorpados, construção mais rígida, proteção IP54 contra poeira/suor e assistência tradicional no Brasil**, a **JBL** entrega uma compra extremamente segura com o **[JBL Wave Beam 2](/jbl-wave-beam-2/)**, o **[JBL Tune 730BT](/jbl-tune-730bt/)** e o acessível **[JBL Tune 530BT](/jbl-tune-530bt/)**.
+Se você prefere **graves encorpados, construção mais rígida, proteção IP54 contra poeira/suor e assistência tradicional no Brasil**, a **JBL** entrega uma compra extremamente segura com o <a href="/jbl-wave-beam-2/" target="_blank" rel="nofollow noopener"><strong>JBL Wave Beam 2</strong></a>, o <a href="/jbl-tune-730bt/" target="_blank" rel="nofollow noopener"><strong>JBL Tune 730BT</strong></a> e o acessível <a href="/jbl-tune-530bt/" target="_blank" rel="nofollow noopener"><strong>JBL Tune 530BT</strong></a>.
 
 Defina se você precisa de cancelamento ativo de ruído no seu ambiente diário: essa única pergunta já resolve 80% da decisão entre as duas marcas.

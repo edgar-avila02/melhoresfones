@@ -81,7 +81,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0DGMM7PLD?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-zs10-pro-2/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -123,7 +123,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0GTF6CDK9?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-castor-pro/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -165,7 +165,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0FPDGSYJC?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-zsn-pro-2/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -207,7 +207,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0DTM3BJ2H?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-edx-pro-x/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -249,7 +249,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0D9NX22CZ?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-edc-pro/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -291,7 +291,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0CTXSX5BD?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-zsn-pro-x/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -333,7 +333,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0C7WJ4Q9M?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-d-fi/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -375,7 +375,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0B71Q9SSF?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-as16-pro/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
@@ -417,7 +417,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
     </div>
   </div>
 
-  <a href="https://www.amazon.com.br/dp/B0DJQWJHN7?tag=melhoresfon05-20" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
+  <a href="/kz-az09/" target="_blank" rel="nofollow noopener" class="afpb__btn">Ver preço na Amazon</a>
 </div>
 
 ---
