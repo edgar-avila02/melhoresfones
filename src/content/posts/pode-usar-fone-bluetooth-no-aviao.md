@@ -1,8 +1,8 @@
 ---
 title: "Pode usar fone Bluetooth no avião? Regras e como usar"
 description: "Pode usar fone Bluetooth no avião? Veja o que a ANAC diz, como ativar no modo avião e como ouvir na tela da poltrona sem erro."
-pubDate: "2026-10-30"
-modDate: "2026-10-30"
+pubDate: "2026-12-18"
+modDate: "2026-12-18"
 category: "duvidas"
 author: "Bianca Haru"
 image: "/images/posts/pode-usar-fone-bluetooth-no-aviao/capa.jpg"
@@ -172,5 +172,5 @@ Evite. A ANAC emitiu um alerta de segurança recomendando que as companhias pro�
 
 Pode, na maioria das companhias, com o celular em modo avião e o Bluetooth religado manualmente. A decisão final é sempre da empresa aérea e das orientações do comissário.
 
-Para a telinha da poltrona, leve um transmissor Bluetooth ou um fone com fio de reserva. E mantenha fone e estojo na bagagem de mão, com a bateria carregada antes de embarcar.
+Para a telinha da poltrona, leve um transmissor Bluetooth ou um fone com fio de reserva. E mantenha fone e estojo na bagagem de mão, com a bateria carregada antes de embarcar. Já se o seu trajeto até o aeroporto for de carro, lembre de guardar os fones no estojo ao volante, como explicamos em [pode dirigir com fone de ouvido Bluetooth](/pode-dirigir-com-fone-de-ouvido-bluetooth/).
 

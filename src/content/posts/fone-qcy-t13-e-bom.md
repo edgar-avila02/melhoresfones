@@ -1,8 +1,8 @@
 ---
 title: "Fone QCY T13 é bom? Review do clássico, ANC e Pro em 2026"
 description: "Descubra se o fone QCY T13 é bom mesmo em som, bateria de até 49h, microfone e ANC. Compare clássico, ANC e Pro antes de comprar!"
-pubDate: "2026-12-08"
-modDate: "2026-12-08"
+pubDate: "2026-12-18"
+modDate: "2026-12-18"
 category: "melhores"
 author: "Bianca Haru"
 image: "/images/posts/fone-qcy-t13-e-bom/capa.jpg"
@@ -86,7 +86,7 @@ No **T13 Pro ANC**, a eficiência energética do chip **Bluetooth 6.0** levou a 
 ### 4. Conforto, encaixe e resistência IPX5 para treinos
 Todos os modelos da família mantêm o formato intra-auricular com haste curta e três tamanhos de ponteiras de silicone (P, M e G). Por serem muito leves, acomodam bem na orelha sem gerar pressão incômoda durante três ou quatro horas seguidas.
 
-Com certificação **IPX5**, aguentam tranquilamente suor de musculação, caminhadas rápidas e garoa leve. Apenas para corridas intensas de rua ou saltos constantes, quem tem canal auditivo mais aberto pode preferir modelos com gancho auricular dedicado, como avaliamos no review se o [Lenovo XT80 é bom](/lenovo-xt80-e-bom/).
+Com certificação **IPX5**, aguentam tranquilamente suor de musculação, caminhadas rápidas e garoa leve (mas não são feitos para chuveiro, como explicamos em [IPX5 pode tomar banho](/ipx5-pode-tomar-banho/)). Apenas para corridas intensas de rua ou saltos constantes, quem tem canal auditivo mais aberto pode preferir modelos com gancho auricular dedicado, como avaliamos no review se o [Lenovo XT80 é bom](/lenovo-xt80-e-bom/).
 
 ### 5. Aplicativo QCY App e modo gamer de baixa latência
 Um diferencial enorme frente a concorrentes baratos é o suporte oficial ao **QCY App** (Android e iOS). Por dentro dele você consegue:

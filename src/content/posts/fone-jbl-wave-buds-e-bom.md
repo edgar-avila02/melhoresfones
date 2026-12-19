@@ -1,8 +1,8 @@
 ---
 title: "Fone JBL Wave Buds é bom? Review sincero e versão 2 em 2026"
 description: "Fone JBL Wave Buds é bom mesmo? Analisamos som Pure Bass, bateria, IP54, estojo aberto e por que o Wave Buds 2 vale mais!"
-pubDate: "2026-11-30"
-modDate: "2026-11-30"
+pubDate: "2026-12-18"
+modDate: "2026-12-18"
 category: "melhores"
 author: "Bianca Haru"
 image: "/images/posts/fone-jbl-wave-buds-e-bom/capa.jpg"
@@ -268,7 +268,7 @@ Abaixo estão os três modelos oficiais da série que mais fazem sentido para pe
 
 ### O que você precisa saber antes de comprar
 * **Case aberta sem tampa:** exige mais cuidado com poeira, moedas e chaves dentro da mochila.
-* **ANC moderado na versão Wave:** bom para reduzir ruído de fundo contínuo, mas se isolamento máximo for prioridade número um até R$ 250, considere comparar também modelos focados em ANC da nossa lista de [melhores fones Bluetooth JBL](/melhor-fone-de-ouvido-bluetooth-jbl/), nossa análise se o [JBL Tune 230NC TWS é bom](/jbl-tune-230nc-tws-e-bom/) ou os rivais da QCY no guia dos [melhores fones TWS](/melhores-fones-tws/).
+* **ANC moderado na versão Wave:** bom para reduzir ruído de fundo contínuo, mas se isolamento máximo for prioridade número um até R$ 250, considere comparar também modelos focados em ANC da nossa lista de [melhores fones Bluetooth JBL](/melhor-fone-de-ouvido-bluetooth-jbl/), nossa análise se o [JBL Tune 230NC TWS é bom](/jbl-tune-230nc-tws-e-bom/) ou os rivais da QCY no guia dos [melhores fones TWS](/melhores-fones-tws/). Antes de fechar o pedido em qualquer marketplace, vale ainda revisar nosso checklist de [como saber se a JBL é original](/como-saber-se-a-jbl-e-original/).
 
 ---
 
