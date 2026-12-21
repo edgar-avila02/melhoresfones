@@ -1,8 +1,8 @@
 ---
 title: "Lenovo XT80 é bom? Review sincero para corrida e treinos"
 description: "Descubra se o fone Lenovo XT80 é bom para corrida e academia. Testamos gancho, som, bateria, durabilidade e alternativas reais!"
-pubDate: "2026-12-08"
-modDate: "2026-12-08"
+pubDate: "2026-12-21"
+modDate: "2026-12-21"
 category: "melhores"
 author: "Bianca Haru"
 image: "/images/posts/lenovo-xt80-e-bom/capa.jpg"
@@ -277,7 +277,7 @@ Para deixar a decisão ainda mais transparente para o seu perfil, veja como o XT
 ## Como o Lenovo XT80 se sai frente a outros esportivos baratos?
 
 Se você ainda está comparando opções econômicas para treinar, vale explorar outras análises do nosso laboratório:
-* Compare o Lenovo XT80 com outro esportivo de gancho barato (como o RS-53) no nosso guia se o [fone H'Maston é bom](/fone-hmaston-e-bom/) ou nas opções abertas da análise se [fone de ouvido Basike é bom](/fone-de-ouvido-basike-e-bom/);
+* Compare o Lenovo XT80 com outro esportivo de gancho barato (como o RS-53) no nosso guia se o [fone H'Maston é bom](/fone-hmaston-e-bom/), nas opções abertas da análise se [fone de ouvido Basike é bom](/fone-de-ouvido-basike-e-bom/), ou confira toda a marca em [fone Lenovo é bom](/fone-lenovo-e-bom/) e no review gamer se o [fone Lenovo GM2 Pro é bom](/fone-lenovo-gm2-pro-e-bom/);
 * Veja seleções completas dedicadas a esportes nos rankings de [melhor fone de ouvido para corrida](/melhor-fone-de-ouvido-para-corrida/), [melhor fone para academia](/melhores-fones-de-ouvido-para-academia/) e [melhores fones Bluetooth baratos](/melhores-fones-de-ouvido-bluetooth-baratos/).
 
 ---

@@ -1,8 +1,8 @@
 ---
 title: "JBL Tune 230NC TWS é bom? Análise sincera e substitutos"
 description: "JBL Tune 230NC TWS é bom em 2026? Analisamos som, ANC, relatos de bateria e por que Tune Flex 2 e Wave Beam 2 valem mais hoje!"
-pubDate: "2026-12-08"
-modDate: "2026-12-08"
+pubDate: "2026-12-21"
+modDate: "2026-12-21"
 category: "melhores"
 author: "Bianca Haru"
 image: "/images/posts/jbl-tune-230nc-tws-e-bom/capa.jpg"
@@ -289,7 +289,7 @@ Auditamos o estoque ativo na **Amazon Brasil**. O Tune 230NC ainda aparece dispo
 Se você não faz questão absoluta do logotipo da JBL e quer extrair ainda mais recursos como **LDAC** ou **Bluetooth 6.0** pagando menos de R$ 200, vale conferir três leituras complementares do nosso portal:
 * Compare a gigante americana contra sua maior rival chinesa no duelo [QCY ou JBL](/qcy-ou-jbl/) ou veja se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/) na versão Pro ANC;
 * Conheça os lançamentos com ANC adaptativo e LDAC na análise se [fone de ouvido Baseus é bom](/fone-de-ouvido-baseus-e-bom/);
-* Veja toda a linha atualizada da marca no ranking de [melhor fone de ouvido Bluetooth JBL](/melhor-fone-de-ouvido-bluetooth-jbl/) e nossa seleção geral dos [melhores fones TWS](/melhores-fones-tws/).
+* Veja toda a linha atualizada da marca no ranking de [melhor fone de ouvido Bluetooth JBL](/melhor-fone-de-ouvido-bluetooth-jbl/), confira também se o [JBL Tune Flex é bom](/jbl-tune-flex-e-bom/) (no design híbrido 2 em 1), se o [JBL Endurance Peak 3 é bom](/jbl-endurance-peak-3-e-bom/) para corrida e nossa seleção geral dos [melhores fones TWS](/melhores-fones-tws/).
 
 ---
 

@@ -31,7 +31,7 @@ A seguir, mostramos cada detalhe do primeiro uso, o significado de todas as luze
 ## Primeiro uso: o que fazer antes de ligar o QCY T13 pela primeira vez
 
 Muitos usuários acham que o QCY T13 veio com defeito de fábrica porque ele não acende nenhuma luz ao tirar do estojo. Em 90% dos casos, o motivo é apenas a proteção de transporte.
-
+zz
 Siga este checklist rápido antes de iniciar o pareamento:
 
 1. **Remova o lacre plástico dos pinos:** retire os dois fones do estojo e olhe na parte inferior das hastes (onde ficam os dois pontinhos dourados). Se houver uma pequena fita plástica transparente ou azulada, puxe-a completamente.
