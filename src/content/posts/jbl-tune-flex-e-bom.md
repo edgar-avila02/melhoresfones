@@ -17,18 +17,18 @@ tags:
 
 Muita gente fica em dúvida entre fones abertos (sem borrachinha, mais confortáveis) e intra-auriculares vedados (que isolam melhor e têm graves mais fortes). A JBL resolveu unir os dois mundos em um só produto, e aí nasceu a busca: **JBL Tune Flex é bom** mesmo ou tentar fazer tudo ao mesmo tempo compromete o resultado?
 
-O **JBL Tune Flex** ficou famoso justamente pelo **design híbrido 2 em 1**: você pode usá-lo com a ponteira aberta estilo AirPods para trabalhar o dia todo sem pressão na orelha, ou encaixar as ponteiras fechadas de silicone da caixa para ativar vedação e aproveitar o **Cancelamento Ativo de Ruído (ANC)** no transporte público.
+O JBL Tune Flex ficou famoso justamente pelo design híbrido 2 em 1: você pode usá-lo com a ponteira aberta estilo AirPods para trabalhar o dia todo sem pressão na orelha, ou encaixar as ponteiras fechadas de silicone da caixa para ativar vedação e aproveitar o Cancelamento Ativo de Ruído (ANC) no transporte público.
 
-Mas há um ponto fundamental antes de abrir a carteira hoje: na nossa auditoria da Amazon Brasil, o **JBL Tune Flex (1ª geração)** na loja oficial aparece por **R$ 531**, enquanto a geração nova **JBL Tune Flex 2** (com Bluetooth 5.3, IP54, 48h de bateria, multiponto e Áudio Espacial) está custando **R$ 384 a R$ 397**! Vamos mostrar tudo o que você precisa saber sobre os dois.
+Mas há um ponto fundamental antes de abrir a carteira hoje: na nossa auditoria da Amazon Brasil, o JBL Tune Flex (1ª geração) na loja oficial aparece por R$ 531, enquanto a geração nova JBL Tune Flex 2 (com Bluetooth 5.3, IP54, 48h de bateria, multiponto e Áudio Espacial) está custando R$ 384 a R$ 397! Vamos mostrar tudo o que você precisa saber sobre os dois.
 
 ---
 
 ## Veredito rápido: o JBL Tune Flex é bom e vale a pena?
 
-**Sim, a proposta híbrida do JBL Tune Flex é boa e muito versátil, mas hoje o JBL Tune Flex 2 entrega mais tecnologia custando mais de R$ 130 a menos.**
+Sim, a proposta híbrida do JBL Tune Flex é boa e muito versátil, mas hoje o JBL Tune Flex 2 entrega mais tecnologia custando mais de R$ 130 a menos.
 
-* **O que agrada de verdade:** drivers grandes de **12 mm** com som encorpado, liberdade de alternar entre uso aberto e fechado (ajustando a equalização no app *JBL Headphones*), boa bateria de 32h (na 1ª gen) ou até 48h (na 2ª gen) e acabamento leve.
-* **Limitações honestas:** no **modo aberto**, o ANC quase não isola ruídos fortes e o encaixe fica mais solto para exercícios; o **microfone em ambientes muito barulhentos** apenas cumpre o básico; e há relatos de usuários antigos sobre **desgaste desigual de bateria após 1 a 2 anos** em unidades da 1ª geração (problema típico de projetos de 2022/2023).
+* O que agrada de verdade: drivers grandes de 12 mm com som encorpado, liberdade de alternar entre uso aberto e fechado (ajustando a equalização no app *JBL Headphones*), boa bateria de 32h (na 1ª gen) ou até 48h (na 2ª gen) e acabamento leve.
+* Limitações honestas: no modo aberto, o ANC quase não isola ruídos fortes e o encaixe fica mais solto para exercícios; o microfone em ambientes muito barulhentos apenas cumpre o básico; e há relatos de usuários antigos sobre desgaste desigual de bateria após 1 a 2 anos em unidades da 1ª geração (problema típico de projetos de 2022/2023).
 
 ---
 
@@ -38,15 +38,15 @@ Como o Google e as lojas misturam os dois modelos, compare lado a lado exatament
 
 | Especificação | JBL Tune Flex (1ª geração) | JBL Tune Flex 2 (Geração Atual) |
 | :--- | :--- | :--- |
-| **Design híbrido (aberto ou fechado)** | Sim (ponteiras abertas + 3 fechadas) | **Sim (aprimorado + ajuste no app)** |
-| **Tamanho dos drivers** | 12 mm dinâmico | 12 mm dinâmico + **Áudio Espacial** |
-| **Cancelamento Ativo (ANC)** | ANC ativo + Smart Ambient | **ANC Adaptativo + Smart Ambient** |
-| **Versão Bluetooth** | Bluetooth 5.2 | **Bluetooth 5.3 + Conexão Multiponto** |
-| **Microfones** | 4 microfones | **6 microfones** |
-| **Resistência à água e poeira** | IPX4 (apenas respingos) | **IP54 (poeira + suor/respingos)** |
-| **Bateria total (ANC off)** | Até 32 horas (8h + 24h) | **Até 48 horas (12h + 36h)** |
-| **Personalização sonora** | Equalizador no app JBL | Equalizador + **Personi-Fi 3.0** |
-| **Faixa de preço Amazon BR** | ~R$ 531 (Loja JBL Oficial) | **R$ 385 a R$ 397** |
+| Design híbrido (aberto ou fechado) | Sim (ponteiras abertas + 3 fechadas) | Sim (aprimorado + ajuste no app) |
+| Tamanho dos drivers | 12 mm dinâmico | 12 mm dinâmico + Áudio Espacial |
+| Cancelamento Ativo (ANC) | ANC ativo + Smart Ambient | ANC Adaptativo + Smart Ambient |
+| Versão Bluetooth | Bluetooth 5.2 | Bluetooth 5.3 + Conexão Multiponto |
+| Microfones | 4 microfones | 6 microfones |
+| Resistência à água e poeira | IPX4 (apenas respingos) | IP54 (poeira + suor/respingos) |
+| Bateria total (ANC off) | Até 32 horas (8h + 24h) | Até 48 horas (12h + 36h) |
+| Personalização sonora | Equalizador no app JBL | Equalizador + Personi-Fi 3.0 |
+| Faixa de preço Amazon BR | ~R$ 531 (Loja JBL Oficial) | R$ 385 a R$ 397 |
 
 ---
 
@@ -61,24 +61,24 @@ Como o Google e as lojas misturam os dois modelos, compare lado a lado exatament
 
 ### 1. O segredo do modo aberto vs modo fechado (e o efeito no ANC)
 Este é o detalhe que define se você vai amar ou se decepcionar com o Tune Flex:
-* **Com a ponteira aberta:** o fone repousa suavemente na concha da orelha sem entrar no canal auditivo. É ótimo para trabalhar ouvindo colegas e telefone tocar, mas **o ANC fica bem discreto** (reduz um pouco o zumbido de ar-condicionado, mas deixa vozes e rua passarem) e os subgraves perdem força.
-* **Com as ponteiras fechadas de silicone (P, M ou G):** basta trocar a ponteira e avisar no aplicativo **JBL Headphones** que você mudou para o *Modo de Vedação*. Na hora, o app recalibra a curva acústica, os graves ficam bem mais profundos e o **ANC ganha força real** para abafar ônibus, metrô e escritório movimentado.
+* Com a ponteira aberta: o fone repousa suavemente na concha da orelha sem entrar no canal auditivo. É ótimo para trabalhar ouvindo colegas e telefone tocar, mas o ANC fica bem discreto (reduz um pouco o zumbido de ar-condicionado, mas deixa vozes e rua passarem) e os subgraves perdem força.
+* Com as ponteiras fechadas de silicone (P, M ou G): basta trocar a ponteira e avisar no aplicativo JBL Headphones que você mudou para o *Modo de Vedação*. Na hora, o app recalibra a curva acústica, os graves ficam bem mais profundos e o ANC ganha força real para abafar ônibus, metrô e escritório movimentado.
 
 ### 2. Qualidade sonora: drivers de 12 mm fazem diferença
-Enquanto a maioria dos fones TWS usa drivers de 6 a 10 mm, o **JBL Tune Flex** (tanto 1 quanto 2) usa **drivers amplos de 12 mm**. Isso entrega um palco sonoro mais aberto e graves quentes com a assinatura **JBL Pure Bass**, mantendo vocais nítidos em pop, MPB, sertanejo, rock e podcasts. No Tune Flex 2, o recurso **Personi-Fi 3.0** ainda cria um perfil sonoro sob medida para a sua audição.
+Enquanto a maioria dos fones TWS usa drivers de 6 a 10 mm, o JBL Tune Flex (tanto 1 quanto 2) usa drivers amplos de 12 mm. Isso entrega um palco sonoro mais aberto e graves quentes com a assinatura JBL Pure Bass, mantendo vocais nítidos em pop, MPB, sertanejo, rock e podcasts. No Tune Flex 2, o recurso Personi-Fi 3.0 ainda cria um perfil sonoro sob medida para a sua audição.
 
 ### 3. Bateria real e recarga rápida
-Na 1ª geração, são **8 horas nos fones** (6h com ANC) somando **32 horas totais** com o estojo. Na 2ª geração, o salto foi expressivo: até **12 horas nos fones** (8h com ANC) chegando a **48 horas combinadas**, com recarga rápida onde 10 minutos na case rendem até 2 horas extras.
+Na 1ª geração, são 8 horas nos fones (6h com ANC) somando 32 horas totais com o estojo. Na 2ª geração, o salto foi expressivo: até 12 horas nos fones (8h com ANC) chegando a 48 horas combinadas, com recarga rápida onde 10 minutos na case rendem até 2 horas extras.
 
-Um alerta importante que aparece em fóruns e no Reclame Aqui sobre a **1ª geração (lançada em 2023)**: alguns usuários relataram desgaste acelerado de um dos lados após 12 a 18 meses de uso intenso. Escolher o **Tune Flex 2** (projeto recém-fabricado de 2025/2026) evita comprar bateria envelhecida em prateleira, exatamente como apontamos ao avaliar se o [JBL Tune 230NC TWS é bom](/jbl-tune-230nc-tws-e-bom/).
+Um alerta importante que aparece em fóruns e no Reclame Aqui sobre a 1ª geração (lançada em 2023): alguns usuários relataram desgaste acelerado de um dos lados após 12 a 18 meses de uso intenso. Escolher o Tune Flex 2 (projeto recém-fabricado de 2025/2026) evita comprar bateria envelhecida em prateleira, exatamente como apontamos ao avaliar se o [JBL Tune 230NC TWS é bom](/jbl-tune-230nc-tws-e-bom/).
 
 ### 4. Microfone e estabilidade Bluetooth
 Em ambientes internos (casa, quarto e escritório), os microfones garantem chamadas claras no WhatsApp, Meet e Zoom. Já em ruas com trânsito pesado e vento, o algoritmo comprime a voz e perde naturalidade, sendo o ponto menos brilhante do conjunto. Em conectividade, o **Bluetooth 5.3 com multiponto** do Tune Flex 2 permite manter o fone ligado ao celular e ao notebook ao mesmo tempo.
 
 ### 5. Qual é melhor: JBL Tune Flex ou JBL Wave Flex?
 Muita gente confunde as duas linhas pelo sobrenome *"Flex"*:
-* **JBL Wave Flex:** é um modelo de entrada mais simples, **100% aberto** (não vem com ponteiras fechadas para vedação) e **não possui ANC ativo**.
-* **JBL Tune Flex / Tune Flex 2:** é de categoria superior, traz o sistema **híbrido 2 em 1** (aberto + fechado), **ANC ativo** e aplicativo mais completo com mais recursos sonoros.
+* JBL Wave Flex: é um modelo de entrada mais simples, 100% aberto (não vem com ponteiras fechadas para vedação) e não possui ANC ativo.
+* JBL Tune Flex / Tune Flex 2: é de categoria superior, traz o sistema híbrido 2 em 1 (aberto + fechado), ANC ativo e aplicativo mais completo com mais recursos sonoros.
 
 ---
 
@@ -114,8 +114,8 @@ Auditamos hoje os preços reais com Buy Box ativo na Amazon Brasil. Confira as t
       <span class="afpb__highlight_badge">🏆 Melhor compra (2ª geração mais nova e ~R$ 134 mais barata!)</span>
       <h3 class="title_tag">1 - JBL Tune Flex 2 (ANC adaptativo, IP54, 48h e multiponto)</h3>
       <div class="product_description">
-        <p>Custando por volta de <strong>R$ 385 a R$ 397</strong> na Amazon Brasil (média de <strong>4,5 estrelas em mais de 2.260 avaliações</strong>), o <strong>JBL Tune Flex 2</strong> supera a primeira geração em absolutamente tudo pagando bem menos.</p>
-        <p>Traz drivers de <strong>12 mm</strong>, design híbrido aberto/fechado, <strong>Bluetooth 5.3 com multiponto</strong>, <strong>6 microfones</strong>, <strong>IP54</strong>, <strong>Áudio Espacial</strong>, <strong>Personi-Fi 3.0</strong> e até <strong>48 horas combinadas</strong>.</p>
+        <p>Custando por volta de R$ 385 a R$ 397 na Amazon Brasil (média de 4,5 estrelas em mais de 2.260 avaliações), o JBL Tune Flex 2 supera a primeira geração em absolutamente tudo pagando bem menos.</p>
+        <p>Traz drivers de 12 mm, design híbrido aberto/fechado, Bluetooth 5.3 com multiponto, 6 microfones, IP54, Áudio Espacial, Personi-Fi 3.0 e até 48 horas combinadas.</p>
       </div>
     </div>
   </div>
@@ -155,7 +155,7 @@ Auditamos hoje os preços reais com Buy Box ativo na Amazon Brasil. Confira as t
       <span class="afpb__highlight_badge">💰 Melhor economia JBL com ANC e haste (~R$ 249)</span>
       <h3 class="title_tag">2 - JBL Wave Beam 2 ANC (intra-auricular fechado, IP54 e 40h)</h3>
       <div class="product_description">
-        <p>Se você sabe que prefere sempre o encaixe vedado com borrachinhas e quer economizar cerca de R$ 140 frente ao Tune Flex 2, o <strong>JBL Wave Beam 2</strong> (faixa de <strong>R$ 249</strong>) entrega <strong>ANC ativo</strong>, <strong>IP54</strong>, <strong>multiponto</strong> e <strong>40 horas de bateria</strong> em um estojo fechado muito prático.</p>
+        <p>Se você sabe que prefere sempre o encaixe vedado com borrachinhas e quer economizar cerca de R$ 140 frente ao Tune Flex 2, o JBL Wave Beam 2 (faixa de R$ 249) entrega ANC ativo, IP54, multiponto e 40 horas de bateria em um estojo fechado muito prático.</p>
         <p>E se você prefere formato minúsculo sem haste, compare também com nossa análise se o <a href="/fone-jbl-wave-buds-e-bom/">fone JBL Wave Buds é bom</a>.</p>
       </div>
     </div>
@@ -196,7 +196,7 @@ Auditamos hoje os preços reais com Buy Box ativo na Amazon Brasil. Confira as t
       <span class="afpb__highlight_badge">📦 1ª Geração Oficial (Loja JBL Oficial | 4,1★)</span>
       <h3 class="title_tag">3 - JBL Tune Flex TWS (1ª geração, 32h, IPX4 e modo híbrido)</h3>
       <div class="product_description">
-        <p>O <strong>JBL Tune Flex original (1ª geração)</strong> ainda segue listado pela própria <strong>Loja JBL Oficial</strong> na Amazon Brasil, mas hoje custa por volta de <strong>R$ 531</strong> (4,1 estrelas em mais de 1.640 avaliações).</p>
+        <p>O JBL Tune Flex original (1ª geração) ainda segue listado pela própria Loja JBL Oficial na Amazon Brasil, mas hoje custa por volta de R$ 531 (4,1 estrelas em mais de 1.640 avaliações).</p>
         <p>Como a geração 2 está mais barata e superior em bateria, proteção e microfones, só vale considerar a 1ª geração caso ela entre em liquidação forte abaixo de R$ 300. Antes de fechar pedido em qualquer vendedor, confira também nosso checklist de <a href="/como-saber-se-a-jbl-e-original/">como saber se a JBL é original</a>.</p>
       </div>
     </div>
@@ -241,7 +241,7 @@ Auditamos hoje os preços reais com Buy Box ativo na Amazon Brasil. Confira as t
 Funciona bem quando você instala as **ponteiras fechadas de silicone** e ativa o modo vedado no aplicativo JBL Headphones, atenuando motores de ônibus, ar-condicionado e conversas distantes. No modo aberto (sem vedação), o efeito é bem suave e serve apenas para reduzir ruídos leves.
 
 ### O JBL Tune Flex é bom para academia e corrida?
-Com a ponteira de silicone fechada, ele segura bem em musculação e caminhadas (especialmente o Tune Flex 2 com proteção **IP54**). Para corridas de alta intensidade ou treinos de salto, fones com gancho ou aleta esportiva (como a linha Endurance) oferecem fixação muito mais segura.
+Com a ponteira de silicone fechada, ele segura bem em musculação e caminhadas (especialmente o Tune Flex 2 com proteção IP54). Para corridas de alta intensidade ou treinos de salto, fones com gancho ou aleta esportiva (como a linha Endurance) oferecem fixação muito mais segura.
 
 ### Como conectar e resolver falhas de pareamento no JBL Tune Flex?
 Se um lado desconectar ou o app não reconhecer o fone, consulte nossos tutoriais práticos de [como conectar fone de ouvido JBL no celular](/como-conectar-fone-de-ouvido-jbl-no-celular/) e [como resetar fone Bluetooth](/como-resetar-fone-bluetooth/).
@@ -252,4 +252,4 @@ Se um lado desconectar ou o app não reconhecer o fone, consulte nossos tutoriai
 
 **Sim, a linha Tune Flex entrega uma das ideias mais práticas do mercado TWS**, especialmente para quem alterna entre trabalho (modo aberto confortável) e transporte/música (modo vedado com ANC).
 
-Porém, **não pague mais caro pela 1ª geração antiga**: vá direto no <a href="/jbl-tune-flex-2/" target="_blank" rel="nofollow noopener"><strong>JBL Tune Flex 2</strong></a> (mais moderno, com 48h, IP54 e multiponto custando menos), ou economize levando o <a href="/jbl-wave-beam-2/" target="_blank" rel="nofollow noopener"><strong>JBL Wave Beam 2 ANC</strong></a> se você já prefere uso 100% intra-auricular.
+Porém, não pague mais caro pela 1ª geração antiga: vá direto no <a href="/jbl-tune-flex-2/" target="_blank" rel="nofollow noopener">JBL Tune Flex 2</a> (mais moderno, com 48h, IP54 e multiponto custando menos), ou economize levando o <a href="/jbl-wave-beam-2/" target="_blank" rel="nofollow noopener">JBL Wave Beam 2 ANC</a> se você já prefere uso 100% intra-auricular.

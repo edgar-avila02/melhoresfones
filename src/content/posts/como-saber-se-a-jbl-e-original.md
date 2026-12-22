@@ -17,7 +17,7 @@ tags:
 
 ## Resposta rápida: o jeito mais seguro de saber se a JBL é original
 
-Para descobrir rapidamente **como saber se a JBL é original**, comece pelo teste mais difícil de falsificar hoje: **conecte o aparelho no aplicativo oficial da marca** (*JBL Headphones* para fones compatíveis ou *JBL Portable* para caixas de som). Réplicas comuns e falsificações "primeira linha" conectam no Bluetooth do celular, mas **não são reconhecidas dentro do app oficial da JBL**.
+Para descobrir rapidamente **como saber se a JBL é original**, comece pelo teste mais difícil de falsificar hoje: conecte o aparelho no aplicativo oficial da marca (*JBL Headphones* para fones compatíveis ou *JBL Portable* para caixas de som). Réplicas comuns e falsificações "primeira linha" conectam no Bluetooth do celular, mas não são reconhecidas dentro do app oficial da JBL.
 
 Se o modelo for uma versão mais básica sem suporte a aplicativo (como alguns fones cabeados ou headphones antigos), valide imediatamente quatro pontos objetivos na sequência:
 
@@ -26,7 +26,7 @@ Se o modelo for uma versão mais básica sem suporte a aplicativo (como alguns f
 3. **Acabamento do logo e das entradas:** o logotipo JBL original é perfeitamente alinhado e bem fixado, sem sobras de cola, e as portas de carregamento trazem recorte preciso (sem entrada para cartão microSD ou rádio FM escondido).
 4. **Som limpo em volume alto:** o áudio legítimo mantém graves encorpados sem chiado metálico, além de emitir os tons de inicialização próprios da JBL em vez de voz robótica em inglês quebrado.
 
-Abaixo, detalhamos os **9 testes de bancada** que usamos para auditar fones intra-auriculares TWS, headphones over-ear e caixas portáteis JBL antes de aprovar qualquer unidade.
+Abaixo, detalhamos os 9 testes de bancada que usamos para auditar fones intra-auriculares TWS, headphones over-ear e caixas portáteis JBL antes de aprovar qualquer unidade.
 
 ---
 
@@ -34,7 +34,7 @@ Abaixo, detalhamos os **9 testes de bancada** que usamos para auditar fones intr
 
 A JBL lidera o volume de buscas em áudio portátil no país há anos, o que tornou seus modelos mais vendidos (como Tune 510BT, Tune 520BT, Wave Buds, Tune 230NC, Go, Flip, Charge e Boombox) o alvo número um de falsificadores em marketplaces e feiras populares.
 
-Nos últimos dois anos, as cópias evoluíram bastante por fora: muitas já imitam o papelão colorido da caixa, trazem cabo laranja e até estampam um logotipo parecido. Por isso, confiar apenas na aparência da foto do anúncio não basta mais. A verificação real exige cruzar **software, engenharia física e procedência**.
+Nos últimos dois anos, as cópias evoluíram bastante por fora: muitas já imitam o papelão colorido da caixa, trazem cabo laranja e até estampam um logotipo parecido. Por isso, confiar apenas na aparência da foto do anúncio não basta mais. A verificação real exige cruzar software, engenharia física e procedência.
 
 ---
 
@@ -45,10 +45,10 @@ Aplique os nove critérios abaixo na ordem. Se o aparelho falhar em dois ou mais
 ### 1. Teste definitivo no aplicativo oficial (JBL Headphones e JBL Portable)
 Este é o filtro número um para qualquer fone ou caixa moderna da marca.
 
-* **Para fones de ouvido Bluetooth compatíveis** (linhas Wave 2, Tune Buds/Beam/Flex, Live, Tour, Endurance e Tune 520BT/720BT): baixe o app oficial **JBL Headphones** na Google Play ou App Store.
-* **Para caixas de som compatíveis** (Flip, Charge, Pulse, Xtreme e Boombox): instale o app oficial **JBL Portable**.
+* Para fones de ouvido Bluetooth compatíveis (linhas Wave 2, Tune Buds/Beam/Flex, Live, Tour, Endurance e Tune 520BT/720BT): baixe o app oficial JBL Headphones na Google Play ou App Store.
+* Para caixas de som compatíveis (Flip, Charge, Pulse, Xtreme e Boombox): instale o app oficial JBL Portable.
 
-Pareie o produto no celular e abra o aplicativo. O dispositivo original é detectado automaticamente com foto exata do modelo, nível individual de bateria, equalizador personalizável e opção de atualização de firmware. **Se o app ficar procurando indefinidamente ou não listar o aparelho mesmo conectado ao Bluetooth, o sinal de alerta é máximo.**
+Pareie o produto no celular e abra o aplicativo. O dispositivo original é detectado automaticamente com foto exata do modelo, nível individual de bateria, equalizador personalizável e opção de atualização de firmware. Se o app ficar procurando indefinidamente ou não listar o aparelho mesmo conectado ao Bluetooth, o sinal de alerta é máximo.
 
 <div class="wp-block-image">
   <figure>
@@ -60,23 +60,23 @@ Pareie o produto no celular e abra o aplicativo. O dispositivo original é detec
 ### 2. Número de série (Serial Number) e selo da Anatel
 Todo fone ou caixa JBL original possui um **número de série único**, geralmente composto por letras e números (ex: iniciando com duas letras seguidas de números).
 
-* **Nos headphones:** costuma vir impresso na parte interna da haste ajustável (dobrando ou estendendo a alça) ou sob a almofada.
-* **Nos fones TWS:** aparece gravado na parte interna da tampa ou na base do estojo de carregamento.
-* **Nas caixas de som:** fica próximo à aba de vedação das portas USB ou na base emborrachada.
+* Nos headphones: costuma vir impresso na parte interna da haste ajustável (dobrando ou estendendo a alça) ou sob a almofada.
+* Nos fones TWS: aparece gravado na parte interna da tampa ou na base do estojo de carregamento.
+* Nas caixas de som: fica próximo à aba de vedação das portas USB ou na base emborrachada.
 
-Confira se o serial gravado no corpo do produto é **exatamente igual** ao código de barras colado na caixa. Em réplicas baratas, o serial simplesmente não existe no produto, aparece borrado ou se repete idêntico em várias unidades diferentes. Nos produtos comercializados oficialmente no Brasil, verifique também o **selo e código de homologação da Anatel** na embalagem ou no manual.
+Confira se o serial gravado no corpo do produto é exatamente igual ao código de barras colado na caixa. Em réplicas baratas, o serial simplesmente não existe no produto, aparece borrado ou se repete idêntico em várias unidades diferentes. Nos produtos comercializados oficialmente no Brasil, verifique também o selo e código de homologação da Anatel na embalagem ou no manual.
 
 ### 3. Peso real na balança e firmeza estrutural
 Se você tiver uma balança digital de cozinha em casa, faça o teste de peso comparando o valor medido com a ficha técnica oficial do site da JBL.
 
-Componentes acústicos genuínos (drivers maiores, ímãs de qualidade, bateria com proteção térmica e dobradiças reforçadas) têm massa consistente. Falsificações economizam exatamente nesses itens internos, resultando frequentemente em produtos **15% a 35% mais leves** ou com sensação oca ao dar leves batidinhas no plástico.
+Componentes acústicos genuínos (drivers maiores, ímãs de qualidade, bateria com proteção térmica e dobradiças reforçadas) têm massa consistente. Falsificações economizam exatamente nesses itens internos, resultando frequentemente em produtos 15% a 35% mais leves ou com sensação oca ao dar leves batidinhas no plástico.
 
 ### 4. Logotipo JBL, acabamento e botões
 Examine os detalhes sob boa iluminação natural, especialmente se estiver avaliando um headphone ou estojo TWS:
 
-* **Logotipo:** no original, as letras **JBL** têm tipografia limpa, ponto de exclamação reto, proporção exata e encaixe nivelado (em relevo ou impresso com tinta fosca resistente). Nas cópias, o emblema pode parecer um adesivo colado torto, desbotado ou soltando nas pontas.
-* **Almofadas e dobradiças:** headphones originais usam espuma macia bem costurada e articulações silenciosas que não rangem ao abrir. Réplicas costumam ter rebarbas de plástico nas junções e espuma fina que amassa de forma irregular.
-* **Botões:** o clique dos botões de volume e energia no produto original é firme e uniforme, sem folga lateral.
+* Logotipo: no original, as letras JBL têm tipografia limpa, ponto de exclamação reto, proporção exata e encaixe nivelado (em relevo ou impresso com tinta fosca resistente). Nas cópias, o emblema pode parecer um adesivo colado torto, desbotado ou soltando nas pontas.
+* Almofadas e dobradiças: headphones originais usam espuma macia bem costurada e articulações silenciosas que não rangem ao abrir. Réplicas costumam ter rebarbas de plástico nas junções e espuma fina que amassa de forma irregular.
+* Botões: o clique dos botões de volume e energia no produto original é firme e uniforme, sem folga lateral.
 
 <div class="wp-block-image">
   <figure>
@@ -88,31 +88,31 @@ Examine os detalhes sob boa iluminação natural, especialmente se estiver avali
 ### 5. Portas de conexão e recursos que a JBL não coloca
 Este detalhe denuncia réplicas em segundos, tanto em headphones quanto em caixas de som:
 
-* **Entrada para cartão de memória (TF / microSD) e Rádio FM:** fones Bluetooth atuais da JBL (linhas Tune, Wave, Live) e caixas portáteis oficiais (Go, Clip, Flip, Charge, Boombox) **não vêm com slot de cartão microSD nem botão de Rádio FM**. Se o suposto "JBL Tune" ou "JBL Boombox" tiver entrada para cartão SD e porta USB-A antiga para pendrive de MP3, é 100% falso.
-* **Padrão do cabo:** modelos recentes utilizam **USB-C** com acabamento limpo e, em muitos modelos oficiais, o clássico cabo laranja da JBL com conector de qualidade. Cabos micro-USB finos e mal encaixados em lançamentos recentes são forte indício de cópia.
+* Entrada para cartão de memória (TF / microSD) e Rádio FM: fones Bluetooth atuais da JBL (linhas Tune, Wave, Live) e caixas portáteis oficiais (Go, Clip, Flip, Charge, Boombox) não vêm com slot de cartão microSD nem botão de Rádio FM. Se o suposto "JBL Tune" ou "JBL Boombox" tiver entrada para cartão SD e porta USB-A antiga para pendrive de MP3, é 100% falso.
+* Padrão do cabo: modelos recentes utilizam USB-C com acabamento limpo e, em muitos modelos oficiais, o clássico cabo laranja da JBL com conector de qualidade. Cabos micro-USB finos e mal encaixados em lançamentos recentes são forte indício de cópia.
 
 ### 6. Luzes de LED e sons de inicialização
 Ao ligar um fone ou caixa JBL original, você ouve o **timbre característico instrumental da marca** (um som grave e encorpado de acorde curto, seguido de tons discretos ao parear).
 
-A grande maioria das falsificações dispara uma **voz gravada robótica em inglês** (como *"Power on, Bluetooth mode, connected"*) em volume estourado, acompanhada de LEDs piscando forte em azul e vermelho através da carcaça de plástico fino. Nos originais, os LEDs são discretos, difusos e mudam de padrão de forma precisa conforme o nível de bateria e o modo de pareamento.
+A grande maioria das falsificações dispara uma voz gravada robótica em inglês (como *"Power on, Bluetooth mode, connected"*) em volume estourado, acompanhada de LEDs piscando forte em azul e vermelho através da carcaça de plástico fino. Nos originais, os LEDs são discretos, difusos e mudam de padrão de forma precisa conforme o nível de bateria e o modo de pareamento.
 
 ### 7. Embalagem, impressão e manual
 A JBL investe pesado em apresentação gráfica e, nas gerações mais recentes, em embalagens sustentáveis de papelão rígido impresso com tinta de soja.
 
-* A foto do produto na tampa frontal tem **alta definição**, sem pixels estourados nem cores lavadas.
+* A foto do produto na tampa frontal tem alta definição, sem pixels estourados nem cores lavadas.
 * Os textos em inglês e português no verso não possuem erros grosseiros de ortografia, espaçamento quebrado ou fontes misturadas.
 * O berço interno encaixa o fone ou estojo com precisão milimétrica, acompanhado de guia rápido, termo de garantia Harman/JBL e folheto de segurança.
 
 ### 8. Teste de som (JBL Pure Bass vs distorção)
 Coloque uma música com boa presença de subgraves e vocais claros (pop, hip-hop ou rock bem gravado) e suba o volume gradualmente até 80% ou 90%.
 
-* **JBL Original:** entrega graves cheios e controlados (assinatura *JBL Pure Bass*), médios compreensíveis e agudos que não "rasgam" o ouvido mesmo em volume alto.
-* **JBL Falsa:** apresenta som oco, metálico ou abafado, com graves fracos que distorcem assim que o volume passa de 65%, além de chiado de fundo constante quando a música está pausada.
+* JBL Original: entrega graves cheios e controlados (assinatura *JBL Pure Bass*), médios compreensíveis e agudos que não "rasgam" o ouvido mesmo em volume alto.
+* JBL Falsa: apresenta som oco, metálico ou abafado, com graves fracos que distorcem assim que o volume passa de 65%, além de chiado de fundo constante quando a música está pausada.
 
 ### 9. Modelos que não existem e preços muito abaixo do mercado
 Os falsificadores costumam inventar variantes que nunca existiram no catálogo da Harman/JBL, como *"JBL JB950"*, *"JBL Boombox Mini"* ou *"JBL Charge 6 Mini"* vendidos por valores irreais.
 
-Antes de fechar o pedido, confira o preço médio praticado pela loja oficial da JBL e grandes varejistas autorizados. Descontos de 15% a 25% em datas promocionais são normais; já um fone ou caixa sendo vendido pela **metade ou um terço do preço de tabela** em anúncio sem nota fiscal praticamente sempre esconde uma réplica.
+Antes de fechar o pedido, confira o preço médio praticado pela loja oficial da JBL e grandes varejistas autorizados. Descontos de 15% a 25% em datas promocionais são normais; já um fone ou caixa sendo vendido pela metade ou um terço do preço de tabela em anúncio sem nota fiscal praticamente sempre esconde uma réplica.
 
 ---
 
@@ -120,13 +120,13 @@ Antes de fechar o pedido, confira o preço médio praticado pela loja oficial da
 
 | Ponto de verificação | JBL Original | Réplica / Falsa |
 | :--- | :--- | :--- |
-| **App JBL Headphones / Portable** | Reconhece o modelo, bateria e firmware | Não encontra o aparelho no app |
-| **Som ao ligar** | Acorde instrumental característico da JBL | Voz gravada em inglês ("Bluetooth mode") |
-| **Entradas físicas** | Apenas portas oficiais do modelo (USB-C, P2 quando previsto) | Frequentemente traz slot microSD / TF ou Rádio FM |
-| **Número de série** | Único, gravado no corpo e idêntico ao da caixa | Ausente, borrado ou diferente da embalagem |
-| **Peso e construção** | Peso fiel à ficha técnica, plástico fosco firme e sem rebarbas | Mais leve, sensação oca, dobradiças frouxas |
-| **Qualidade de áudio** | Graves encorpados e som limpo até volumes altos | Som metálico, chiado de fundo e distorção acima de 70% |
-| **Nota fiscal e garantia** | NF-e válida e garantia oficial Harman Brasil (12 meses) | Sem NF-e ou apenas "garantia de loja" de 30 dias |
+| App JBL Headphones / Portable | Reconhece o modelo, bateria e firmware | Não encontra o aparelho no app |
+| Som ao ligar | Acorde instrumental característico da JBL | Voz gravada em inglês ("Bluetooth mode") |
+| Entradas físicas | Apenas portas oficiais do modelo (USB-C, P2 quando previsto) | Frequentemente traz slot microSD / TF ou Rádio FM |
+| Número de série | Único, gravado no corpo e idêntico ao da caixa | Ausente, borrado ou diferente da embalagem |
+| Peso e construção | Peso fiel à ficha técnica, plástico fosco firme e sem rebarbas | Mais leve, sensação oca, dobradiças frouxas |
+| Qualidade de áudio | Graves encorpados e som limpo até volumes altos | Som metálico, chiado de fundo e distorção acima de 70% |
+| Nota fiscal e garantia | NF-e válida e garantia oficial Harman Brasil (12 meses) | Sem NF-e ou apenas "garantia de loja" de 30 dias |
 
 ---
 
@@ -149,7 +149,7 @@ Assista ao comparativo em vídeo abaixo para ver de perto os detalhes físicos, 
 
 ## Um produto JBL "Made in China" ou "Made in Vietnam" é original?
 
-**Sim, perfeitamente.** Esse é um dos maiores mitos entre compradores. A JBL pertence ao grupo Harman (subsidiária da Samsung) e fabrica oficialmente grande parte de sua linha global em fábricas certificadas na **China** e no **Vietnã** (além de montagens pontuais na Zona Franca de Manaus para linhas nacionais).
+Sim, perfeitamente. Esse é um dos maiores mitos entre compradores. A JBL pertence ao grupo Harman (subsidiária da Samsung) e fabrica oficialmente grande parte de sua linha global em fábricas certificadas na China e no Vietnã (além de montagens pontuais na Zona Franca de Manaus para linhas nacionais).
 
 Portanto, a inscrição *"Made in China"* ou *"Designed in California / Made in Vietnam"* na caixa não indica pirataria. O que comprova a origem legítima são os testes técnicos de aplicativo, serial, construção e nota fiscal emitida por revendedor autorizado.
 
@@ -159,9 +159,9 @@ Portanto, a inscrição *"Made in China"* ou *"Designed in California / Made in 
 
 Além de jogar dinheiro fora em um som ruim e uma bateria que morre após poucos meses, fones piratas trazem riscos reais no dia a dia:
 
-* **Segurança elétrica:** baterias de lítio sem circuito de proteção térmica podem superaquecer dentro do estojo durante a recarga noturna.
-* **Saúde auditiva:** picos descontrolados de volume e agudos distorcidos aceleram a fadiga auditiva, e ponteiras de silicone industrial sem certificação podem causar irritação no canal do ouvido.
-* **Falta de resistência real à água:** mesmo estampando "IPX4" ou "IP67" na caixa falsa, réplicas não possuem vedação interna de fábrica e queimam no primeiro contato com suor intenso ou chuva.
+* Segurança elétrica: baterias de lítio sem circuito de proteção térmica podem superaquecer dentro do estojo durante a recarga noturna.
+* Saúde auditiva: picos descontrolados de volume e agudos distorcidos aceleram a fadiga auditiva, e ponteiras de silicone industrial sem certificação podem causar irritação no canal do ouvido.
+* Falta de resistência real à água: mesmo estampando "IPX4" ou "IP67" na caixa falsa, réplicas não possuem vedação interna de fábrica e queimam no primeiro contato com suor intenso ou chuva.
 
 Se o seu orçamento estiver mais apertado no momento, vale muito mais comprar um modelo original e bem avaliado de outra marca econômica (como mostramos no comparativo [QCY ou JBL](/qcy-ou-jbl/)) do que arriscar em uma cópia da JBL.
 
@@ -174,13 +174,13 @@ E se você já confirmou que quer um fone original da marca com garantia, confir
 
 ## O que fazer se você descobriu que comprou uma JBL falsa?
 
-Se a compra foi feita pela internet (marketplace, loja online ou aplicativo) e você recebeu o produto há menos de **7 dias corridos**, o Código de Defesa do Consumidor garante o **direito de arrependimento** com reembolso integral, sem custo de frete de devolução.
+Se a compra foi feita pela internet (marketplace, loja online ou aplicativo) e você recebeu o produto há menos de 7 dias corridos, o Código de Defesa do Consumidor garante o direito de arrependimento com reembolso integral, sem custo de frete de devolução.
 
 Mesmo após os 7 dias, vender produto falsificado como original configura vício oculto e prática enganosa:
 
-1. **Reúna provas imediatamente:** grave um vídeo curto mostrando o fone conectado ao Bluetooth e não sendo reconhecido pelo aplicativo oficial *JBL Headphones* ou *JBL Portable*, além de fotos do número de série e da embalagem.
-2. **Abra reclamação na plataforma de compra:** solicite devolução por *"produto diferente do anunciado / suspeita de falsificação"* anexando as provas.
-3. **Peça estorno via banco ou Procon:** se o vendedor recusar a devolução, acione o suporte do marketplace ou o desacordo comercial no cartão de crédito com os protocolos salvos.
+1. Reúna provas imediatamente: grave um vídeo curto mostrando o fone conectado ao Bluetooth e não sendo reconhecido pelo aplicativo oficial *JBL Headphones* ou *JBL Portable*, além de fotos do número de série e da embalagem.
+2. Abra reclamação na plataforma de compra: solicite devolução por *"produto diferente do anunciado / suspeita de falsificação"* anexando as provas.
+3. Peça estorno via banco ou Procon: se o vendedor recusar a devolução, acione o suporte do marketplace ou o desacordo comercial no cartão de crédito com os protocolos salvos.
 
 Caso o seu aparelho seja original mas esteja falhando na hora de parear ou conectar no app, teste limpar a memória interna com nosso tutorial de [como resetar fone Bluetooth](/como-resetar-fone-bluetooth/) e veja o guia de [como conectar fone de ouvido JBL no celular](/como-conectar-fone-de-ouvido-jbl-no-celular/) e [como consertar fone de ouvido JBL Bluetooth](/como-consertar-fone-de-ouvido-jbl-bluetooth/).
 

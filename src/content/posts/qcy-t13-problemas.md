@@ -17,13 +17,13 @@ tags:
 
 ## Resposta rápida: como resolver 90% dos problemas do QCY T13
 
-Na grande maioria dos relatos de **QCY T13 problemas**, como apenas um lado tocando, música picotando, fone que não pareia ou travamento do toque, o defeito não é físico, mas sim uma **perda de sincronia no firmware** ou **sujeira nos pinos de carregamento**.
+Na grande maioria dos relatos de **QCY T13 problemas**, como apenas um lado tocando, música picotando, fone que não pareia ou travamento do toque, o defeito não é físico, mas sim uma perda de sincronia no firmware ou sujeira nos pinos de carregamento.
 
 O procedimento que resolve quase todos os casos leva 30 segundos:
 
-1. No celular, entre em **Bluetooth**, toque no ícone de engrenagem ao lado de **QCY-T13** e escolha **Esquecer / Desparear** (remova também se houver duas entradas).
-2. Coloque os dois fones dentro do estojo com carga e deixe a **tampa aberta**.
-3. Pressione e segure o **botão interno do estojo por 10 segundos** até os LEDs dos fones piscarem rapidamente em vermelho/branco (5 vezes).
+1. No celular, entre em Bluetooth, toque no ícone de engrenagem ao lado de QCY-T13 e escolha Esquecer / Desparear (remova também se houver duas entradas).
+2. Coloque os dois fones dentro do estojo com carga e deixe a tampa aberta.
+3. Pressione e segure o botão interno do estojo por 10 segundos até os LEDs dos fones piscarem rapidamente em vermelho/branco (5 vezes).
 4. Feche a tampa por 5 segundos, abra novamente e faça um novo pareamento limpo no smartphone.
 
 Abaixo, detalhamos o diagnóstico específico e a solução exata para cada um dos 6 problemas mais comuns do QCY T13 (clássico, ANC e Pro ANC).
@@ -35,20 +35,20 @@ Abaixo, detalhamos o diagnóstico específico e a solução exata para cada um d
 Antes de acionar a garantia ou achar que o fone queimou, identifique qual sintoma bate com o seu aparelho e siga a correção correspondente.
 
 ### 1. Um lado está mais baixo que o outro (ou som abafado)
-Esse é um dos problemas mais frequentes após dois ou três meses de uso diário. Na maioria das vezes, a culpa é de **acúmulo microscópico de cera ou poeira na telinha metálica do bocal acústico**, e não de alto-falante queimado.
+Esse é um dos problemas mais frequentes após dois ou três meses de uso diário. Na maioria das vezes, a culpa é de acúmulo microscópico de cera ou poeira na telinha metálica do bocal acústico, e não de alto-falante queimado.
 
-**Como resolver passo a passo:**
+Como resolver passo a passo:
 * Retire a ponteira de silicone e lave apenas a borrachinha com água morna e sabão neutro (seque completamente antes de recolocar).
 * Com o bocal virado para baixo, passe suavemente uma escova de dentes seca de cerdas macias sobre a tela metálica para soltar resíduos sem empurrá-los para dentro.
-* No celular, verifique se o **Balanço de Áudio (Esquerda/Direita)** em *Configurações > Acessibilidade > Audição* não foi movido acidentalmente para um dos lados.
-* Teste também desativar e reativar a opção **Volume Absoluto** nas configurações de Bluetooth do Android.
+* No celular, verifique se o Balanço de Áudio (Esquerda/Direita) em *Configurações > Acessibilidade > Audição* não foi movido acidentalmente para um dos lados.
+* Teste também desativar e reativar a opção Volume Absoluto nas configurações de Bluetooth do Android.
 
 ### 2. QCY T13 só funciona ou só conecta um lado
 Quando cada fone aparece separado na lista Bluetooth ou o lado esquerdo fica mudo enquanto o direito toca normalmente, a ponte interna TWS entre os dois lados foi quebrada.
 
 * Despareie todas as entradas "QCY-T13" do celular e desligue o Bluetooth por 10 segundos.
-* Execute o **reset de fábrica de 10 segundos** no botão do estojo (com os dois fones encaixados e tampa aberta).
-* Retire os **dois fones exatamente ao mesmo tempo** e aguarde 4 segundos antes de buscar no celular. O LED de um dos lados deve parar de piscar, indicando que eles se reconectaram entre si.
+* Execute o reset de fábrica de 10 segundos no botão do estojo (com os dois fones encaixados e tampa aberta).
+* Retire os dois fones exatamente ao mesmo tempo e aguarde 4 segundos antes de buscar no celular. O LED de um dos lados deve parar de piscar, indicando que eles se reconectaram entre si.
 
 Para casos persistentes em outros modelos da fabricante, confira também nosso guia específico para quando o [fone QCY só conecta um lado](/fone-qcy-so-conecta-um-lado/).
 
@@ -65,20 +65,20 @@ Se um dos fones fica sempre em 0% ou não desliga quando você fecha a tampa, o 
 **O que verificar:**
 * Limpe os pinos no fundo do estojo e na base dos fones com um cotonete seco (ou levemente umedecido com álcool isopropílico 70%+, nunca água).
 * Confira se a ponteira de silicone trocada (caso use borrachinha maior ou de espuma) não está impedindo o fone de encaixar totalmente no fundo magnético.
-* Troque o cabo USB-C e teste carregar o estojo em uma **porta USB de computador ou carregador de 5V/1A**. Fontes ultra-rápidas de celular (acima de 33W a 67W) às vezes não negociam carga corretamente com estojos TWS simples.
+* Troque o cabo USB-C e teste carregar o estojo em uma porta USB de computador ou carregador de 5V/1A. Fontes ultra-rápidas de celular (acima de 33W a 67W) às vezes não negociam carga corretamente com estojos TWS simples.
 
 Se a case continuar sem acender nenhum LED na tomada, veja todas as verificações elétricas em nosso artigo dedicado sobre [fone QCY não carrega](/fone-qcy-nao-carrega/).
 
 ### 4. Áudio picotando, travando ou desconectando sozinho
-Cortes intermitentes no som quase sempre têm duas origens: **interferência de rádio na faixa de 2,4 GHz** (roteadores Wi-Fi, micro-ondas, ruas movimentadas) ou **modo de economia de bateria do celular** limitando o Bluetooth.
+Cortes intermitentes no som quase sempre têm duas origens: interferência de rádio na faixa de 2,4 GHz (roteadores Wi-Fi, micro-ondas, ruas movimentadas) ou modo de economia de bateria do celular limitando o Bluetooth.
 
-* **Desative o Modo Gamer quando não estiver jogando:** o modo de baixa latência (3 toques no lado direito) reduz o buffer de áudio, tornando o fone muito mais sensível a engasgos quando o celular está no bolso da calça.
-* **No Android, libere o app QCY da otimização de bateria:** vá em *Configurações > Aplicativos > QCY > Bateria* e marque **Sem restrições**.
-* **Teste alternar o codec Bluetooth:** nas *Opções do Desenvolvedor* do Android (ou nas propriedades do dispositivo Bluetooth), alterne entre **AAC** e **SBC**, pois em alguns smartphones intermediários o codec SBC oferece conexão bem mais estável.
-* **Atualize o firmware pelo app QCY:** abra o aplicativo oficial com os dois fones conectados, vá nas configurações do T13 e verifique se há atualização pendente para correção de bugs de conectividade.
+* Desative o Modo Gamer quando não estiver jogando: o modo de baixa latência (3 toques no lado direito) reduz o buffer de áudio, tornando o fone muito mais sensível a engasgos quando o celular está no bolso da calça.
+* No Android, libere o app QCY da otimização de bateria: vá em *Configurações > Aplicativos > QCY > Bateria* e marque Sem restrições.
+* Teste alternar o codec Bluetooth: nas *Opções do Desenvolvedor* do Android (ou nas propriedades do dispositivo Bluetooth), alterne entre AAC e SBC, pois em alguns smartphones intermediários o codec SBC oferece conexão bem mais estável.
+* Atualize o firmware pelo app QCY: abra o aplicativo oficial com os dois fones conectados, vá nas configurações do T13 e verifique se há atualização pendente para correção de bugs de conectividade.
 
 ### 5. QCY T13 não liga ou não responde ao toque
-Antes de considerar o fone morto, confirme se você está segurando a área touch pelo tempo correto (**1,5 segundo**) e se os fones não ficaram fora do estojo sem bateria.
+Antes de considerar o fone morto, confirme se você está segurando a área touch pelo tempo correto (1,5 segundo) e se os fones não ficaram fora do estojo sem bateria.
 
 Se quiser revisar todos os gestos oficiais, o mapa de LEDs e o despertar inicial do aparelho, [clique aqui](/como-ligar-o-qcy-t13/) para conferir o guia completo de como ligar o QCY T13.
 
@@ -102,10 +102,10 @@ Quando ajustes simples não resolvem, o reset completo limpa a tabela de pareame
   </figure>
 </div>
 
-**Passo a passo exato:**
-1. Remova o **QCY-T13** da lista de dispositivos salvos no celular e no computador.
+Passo a passo exato:
+1. Remova o QCY-T13 da lista de dispositivos salvos no celular e no computador.
 2. Encaixe ambos os fones dentro do estojo (confirme que os LEDs vermelhos acendem brevemente indicando contato).
-3. Mantenha a **tampa aberta** e pressione o botão circular interno do estojo por **10 segundos ininterruptos**.
+3. Mantenha a tampa aberta e pressione o botão circular interno do estojo por 10 segundos ininterruptos.
 4. Aguarde os LEDs piscarem rapidamente (vermelho e branco / azul 5 vezes) e só solte o botão depois dessa piscada rápida.
 5. Feche o estojo por 5 segundos, abra novamente e faça o pareamento como se o fone fosse novo.
 
@@ -132,9 +132,9 @@ Assista abaixo à demonstração em tempo real do reset de fábrica para confirm
 
 Se você já fez a limpeza dos pinos, testou outro cabo de carga, atualizou o firmware e realizou o reset de 10 segundos em dois celulares diferentes, fique atento a sinais de defeito físico irreversível:
 
-* **Bateria durando menos de 30 minutos** após 100% de carga completa (degradação avançada da célula de íon-lítio).
-* **Chiado metálico constante ou driver mudo** mesmo após limpar a tela do bocal e resetar o fone.
-* **Estojo esquentando excessivamente** durante a recarga com fonte comum de 5V.
+* Bateria durando menos de 30 minutos após 100% de carga completa (degradação avançada da célula de íon-lítio).
+* Chiado metálico constante ou driver mudo mesmo após limpar a tela do bocal e resetar o fone.
+* Estojo esquentando excessivamente durante a recarga com fonte comum de 5V.
 
 Nesses cenários, acione a garantia do vendedor ou da loja oficial com a nota fiscal em mãos. Se o seu fone já passou do período de garantia e você está avaliando atualizar para a nova versão Pro ou outra marca, veja nossa análise se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/) em 2026 ou compare as duas marcas mais buscadas no guia [QCY ou JBL](/qcy-ou-jbl/).
 

@@ -82,16 +82,18 @@ Para cada produto analisado em artigos de ranking / comparativos, siga a estrutu
 
 ### 🔗 Regra Obrigatória de Pretty Links no Corpo do Texto (Produtos vs Artigos)
 
-Todo link de **produto** mencionado no corpo do texto (introdução, comparativos, descrições de cards, FAQs ou veredito final) **DEVE** ser um **Pretty Link cadastrado em `src/data/pretty-links.csv`** escrito em HTML completo com `target="_blank" rel="nofollow noopener"`:
+Todo link de **produto** mencionado no corpo do texto (introdução, comparativos, descrições de cards, FAQs ou veredito final) **DEVE** ser um **Pretty Link cadastrado em `src/data/pretty-links.csv`** escrito em HTML completo com `target="_blank" rel="nofollow noopener"` e **SEM negrito**:
 
-- ✅ **Certo (Link de Produto no texto):**
-  `<a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener"><strong>QCY T13 Pro ANC</strong></a>`
-- ✅ **Certo (Linkagem Interna para Artigo do Blog):**
+- ✅ **Certo (Link de Produto no texto, sem negrito):**
+  `<a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener">QCY T13 Pro ANC</a>`
+- ✅ **Certo (Linkagem Interna para Artigo do Blog, sem negrito):**
   `veja nossa análise completa se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/)`
+- ❌ **Errado (Link em negrito):**
+  `<a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener"><strong>QCY T13 Pro ANC</strong></a>`, `<strong><a href="/qcy-t13-pro-anc/">QCY T13 Pro ANC</a></strong>` ou `**[fone QCY T13 é bom](/fone-qcy-t13-e-bom/)**`
 - ❌ **Errado (URL bruta de loja ou encurtador):**
   `https://www.amazon.com.br/dp/...` ou `https://amzn.to/...`
 - ❌ **Errado (Pretty Link em Markdown sem atributos de afiliado):**
-  `**[QCY T13 Pro ANC](/qcy-t13-pro-anc/)**` (abre na mesma aba e perde `rel="nofollow noopener"`)
+  `[QCY T13 Pro ANC](/qcy-t13-pro-anc/)` (abre na mesma aba e perde `rel="nofollow noopener"`)
 - ❌ **Errado (Nome seco de produto apontando para artigo em vez de Pretty Link):**
   `o [QCY T13](/fone-qcy-t13-e-bom/) entrega som mais limpo` (sempre use o Pretty Link no nome do produto e cite o artigo com âncora editorial clara).
 
@@ -103,6 +105,11 @@ Todo link de **produto** mencionado no corpo do texto (introdução, comparativo
 - O alcance da **Meta de Palavras** deve vir da explicação aprofundada dos componentes acústicos, comportamento sonoro e orientações práticas de uso.
 - Aborde métricas reais: diâmetro dos drivers (ex: 10mm, 40mm), versão Bluetooth (5.2, 5.3, 5.4), autonomia com e sem ANC, tempo de recarga rápida.
 - 🚫 **PROIBIDO usar travessões (`—`, `–`) ou traços (` - `) desnecessários no texto:** o abuso de travessões no meio de frases é um dos vícios mais evidentes de texto gerado por IA. Use sempre pontuação natural do português (vírgula, ponto final, ponto e vírgula ou dois-pontos) e `"a"` em faixas numéricas (ex: `30h a 50h`, nunca `30h–50h`). Reserve o hífen apenas para palavras compostas corretas (`custo-benefício`, `intra-auricular`, `over-ear`, `USB-C`).
+- 🚫 **PROIBIDO usar negrito em links e excesso de negrito no texto (vício de IA):** o texto cheio de palavras picotadas em `**negrito**` cansa a leitura e denuncia escrita robótica. Siga estritamente:
+  - **ZERO negrito em links:** nunca coloque `<strong>`, `<b>` ou `**...**` dentro ou envolvendo qualquer link (`<a>` ou `[texto](url)`). A cor e o sublinhado do link já fazem o destaque visual.
+  - **ZERO negrito em cards de produto (`.product_description`), células de tabela (`| ... |` / `<td>`) e cabeçalhos (`H2`/`H3`/`H4`).**
+  - **ZERO negrito automático em todo item de lista com bullets (`- Item:`):** não coloque rótulos em negrito em listas longas ou repetitivas.
+  - **Uso cirúrgico e raro na prosa:** reserve o negrito para no máximo **1 termo curto isolado** apenas onde o destaque realmente ajuda (ex: um aviso crítico, um rótulo curto de passo numerado ou o veredito), respeitando **no máximo 1 negrito por parágrafo** e o **teto máximo de 10 negritos no artigo inteiro**.
 
 ### 2. Conceitos Técnicos Essenciais a Explorar
 - **Palco Sonoro (Soundstage):** Amplitude do campo estéreo e posicionamento tridimensional dos instrumentos.

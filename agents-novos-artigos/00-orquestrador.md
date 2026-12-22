@@ -102,25 +102,26 @@ Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**:
 ## 🚨 REGRA Nº 0.2 DO ORQUESTRADOR (INEGOCIÁVEL): PRETTY LINKS OBRIGATÓRIOS EM BOTÕES E NO CORPO DO TEXTO (SLUG DO PRODUTO + REDIRECT 301)
 
 Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**, do **Agente 02** e do **Agente 03**:
-- **Pretty Links em 100% dos Links de Produtos (Botões E Texto Corrido):** Todos os botões de conversão `.afpb__btn` **e todas as menções clicáveis a produtos no meio do texto** (comparativos, cards, FAQs e veredito final) **DEVEM obrigatoriamente usar Pretty Links internos** no formato HTML completo:
+- **Pretty Links em 100% dos Links de Produtos (Botões E Texto Corrido):** Todos os botões de conversão `.afpb__btn` **e todas as menções clicáveis a produtos no meio do texto** (comparativos, cards, FAQs e veredito final) **DEVEM obrigatoriamente usar Pretty Links internos** no formato HTML completo **SEM negrito**:
   ```html
-  <a href="/[slug-do-produto]/" target="_blank" rel="nofollow noopener"><strong>Nome do Produto</strong></a>
+  <a href="/[slug-do-produto]/" target="_blank" rel="nofollow noopener">Nome do Produto</a>
   ```
 - 🚫 **TERMINANTEMENTE PROIBIDO:**
   1. Colocar URLs brutas da Amazon (`https://www.amazon.com.br/dp/...`) ou encurtadores externos (`amzn.to`) em botões ou no corpo do texto.
   2. Escrever Pretty Links de produtos em Markdown simples (`[QCY T13](/qcy-t13/)` ou `**[QCY T13](/qcy-t13/)**`), pois o Markdown não adiciona `target="_blank" rel="nofollow noopener"`.
-  3. Usar o **nome seco de um produto** como âncora apontando para um artigo do blog (ex: `[QCY T13](/fone-qcy-t13-e-bom/)` ❌). Quando o texto âncora for um modelo de produto, o destino **DEVE** ser o Pretty Link de afiliado do produto (`<a href="/qcy-t13/" target="_blank" rel="nofollow noopener"><strong>QCY T13</strong></a>` ✅).
-  4. Inventar um slug de Pretty Link sem cadastrá-lo em `src/data/pretty-links.csv` e compilar `public/_redirects`.
+  3. Colocar `<strong>`, `<b>` ou `**...**` dentro ou envolvendo qualquer link (seja Pretty Link de produto ou link interno editorial).
+  4. Usar o **nome seco de um produto** como âncora apontando para um artigo do blog (ex: `[QCY T13](/fone-qcy-t13-e-bom/)` ❌). Quando o texto âncora for um modelo de produto, o destino **DEVE** ser o Pretty Link de afiliado do produto (`<a href="/qcy-t13/" target="_blank" rel="nofollow noopener">QCY T13</a>` ✅).
+  5. Inventar um slug de Pretty Link sem cadastrá-lo em `src/data/pretty-links.csv` e compilar `public/_redirects`.
 - **Separação Clara: Link de Produto vs Linkagem Interna Editorial:**
-  - **Link de Produto (Compra/Afiliado):** âncora com o nome do modelo -> Pretty Link com `target="_blank" rel="nofollow noopener"` (ex: `<a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener"><strong>QCY T13 Pro ANC</strong></a>`).
-  - **Linkagem Interna (Outro Artigo do Blog):** âncora editorial deixando claro que se trata de um guia/review/comparativo -> link Markdown para o slug do post (ex: `veja nossa análise se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/)`).
+  - **Link de Produto (Compra/Afiliado):** âncora com o nome do modelo -> Pretty Link com `target="_blank" rel="nofollow noopener"` e **sem negrito** (ex: `<a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener">QCY T13 Pro ANC</a>`).
+  - **Linkagem Interna (Outro Artigo do Blog):** âncora editorial deixando claro que se trata de um guia/review/comparativo -> link Markdown para o slug do post, **sem negrito** (ex: `veja nossa análise se o [fone QCY T13 é bom](/fone-qcy-t13-e-bom/)`).
 - **Cadastro Obrigatório no CSV:** Cada novo produto selecionado deve ter seu slug cadastrado em `src/data/pretty-links.csv`, mapeando o slug limpo para a URL oficial da Amazon comissionada com `tag=melhoresfon05-20` (redirecionamento 301).
 - **Compilação e Auditoria Automática Obrigatórias:** Sempre que novos links ou artigos forem criados/editados, o Orquestrador deve executar em sequência antes de liberar o `localhost`:
   ```bash
   node scripts/generate-redirects.js
   node scripts/verify-pretty-links.js
   ```
-  Se `verify-pretty-links.js` reportar qualquer erro (link bruto de loja, Pretty Link ausente do CSV/`_redirects`, Pretty Link em Markdown sem `target="_blank" rel="nofollow noopener"` ou nome seco de produto apontando para artigo), a entrega fica **BLOQUEADA** até 100% de correção.
+  Se `verify-pretty-links.js` reportar qualquer erro (link bruto de loja, Pretty Link ausente do CSV/`_redirects`, Pretty Link em Markdown sem `target="_blank" rel="nofollow noopener"`, nome seco de produto apontando para artigo, link em negrito ou excesso de negrito), a entrega fica **BLOQUEADA** até 100% de correção.
 
 ---
 
@@ -142,3 +143,13 @@ Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**:
   - **Meta Title:** Exatamente entre **50 e 60 caracteres** (contando espaços e pontuação).
   - **Meta Description:** Exatamente entre **120 e 140 caracteres** (contando espaços e pontuação).
 - 🚫 **TERMINANTEMENTE PROIBIDO:** Criar títulos ou descrições aleatórias sem antes analisar os 5 primeiros colocados, ou desrespeitar a contagem estrita de caracteres (menos de 50 ou mais de 60 no Title; menos de 120 ou mais de 140 na Description).
+
+---
+
+## 🚨 REGRA Nº 0.5 DO ORQUESTRADOR (INEGOCIÁVEL): ZERO NEGRITO EM LINKS E USO CIRÚRGICO DE NEGRITO NO TEXTO
+
+Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**, do **Agente 02** e do **Agente 03**:
+- **ZERO Negrito em Links:** Nunca colocar `<strong>`, `<b>` ou `**...**` dentro ou envolvendo links (`<a>` ou `[texto](url)`), sejam Pretty Links de afiliado ou links internos editoriais. A cor e o estilo do link já garantem o destaque visual.
+- **Zero Poluição Visual (Vício de IA):** Proibido usar negrito em descrições de cards (`.product_description`), células de tabela (`| ... |` / `<td>`), cabeçalhos (`H2`/`H3`/`H4`) e em listas longas de bullets repetitivos.
+- **Uso Moderado e Estratégico na Prosa:** Usar negrito apenas de forma pontual e espaçada (no máximo **1 termo curto por parágrafo** e **teto máximo de 10 negritos no artigo inteiro**).
+- **Trava Automática Obrigatória:** O script `node scripts/verify-pretty-links.js` audita automaticamente tanto os Pretty Links quanto as regras de negrito, bloqueando a liberação do artigo se houver qualquer link em negrito ou excesso de negrito.

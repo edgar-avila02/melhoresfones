@@ -17,7 +17,7 @@ tags:
 
 Se você pesquisou por fones de ouvido sem fio com bom custo-benefício nos últimos meses, certamente se deparou com a marca QCY. Presente em massa nos rankings de vendas da Amazon e nos fóruns de áudio, a fabricante chinesa conquistou uma legião de defensores ao entregar cancelamento ativo de ruído, baterias duradouras e equalização por aplicativo cobrando uma fração do que marcas como Sony, JBL ou Apple costumam exigir.
 
-Mas diante de preços tão acessíveis, surge a dúvida legítima de quem gosta de ouvir música com fidelidade: **fone QCY é bom mesmo ou é apenas um produto barato descartável?**. Se quiser se aprofundar em o review completo do QCY H3, [veja o guia completo](/qcy-h3-review/).
+Mas diante de preços tão acessíveis, surge a dúvida legítima de quem gosta de ouvir música com fidelidade: fone QCY é bom mesmo ou é apenas um produto barato descartável?. Se quiser se aprofundar em o review completo do QCY H3, [veja o guia completo](/qcy-h3-review/).
 
 Para responder a essa pergunta com precisão técnica e sem rodeios, colocamos os modelos mais vendidos da QCY em nossa bancada de testes. Avaliamos a resposta de frequência, o comportamento dos drivers, a estabilidade de conexão sob interferências de tráfego urbano, a autonomia real de carga e a eficiência do cancelamento de ruído. Vale também conferir nosso conteúdo sobre [qcy t13 review](/qcy-t13-review/) para complementar sua pesquisa.
 
@@ -52,9 +52,9 @@ Para entender se um fone QCY atende às suas expectativas, é preciso analisar c
 A maioria dos fones TWS de entrada sofre de uma equalização exagerada em formato de "V" descontrolado, caracterizada por graves embolados e agudos sibilantes que causam fadiga auditiva em poucos minutos.
 
 Na QCY, notamos uma preocupação acústica muito acima da média de sua faixa de preço. Seus drivers dinâmicos (que variam de 7,2 mm a 10 mm nos intra-auriculares e chegam a 40 mm nos headphones) entregam:
-* **Graves encorpados e texturizados:** Oferecem peso satisfatório para gêneros como hip-hop, eletrônica e pop, sem invadir os médios.
-* **Médios limpos:** Vocais masculinos e femininos mantêm clareza e inteligibilidade, facilitando o acompanhamento de podcasts e diálogos em vídeos.
-* **Agudos controlados:** Não há aquela sensação metálica ou estridente ao ouvir pratos de bateria ou instrumentos de corda.
+* Graves encorpados e texturizados: Oferecem peso satisfatório para gêneros como hip-hop, eletrônica e pop, sem invadir os médios.
+* Médios limpos: Vocais masculinos e femininos mantêm clareza e inteligibilidade, facilitando o acompanhamento de podcasts e diálogos em vídeos.
+* Agudos controlados: Não há aquela sensação metálica ou estridente ao ouvir pratos de bateria ou instrumentos de corda.
 
 ### 2. O diferencial do aplicativo QCY App
 Um dos maiores trunfos da marca é o suporte ao aplicativo **QCY App** (disponível para Android e iOS). Enquanto a concorrência na faixa abaixo de R$ 200 oferece configurações fixas de fábrica, o app da QCY permite:
@@ -65,7 +65,7 @@ Um dos maiores trunfos da marca é o suporte ao aplicativo **QCY App** (disponí
 * Localizador de fones por emissão de sinal sonoro.
 
 ### 3. Cancelamento ativo de ruído (ANC) real
-Muitas marcas econômicas anunciam "cancelamento de ruído" referindo-se apenas ao bloqueio do microfone em chamadas (ENC). A QCY, por outro lado, disponibiliza **Cancelamento Ativo de Ruído Híbrido verdadeiro (ANC)** a partir de modelos intermediários como [o HT05](/fone-qcy-ht05-e-bom/) e o H3.
+Muitas marcas econômicas anunciam "cancelamento de ruído" referindo-se apenas ao bloqueio do microfone em chamadas (ENC). A QCY, por outro lado, disponibiliza Cancelamento Ativo de Ruído Híbrido verdadeiro (ANC) a partir de modelos intermediários como [o HT05](/fone-qcy-ht05-e-bom/) e o H3.
 
 Em nossos testes práticos, o sistema com múltiplos microfones internos e externos consegue atenuar frequências graves contínuas (como o ronco de motores de ônibus, turbinas de avião e compressores de ar-condicionado) em até 40 dB a 43 dB. Embora não alcance o silêncio absoluto de fones topo de linha da Sony ou Bose, o isolamento é mais do que suficiente para garantir concentração em escritórios, cafés e no transporte público.
 
@@ -106,8 +106,8 @@ A linha de produtos da QCY é ampla e atende a perfis de uso bem definidos. Para
       <span class="afpb__highlight_badge">🏆 Novo campeão em custo-benefício</span>
       <h3 class="title_tag">1 - QCY T13 Pro ANC (o novo campeão em custo-benefício)</h3>
       <div class="product_description">
-        <p>O <strong>QCY T13 Pro ANC</strong> é a evolução direta e oficial do fone mais popular da fabricante chinesa. Enquanto o modelo clássico de entrada dependia exclusivamente da vedação passiva, esta nova geração incorpora <strong>Cancelamento Ativo de Ruído (ANC) híbrido de até 28 dB</strong>, bloqueando com eficiência ruídos mecânicos constantes e conversas de fundo sem elevar o preço para patamares inacessíveis.</p>
-        <p>No quesito conectividade, o T13 Pro adota o novíssimo chip <strong>Bluetooth 6.0</strong>, que garante estabilidade de sinal impecável mesmo em ambientes de tráfego intenso e reduz a latência sonora a níveis quase imperceptíveis em jogos e streaming de vídeos. Seus drivers dinâmicos de 7,2 mm com diafragma de bio-celulose foram refinados para entregar graves mais firmes e vocais cristalinos.</p>
+        <p>O QCY T13 Pro ANC é a evolução direta e oficial do fone mais popular da fabricante chinesa. Enquanto o modelo clássico de entrada dependia exclusivamente da vedação passiva, esta nova geração incorpora Cancelamento Ativo de Ruído (ANC) híbrido de até 28 dB, bloqueando com eficiência ruídos mecânicos constantes e conversas de fundo sem elevar o preço para patamares inacessíveis.</p>
+        <p>No quesito conectividade, o T13 Pro adota o novíssimo chip Bluetooth 6.0, que garante estabilidade de sinal impecável mesmo em ambientes de tráfego intenso e reduz a latência sonora a níveis quase imperceptíveis em jogos e streaming de vídeos. Seus drivers dinâmicos de 7,2 mm com diafragma de bio-celulose foram refinados para entregar graves mais firmes e vocais cristalinos.</p>
         <p>O conjunto traz ainda 4 microfones direcionais com algoritmo ENC para chamadas nítidas em qualquer situação, proteção IPX5 contra suor e respingos de chuva, além de bateria com autonomia de até 30 horas totais de reprodução com o estojo e recarga rápida via USB-C.</p>
       </div>
     </div>
@@ -149,8 +149,8 @@ A linha de produtos da QCY é ampla e atende a perfis de uso bem definidos. Para
       <span class="afpb__highlight_badge">🔇 Cancelamento adaptativo de 46 dB & Hi-Res</span>
       <h3 class="title_tag">2 - QCY MeloBuds Pro (o melhor isolamento acústico e áudio Hi-Res)</h3>
       <div class="product_description">
-        <p>Se o seu objetivo principal é o silêncio absoluto e uma experiência auditiva digna de equipamentos profissionais, o <strong>QCY MeloBuds Pro</strong> é atualmente o modelo intra-auricular mais sofisticado e aclamado do catálogo da QCY no Brasil. Ele substitui com larga vantagem o antigo HT05, subindo o patamar tecnológico da marca.</p>
-        <p>Ele entrega impressionantes <strong>46 dB de Cancelamento Ativo de Ruído Adaptativo</strong>. Quatro microfones com sensores acústicos em tempo real monitoram o canal auditivo e ajustam a atenuação de ruído automaticamente conforme a intensidade sonora do ambiente. No quesito musical, ostenta certificação <strong>Hi-Res Audio Wireless com suporte ao codec LDAC</strong> da Sony, transmitindo até 3 vezes mais dados do que o Bluetooth convencional.</p>
+        <p>Se o seu objetivo principal é o silêncio absoluto e uma experiência auditiva digna de equipamentos profissionais, o QCY MeloBuds Pro é atualmente o modelo intra-auricular mais sofisticado e aclamado do catálogo da QCY no Brasil. Ele substitui com larga vantagem o antigo HT05, subindo o patamar tecnológico da marca.</p>
+        <p>Ele entrega impressionantes 46 dB de Cancelamento Ativo de Ruído Adaptativo. Quatro microfones com sensores acústicos em tempo real monitoram o canal auditivo e ajustam a atenuação de ruído automaticamente conforme a intensidade sonora do ambiente. No quesito musical, ostenta certificação Hi-Res Audio Wireless com suporte ao codec LDAC da Sony, transmitindo até 3 vezes mais dados do que o Bluetooth convencional.</p>
         <p>O modelo traz conexão multiponto (conecta-se ao celular e ao notebook ao mesmo tempo), sensores infravermelhos de pausa automática ao retirar do ouvido, 6 microfones com algoritmo de inteligência artificial anti-vento e bateria para até 34 horas totais de reprodução.</p>
       </div>
     </div>
@@ -192,9 +192,9 @@ A linha de produtos da QCY é ampla e atende a perfis de uso bem definidos. Para
       <span class="afpb__highlight_badge">👑 Melhor headphone over-ear</span>
       <h3 class="title_tag">3 - QCY H3 Over-Ear ANC (o melhor headphone com isolamento híbrido)</h3>
       <div class="product_description">
-        <p>Para quem prefere a imersão, o conforto térmico e a amplitude sonora que apenas um headphone circumaural (concha sobre a orelha) pode oferecer, o <strong>QCY H3</strong> é uma das maiores surpresas do mercado atual de áudio. Suas conchas acolchoadas em couro sintético macio preenchidas com espuma viscoelástica (memory foam) envolvem totalmente as orelhas com vedação acústica impecável.</p>
-        <p>Seu sistema de Cancelamento Ativo de Ruído Adaptativo atinge **43 dB de atenuação**, compensando variações anatômicas em tempo real. Internamente, seus drivers de 40 mm com diafragma composto de titânio entregam resposta estendida até 40 kHz com selo **Hi-Res Audio**, garantindo graves viscerais, médios aveludados e agudos com brilho natural.</p>
-        <p>Sua bateria é um show à parte: são até **60 horas de reprodução contínua** com o ANC desligado e cerca de 35 horas com o cancelamento ligado. Possui Bluetooth 5.4 com conexão multiponto (dois aparelhos conectados ao mesmo tempo) e permite uso com cabo auxiliar P2 incluso mesmo sem bateria.</p>
+        <p>Para quem prefere a imersão, o conforto térmico e a amplitude sonora que apenas um headphone circumaural (concha sobre a orelha) pode oferecer, o QCY H3 é uma das maiores surpresas do mercado atual de áudio. Suas conchas acolchoadas em couro sintético macio preenchidas com espuma viscoelástica (memory foam) envolvem totalmente as orelhas com vedação acústica impecável.</p>
+        <p>Seu sistema de Cancelamento Ativo de Ruído Adaptativo atinge 43 dB de atenuação, compensando variações anatômicas em tempo real. Internamente, seus drivers de 40 mm com diafragma composto de titânio entregam resposta estendida até 40 kHz com selo Hi-Res Audio, garantindo graves viscerais, médios aveludados e agudos com brilho natural.</p>
+        <p>Sua bateria é um show à parte: são até 60 horas de reprodução contínua com o ANC desligado e cerca de 35 horas com o cancelamento ligado. Possui Bluetooth 5.4 com conexão multiponto (dois aparelhos conectados ao mesmo tempo) e permite uso com cabo auxiliar P2 incluso mesmo sem bateria.</p>
       </div>
     </div>
   </div>
@@ -235,7 +235,7 @@ A linha de produtos da QCY é ampla e atende a perfis de uso bem definidos. Para
       <span class="afpb__highlight_badge">⚡ Conexão ultrarrápida Bluetooth 6.0</span>
       <h3 class="title_tag">4 - QCY MeloBuds N20 (design ultracompacto com Bluetooth 6.0)</h3>
       <div class="product_description">
-        <p>O <strong>QCY MeloBuds N20</strong> foi projetado para quem procura leveza absoluta, perfil compacto na orelha e a mais recente tecnologia de conectividade sem fio da indústria. Equipado com chip <strong>Bluetooth 6.0</strong>, ele atinge pareamento quase instantâneo ao abrir a tampa e mantém conexão estável sem engasgos mesmo em locais com dezenas de aparelhos ativos.</p>
+        <p>O QCY MeloBuds N20 foi projetado para quem procura leveza absoluta, perfil compacto na orelha e a mais recente tecnologia de conectividade sem fio da indústria. Equipado com chip Bluetooth 6.0, ele atinge pareamento quase instantâneo ao abrir a tampa e mantém conexão estável sem engasgos mesmo em locais com dezenas de aparelhos ativos.</p>
         <p>Seu corpo anatômico foi desenhado para se acomodar com firmeza sem exercer pressão sobre a cartilagem do ouvido, sendo uma opção excelente para uso prolongado em jornadas de trabalho, estudos ou caminhadas. Seus drivers dinâmicos calibrados entregam assinatura sonora equilibrada e agradável para todos os gêneros musicais.</p>
         <p>Conta com conjunto de 6 microfones para filtragem acústica de ruídos externos em chamadas de voz, modo de baixa latência perfeito para maratonar séries sem atraso de sincronia labial e bateria de até 40 horas totais de reprodução com o estojo.</p>
       </div>
@@ -278,9 +278,9 @@ A linha de produtos da QCY é ampla e atende a perfis de uso bem definidos. Para
       <span class="afpb__highlight_badge">🚀 Máxima tecnologia & cancelamento de 60 dB</span>
       <h3 class="title_tag">5 - QCY MeloBuds A30 (o topo de linha com cancelamento de 60 dB)</h3>
       <div class="product_description">
-        <p>O <strong>QCY MeloBuds A30</strong> é o topo de linha em cancelamento de ruído e tecnologia acústica da fabricante. Desenvolvido para competir de frente com fones de marcas tradicionais que custam mais que o dobro, ele impressiona ao alcançar um nível de atenuação de ruído ativo de até <strong>60 dB</strong>, silenciando desde o zumbido grave de turbinas e motores até ruídos médios de escritórios agitados.</p>
-        <p>O modelo conta com suporte a áudio de alta fidelidade sem fio via <strong>Hi-Res Audio Wireless e codec LDAC</strong>, além de drivers acústicos dinâmicos de alta precisão que revelam microdetalhes dos instrumentos musicais com separação espacial nítida. Traz ainda tecnologia de conexão multiponto para dois aparelhos simultâneos.</p>
-        <p>Sua bateria é das mais duradouras da categoria intra-auricular: alcança até **50 horas totais de reprodução** com o estojo de carga rápida USB-C. Um fone completo, moderno e pronto para quem quer a melhor tecnologia da QCY disponível em estoque no Brasil.</p>
+        <p>O QCY MeloBuds A30 é o topo de linha em cancelamento de ruído e tecnologia acústica da fabricante. Desenvolvido para competir de frente com fones de marcas tradicionais que custam mais que o dobro, ele impressiona ao alcançar um nível de atenuação de ruído ativo de até 60 dB, silenciando desde o zumbido grave de turbinas e motores até ruídos médios de escritórios agitados.</p>
+        <p>O modelo conta com suporte a áudio de alta fidelidade sem fio via Hi-Res Audio Wireless e codec LDAC, além de drivers acústicos dinâmicos de alta precisão que revelam microdetalhes dos instrumentos musicais com separação espacial nítida. Traz ainda tecnologia de conexão multiponto para dois aparelhos simultâneos.</p>
+        <p>Sua bateria é das mais duradouras da categoria intra-auricular: alcança até 50 horas totais de reprodução com o estojo de carga rápida USB-C. Um fone completo, moderno e pronto para quem quer a melhor tecnologia da QCY disponível em estoque no Brasil.</p>
       </div>
     </div>
   </div>
@@ -318,11 +318,11 @@ Para sintetizar os diferenciais de cada modelo e facilitar sua escolha de compra
 
 | Modelo QCY | Formato | Driver Acústico | Bluetooth | ANC (Ruído) | Autonomia Total | Proteção IP | Perfil de Usuário Indicado |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **QCY T13 Pro ANC** | In-Ear (Borracha) | 7,2 mm Bio | 6.0 | Sim (28 dB) | Até 30 horas | IPX5 | Entrada com ANC e uso geral |
-| **QCY MeloBuds Pro** | In-Ear (Haste) | 10 mm LCP | 5.3 Multiponto | Sim (46 dB) | Até 34 horas | IPX5 | Silêncio profundo e Hi-Res |
-| **QCY H3 Over-Ear** | Over-Ear (Concha) | 40 mm Titânio | 5.4 Multiponto | Sim (43 dB) | Até 60 horas | - | Home office, viagens e conforto |
-| **QCY MeloBuds N20** | In-Ear Compacto | 10 mm Dinâmico | 6.0 | Redução ENC | Até 40 horas | IPX5 | Leveza, reuniões e bateria longa |
-| **QCY MeloBuds A30** | In-Ear Premium | 10 mm Dinâmico | 5.4 Multiponto | Sim (60 dB) | Até 50 horas | IPX5 | Máxima tecnologia e silêncio |
+| QCY T13 Pro ANC | In-Ear (Borracha) | 7,2 mm Bio | 6.0 | Sim (28 dB) | Até 30 horas | IPX5 | Entrada com ANC e uso geral |
+| QCY MeloBuds Pro | In-Ear (Haste) | 10 mm LCP | 5.3 Multiponto | Sim (46 dB) | Até 34 horas | IPX5 | Silêncio profundo e Hi-Res |
+| QCY H3 Over-Ear | Over-Ear (Concha) | 40 mm Titânio | 5.4 Multiponto | Sim (43 dB) | Até 60 horas | - | Home office, viagens e conforto |
+| QCY MeloBuds N20 | In-Ear Compacto | 10 mm Dinâmico | 6.0 | Redução ENC | Até 40 horas | IPX5 | Leveza, reuniões e bateria longa |
+| QCY MeloBuds A30 | In-Ear Premium | 10 mm Dinâmico | 5.4 Multiponto | Sim (60 dB) | Até 50 horas | IPX5 | Máxima tecnologia e silêncio |
 
 ---
 
@@ -340,17 +340,17 @@ Para sintetizar os diferenciais de cada modelo e facilitar sua escolha de compra
 Diante das opções em estoque no mercado brasileiro, considere três fatores principais antes de fechar sua compra:
 
 ### 1. Você busca isolamento acústico máximo para trabalhar ou viajar?
-Se o seu objetivo é eliminar o barulho ao redor, os modelos com Cancelamento Ativo de Ruído Adaptativo são obrigatórios. O **QCY MeloBuds Pro** (46 dB) e o topo de linha **QCY MeloBuds A30** (60 dB) entregam silêncio digno de marcas premium. Se você prefere a amplitude e a maciez de conchas ao redor da orelha, o headphone **QCY H3** (43 dB e 60h de bateria) é a escolha ideal.
+Se o seu objetivo é eliminar o barulho ao redor, os modelos com Cancelamento Ativo de Ruído Adaptativo são obrigatórios. O QCY MeloBuds Pro (46 dB) e o topo de linha QCY MeloBuds A30 (60 dB) entregam silêncio digno de marcas premium. Se você prefere a amplitude e a maciez de conchas ao redor da orelha, o headphone QCY H3 (43 dB e 60h de bateria) é a escolha ideal.
 
 ### 2. Onde e como você mais vai utilizar o fone?
-* **Na academia e em corridas:** Dê preferência aos modelos com certificação **IPX5** (T13 Pro ANC, MeloBuds Pro, N20 e A30), que protegem os circuitos contra suor e respingos de chuva.
-* **Em reuniões de trabalho e chamadas constantes:** O **QCY MeloBuds N20** e o **MeloBuds Pro**, com conjunto de 6 microfones e algoritmos anti-vento, oferecem a melhor captação vocal em chamadas no Teams e Zoom.
-* **Uso diário com orçamento enxuto:** O **QCY T13 Pro ANC** é imbatível na faixa de até R$ 180, já trazendo Bluetooth 6.0 e cancelamento de ruído.
+* Na academia e em corridas: Dê preferência aos modelos com certificação IPX5 (T13 Pro ANC, MeloBuds Pro, N20 e A30), que protegem os circuitos contra suor e respingos de chuva.
+* Em reuniões de trabalho e chamadas constantes: O QCY MeloBuds N20 e o MeloBuds Pro, com conjunto de 6 microfones e algoritmos anti-vento, oferecem a melhor captação vocal em chamadas no Teams e Zoom.
+* Uso diário com orçamento enxuto: O QCY T13 Pro ANC é imbatível na faixa de até R$ 180, já trazendo Bluetooth 6.0 e cancelamento de ruído.
 
 ### 3. Quanto você pretende investir?
-* **Faixa de até R$ 180:** O **QCY T13 Pro ANC** é a melhor compra da categoria econômica de entrada.
-* **Faixa de R$ 190 a R$ 220:** O **QCY MeloBuds N20** e o **QCY H3 Over-Ear** entregam conexões avançadas, conforto excepcional e baterias que duram dias.
-* **Faixa de R$ 270 a R$ 290:** O **QCY MeloBuds Pro** e o **QCY MeloBuds A30** entregam áudio de altíssima resolução Hi-Res sem fio (codec LDAC), cancelamento de ruído adaptativo e acabamento de primeira linha.
+* Faixa de até R$ 180: O QCY T13 Pro ANC é a melhor compra da categoria econômica de entrada.
+* Faixa de R$ 190 a R$ 220: O QCY MeloBuds N20 e o QCY H3 Over-Ear entregam conexões avançadas, conforto excepcional e baterias que duram dias.
+* Faixa de R$ 270 a R$ 290: O QCY MeloBuds Pro e o QCY MeloBuds A30 entregam áudio de altíssima resolução Hi-Res sem fio (codec LDAC), cancelamento de ruído adaptativo e acabamento de primeira linha.
 
 ---
 
@@ -379,7 +379,7 @@ Esse é um problema de dessincronização comum em fones Bluetooth de qualquer m
 
 ## Veredito final: fone QCY é bom e vale a pena em 2026?
 
-Após dezenas de horas de testes de bancada, medições acústicas e simulações de uso real, a conclusão é direta: **sim, os fones da QCY são muito bons e representam uma das escolhas mais inteligentes e financeiramente vantajosas do mercado atual de áudio.**
+Após dezenas de horas de testes de bancada, medições acústicas e simulações de uso real, a conclusão é direta: sim, os fones da QCY são muito bons e representam uma das escolhas mais inteligentes e financeiramente vantajosas do mercado atual de áudio.
 
 A marca provou que não é necessário gastar fortunas para desfrutar de um som balanceado, conexões sem fio sem falhas, baterias que duram semanas e aplicativos que permitem calibrar a equalização conforme o seu gosto auditivo. 
 

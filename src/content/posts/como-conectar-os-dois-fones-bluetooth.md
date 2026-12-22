@@ -47,7 +47,7 @@ Em nossos testes de bancada no portal Melhores Fones, constatamos que 90% dos ca
 Siga este procedimento passo a passo para restabelecer a conexão estéreo definitiva em qualquer modelo TWS:
 
 ### 1. Esqueça o dispositivo no celular
-Acesse as configurações de Bluetooth do seu smartphone Android ou iPhone. Localize o nome do seu fone na lista de conexões salvas, toque no ícone de engrenagem ou "i" e escolha **Desparear** ou **Esquecer este dispositivo**.
+Acesse as configurações de Bluetooth do seu smartphone Android ou iPhone. Localize o nome do seu fone na lista de conexões salvas, toque no ícone de engrenagem ou "i" e escolha Desparear ou Esquecer este dispositivo.
 
 Desative o Bluetooth do celular logo em seguida para evitar que ele interfira durante o pareamento interno dos fones.
 
@@ -104,7 +104,7 @@ A Samsung possui a implementação mais simples de áudio duplo no ecossistema A
 
 1. Pareie os dois fones de ouvido normalmente pelo menu Bluetooth.
 2. Comece a reproduzir qualquer música ou vídeo.
-3. Deslize a barra de notificações para baixo e abra o painel **Mídia** (ou Saída de Mídia).
+3. Deslize a barra de notificações para baixo e abra o painel Mídia (ou Saída de Mídia).
 4. Marque a caixa de seleção ao lado dos dois fones conectados.
 5. Ajuste o controle de volume individual de cada fone na própria tela.
 
@@ -113,7 +113,7 @@ A Apple oferece o recurso oficial de compartilhamento de áudio para dispositivo
 
 1. Conecte o primeiro par de fones ao iPhone e dê o play.
 2. Abra a Central de Controle e toque no ícone do AirPlay no reprodutor de mídia.
-3. Toque na opção **Compartilhar Áudio**.
+3. Toque na opção Compartilhar Áudio.
 4. Aproxime o segundo par de AirPods (dentro do estojo aberto) do iPhone e confirme o pareamento conjunto na tela.
 
 ### Em outros celulares Android (Bluetooth 5.0+)
@@ -129,11 +129,11 @@ Se você já tentou resetar os fones e um dos lados teima em não responder, con
 
 | Sintoma Observado | Causa Mais Provável | Solução Recomendada |
 | :--- | :--- | :--- |
-| **LED não acende no estojo** | Pinos de contato com sujeira ou oxidação | Limpar os conectores dourados com cotonete seco e álcool isopropílico |
-| **Aparecem 2 nomes no Bluetooth** | Modo mono duplo ativado por falha de pareamento | Desparear ambos, resetar por 20s e tirar juntos do estojo |
-| **Som muito baixo em um lado** | Obstrução de cera na tela acústica do bocal | Higienizar a grade protetora suavemente com escova de cerdas macias |
-| **Um lado desliga após minutos** | Bateria desgastada ou carga incompleta | Deixar os fones carregando por pelo menos 2 horas contínuas |
-| **Áudio com atraso ou cortes** | Interferência de frequência 2.4 GHz | Afastar-se de roteadores Wi-Fi ou forçar o codec SBC/AAC nas opções do sistema |
+| LED não acende no estojo | Pinos de contato com sujeira ou oxidação | Limpar os conectores dourados com cotonete seco e álcool isopropílico |
+| Aparecem 2 nomes no Bluetooth | Modo mono duplo ativado por falha de pareamento | Desparear ambos, resetar por 20s e tirar juntos do estojo |
+| Som muito baixo em um lado | Obstrução de cera na tela acústica do bocal | Higienizar a grade protetora suavemente com escova de cerdas macias |
+| Um lado desliga após minutos | Bateria desgastada ou carga incompleta | Deixar os fones carregando por pelo menos 2 horas contínuas |
+| Áudio com atraso ou cortes | Interferência de frequência 2.4 GHz | Afastar-se de roteadores Wi-Fi ou forçar o codec SBC/AAC nas opções do sistema |
 
 ---
 

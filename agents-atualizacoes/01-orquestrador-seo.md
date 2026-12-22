@@ -27,9 +27,12 @@ Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**:
 ## 🚨 REGRA Nº 0.2 DO ORQUESTRADOR (INEGOCIÁVEL): PRETTY LINKS OBRIGATÓRIOS (SLUG DO PRODUTO + REDIRECT 301)
 
 Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**:
-- **Links Limpos com o Nome do Produto:** Todos os botões de conversão `.afpb__btn` e links no corpo do artigo **DEVEM usar Pretty Links com o slug amigável do produto** no formato `/[slug-do-produto]/` (ex: `/sony-wh-1000xm4/`, `/shokz-openrun-pro-2/`, `/airpods-pro-2/`).
-- 🚫 **TERMINANTEMENTE PROIBIDO:** Inserir links diretos da Amazon (`https://www.amazon.com.br/dp/...`) ou encurtadores (`amzn.to`) no Markdown.
-- **Cadastro no CSV e Compilação:** O Orquestrador deve registrar o slug em `src/data/pretty-links.csv` apontando para a URL comissionada da Amazon (`tag=melhoresfon05-20`) e executar `node scripts/generate-redirects.js` para atualizar o `public/_redirects` antes de entregar o artigo.
+- **Links Limpos com o Nome do Produto (Botões E Texto Corrido):** Todos os botões de conversão `.afpb__btn` e links de produtos no corpo do artigo **DEVEM usar Pretty Links com o slug amigável do produto** no formato HTML completo **sem negrito**:
+  ```html
+  <a href="/[slug-do-produto]/" target="_blank" rel="nofollow noopener">Nome do Produto</a>
+  ```
+- 🚫 **TERMINANTEMENTE PROIBIDO:** Inserir links diretos da Amazon (`https://www.amazon.com.br/dp/...`) ou encurtadores (`amzn.to`) no Markdown, escrever Pretty Links em Markdown sem `target="_blank" rel="nofollow noopener"`, ou colocar `<strong>`/`<b>`/`**...**` dentro ou envolvendo links.
+- **Cadastro no CSV, Compilação e Auditoria:** O Orquestrador deve registrar o slug em `src/data/pretty-links.csv` apontando para a URL comissionada da Amazon (`tag=melhoresfon05-20`) e executar `node scripts/generate-redirects.js` e `node scripts/verify-pretty-links.js` (0 erros) antes de entregar o artigo.
 
 ---
 
@@ -39,6 +42,15 @@ Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**:
 - **Atualização do Frescor de Publicação:** Toda vez que um artigo for atualizado pela esteira, a data de publicação (`pubDate:` no Frontmatter) **DEVE OBRIGATORIAMENTE SER ATUALIZADA PARA A DATA ATUAL DA ATUALIZAÇÃO** (formato `YYYY-MM-DD`), junto com `modDate:`.
 - 🚫 **TERMINANTEMENTE PROIBIDO:** Manter `pubDate` antiga ou congelada no ano de criação original do post. O artigo atualizado deve renascer com data fresca para os motores de busca (Google Freshness) e para os leitores do portal.
 - **Conferência Bloqueante do Orquestrador:** O Orquestrador só autoriza a finalização da esteira se `pubDate` e `modDate` estiverem ambos calibrados exatamente com a data do dia em que a atualização foi concluída.
+
+---
+
+## 🚨 REGRA Nº 0.4 DO ORQUESTRADOR (INEGOCIÁVEL): ZERO NEGRITO EM LINKS E USO CIRÚRGICO DE NEGRITO NO TEXTO
+
+Esta regra é aprendizado mandatório e dever inegociável do **Orquestrador**, do **Agente 02** e do **Agente 03**:
+- **ZERO Negrito em Links:** É terminantemente proibido usar `<strong>`, `<b>` ou `**...**` dentro ou envolvendo qualquer link (`<a>` ou `[texto](url)`), sejam Pretty Links de afiliado ou links internos editoriais.
+- **Zero Poluição Visual (Vício de IA):** Proibido usar negrito dentro de descrições de cards (`.product_description`), células de tabela (`| ... |` / `<td>`), cabeçalhos ou em listas longas de bullets repetitivos.
+- **Limite Estrito:** Use negrito apenas de forma cirúrgica e espaçada (no máximo 1 termo curto por parágrafo e **teto máximo de 10 negritos no artigo inteiro**), auditado automaticamente via `node scripts/verify-pretty-links.js`.
 
 ---
 ---

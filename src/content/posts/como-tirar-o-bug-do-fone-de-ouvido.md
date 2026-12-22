@@ -19,7 +19,7 @@ tags:
 
 Para **tirar o bug do fone de ouvido** travado no celular, comece desligando o aparelho por 30 segundos e limpando a entrada P2 ou USB-C com um cotonete fino e seco para soltar fiapos que mantêm o sensor fechado.
 
-Se o ícone continuar preso na barra superior, plugue e retire o fone (ou adaptador) de 5 a 10 vezes seguidas com um áudio tocando, verifique se não existe nenhum dispositivo Bluetooth oculto conectado e teste a saída pelo alto-falante no Android com aplicativos como **Lesser AudioSwitch** ou **Speakr**.
+Se o ícone continuar preso na barra superior, plugue e retire o fone (ou adaptador) de 5 a 10 vezes seguidas com um áudio tocando, verifique se não existe nenhum dispositivo Bluetooth oculto conectado e teste a saída pelo alto-falante no Android com aplicativos como Lesser AudioSwitch ou Speakr.
 
 Quando o travamento acontece no próprio fone sem fio (LED travado aceso, um lado mudo ou chiado constante), faça o reset físico segurando os comandos por 10 a 30 segundos conforme a marca, como detalhamos em nosso guia de [como resetar fone Bluetooth](/como-resetar-fone-bluetooth/).
 
@@ -58,17 +58,17 @@ Com o celular desligado, ilumine o interior da porta com uma lanterna para ident
 Use um palito de madeira fino ou um cotonete sem excesso de algodão para girar suavemente e puxar a sujeira para fora. Se suspeitar de oxidação leve por suor, umedeça minimamente a ponta com **álcool isopropílico 99%** e aguarde 10 minutos para evaporar antes de ligar.
 
 ### 4. Secagem segura após vapor ou chuva
-Se o bug surgiu logo depois de usar o celular no banheiro ou sob garoa, a condensação fechou o contato elétrico. Deixe o aparelho desligado em ambiente ventilado com a entrada voltada para baixo ou aplique **ar frio** de secador a 20 cm de distância por alguns minutos. Nunca use ar quente, pois o calor derrete a vedação interna.
+Se o bug surgiu logo depois de usar o celular no banheiro ou sob garoa, a condensação fechou o contato elétrico. Deixe o aparelho desligado em ambiente ventilado com a entrada voltada para baixo ou aplique ar frio de secador a 20 cm de distância por alguns minutos. Nunca use ar quente, pois o calor derrete a vedação interna.
 
 ### 5. Desligue o Bluetooth e cheque o roteamento de áudio
 Muita gente passa horas limpando a entrada P2 quando, na verdade, o celular está enviando o som silenciosamente para um fone Bluetooth guardado na mochila ou para a TV da sala. Desative totalmente o Bluetooth no painel rápido e teste o som do alto-falante.
 
 ### 6. Ajustes no sistema (Modo de Segurança no Android e Áudio no iOS)
-* **No Android:** segure o botão de desligar na tela até aparecer a opção **Modo de segurança** e reinicie nele. Se o som voltar ao normal no Modo de Segurança, algum aplicativo recém-instalado (gravador, equalizador ou player) está travando o roteamento de áudio.
-* **No iPhone (iOS):** acesse *Ajustes > Acessibilidade > Toque > Roteamento de Áudio da Ligação* e confirme se está marcado como **Automático** (ou teste **Alto-falante**). Confira também se há atualização pendente do iOS.
+* No Android: segure o botão de desligar na tela até aparecer a opção Modo de segurança e reinicie nele. Se o som voltar ao normal no Modo de Segurança, algum aplicativo recém-instalado (gravador, equalizador ou player) está travando o roteamento de áudio.
+* No iPhone (iOS): acesse *Ajustes > Acessibilidade > Toque > Roteamento de Áudio da Ligação* e confirme se está marcado como Automático (ou teste Alto-falante). Confira também se há atualização pendente do iOS.
 
 ### 7. Aplicativos de contorno no Android (e o limite real deles)
-Se o celular precisa tocar o alarme ou atender uma chamada urgente enquanto você não leva à assistência, aplicativos gratuitos da Play Store como **Lesser AudioSwitch** ou **Speakr** permitem forçar o som para o alto-falante via software.
+Se o celular precisa tocar o alarme ou atender uma chamada urgente enquanto você não leva à assistência, aplicativos gratuitos da Play Store como Lesser AudioSwitch ou Speakr permitem forçar o som para o alto-falante via software.
 
 *Importante:* nenhum aplicativo consegue consertar uma lâmina metálica torta ou placa oxidada. Eles servem apenas como solução temporária para devolver o som enquanto o defeito físico não é reparado. Para explorar mais alternativas de sistema no celular, veja também nosso guia de [como desativar o fone de ouvido do celular](/como-desativar-o-fone-de-ouvido-do-celular/).
 
@@ -95,7 +95,7 @@ Quando o celular funciona perfeitamente sem fones, mas o próprio fone sem fio f
   </figure>
 </div>
 
-1. **Despareie o fone no smartphone:** toque em **Esquecer dispositivo** nas configurações Bluetooth e limpe o cache do aplicativo de sistema *Bluetooth* no Android.
+1. **Despareie o fone no smartphone:** toque em Esquecer dispositivo nas configurações Bluetooth e limpe o cache do aplicativo de sistema *Bluetooth* no Android.
 2. **Execute o Hard Reset do fone:** com carga mínima de 30%, segure o botão do estojo aberto por 10 a 15 segundos (ou os sensores dos dois fones fora da case por 15 a 30 segundos) até os LEDs piscarem rápido e apagarem.
 3. **Ressincronize os dois lados:** retire ambos juntos da case e só então conecte uma única vez no celular. Se o áudio persistir saindo só de um ouvido, siga o tutorial de [como conectar os dois fones Bluetooth](/como-conectar-os-dois-fones-bluetooth/).
 
@@ -107,11 +107,11 @@ Para falhas específicas de conexão ou ruído estático, consulte também nosso
 
 | Sintoma observado | Causa mais provável | Solução mais rápida |
 | :--- | :--- | :--- |
-| **Ícone de fone preso sem nada plugado** | Fiapo, poeira ou umidade no conector P2/USB-C | Desligar 30s, limpar com cotonete seco e secar no ar frio |
-| **Celular mudo sem ícone de fone** | Som saindo para fone Bluetooth ou TV conectada | Desligar o Bluetooth do smartphone e testar o alto-falante |
-| **LED do fone TWS aceso e travado** | Firmware do microcontrolador congelado | Reset físico segurando botão/touch até o LED apagar |
-| **Fone Bluetooth toca só de um lado** | Perda da ponte estéreo TWS entre os lados | Esquecer no celular, resetar ambos e tirar juntos da case |
-| **Volume travado em 50% no Android** | Conflito de Volume Absoluto Bluetooth | Ativar *Desativar volume absoluto* nas Opções do Desenvolvedor |
+| Ícone de fone preso sem nada plugado | Fiapo, poeira ou umidade no conector P2/USB-C | Desligar 30s, limpar com cotonete seco e secar no ar frio |
+| Celular mudo sem ícone de fone | Som saindo para fone Bluetooth ou TV conectada | Desligar o Bluetooth do smartphone e testar o alto-falante |
+| LED do fone TWS aceso e travado | Firmware do microcontrolador congelado | Reset físico segurando botão/touch até o LED apagar |
+| Fone Bluetooth toca só de um lado | Perda da ponte estéreo TWS entre os lados | Esquecer no celular, resetar ambos e tirar juntos da case |
+| Volume travado em 50% no Android | Conflito de Volume Absoluto Bluetooth | Ativar *Desativar volume absoluto* nas Opções do Desenvolvedor |
 
 ---
 
@@ -138,6 +138,6 @@ Não. O bug apenas engana a chave lógica de roteamento, desviando o sinal de so
 
 ## Conclusão: qual solução testar primeiro para tirar o bug
 
-Para resolver **como tirar o bug do fone de ouvido** sem perder tempo, comece sempre pelo trio mais eficaz: **desligue o Bluetooth**, **reinicie o aparelho após 30 segundos desligado** e faça a **limpeza seca da entrada P2 ou USB-C**.
+Para resolver **como tirar o bug do fone de ouvido** sem perder tempo, comece sempre pelo trio mais eficaz: desligue o Bluetooth, reinicie o aparelho após 30 segundos desligado e faça a limpeza seca da entrada P2 ou USB-C.
 
 Se o travamento estiver em um fone sem fio antigo que vive perdendo sincronia ou travando a bateria, vale considerar migrar para um modelo moderno com Bluetooth 5.3 ou 6.0 da nossa seleção atualizada dos [melhores fones de ouvido sem fio](/melhores-fones-de-ouvidos-sem-fio/).

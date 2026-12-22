@@ -17,9 +17,9 @@ tags:
 
 Se você pesquisou por fones Bluetooth bons e baratos abaixo dos R$ 180, quase certamente esbarrou na família mais famosa da marca chinesa e ficou na dúvida: **fone QCY T13 é bom** mesmo ou já ficou ultrapassado em 2026?
 
-O sucesso do QCY T13 não foi por acaso. Desde o lançamento da primeira versão, ele virou referência absoluta de entrada por combinar **bateria longa, aplicativo equalizador completo, quatro microfones para chamadas e som limpo** sem custar o preço de marcas tradicionais.
+O sucesso do QCY T13 não foi por acaso. Desde o lançamento da primeira versão, ele virou referência absoluta de entrada por combinar bateria longa, aplicativo equalizador completo, quatro microfones para chamadas e som limpo sem custar o preço de marcas tradicionais.
 
-Mas existe um detalhe fundamental hoje: o mercado não tem mais apenas um QCY T13. Na Amazon Brasil convivem em estoque três versões diferentes da família (**T13 TWS clássico**, **T13 ANC** e o novo **T13 Pro ANC com Bluetooth 6.0**), com preços muito próximos e grandes diferenças em isolamento acústico e drivers.
+Mas existe um detalhe fundamental hoje: o mercado não tem mais apenas um QCY T13. Na Amazon Brasil convivem em estoque três versões diferentes da família (T13 TWS clássico, T13 ANC e o novo T13 Pro ANC com Bluetooth 6.0), com preços muito próximos e grandes diferenças em isolamento acústico e drivers.
 
 Testamos e comparamos toda a linha na bancada para revelar se o QCY T13 ainda compensa e qual das três versões merece o seu dinheiro hoje.
 
@@ -29,8 +29,8 @@ Testamos e comparamos toda a linha na bancada para revelar se o QCY T13 ainda co
 
 **Sim, o fone QCY T13 é bom e continua entre as compras mais seguras na faixa de R$ 135 a R$ 175**, mas a escolha certa depende de qual versão você coloca no carrinho.
 
-- **QCY T13 clássico (sem ANC):** ainda faz sentido perto de R$ 137 a R$ 142 se você quer a máxima simplicidade, IPX5 contra suor e **40 horas de bateria total** sem se importar com cancelamento ativo.
-- **QCY T13 Pro ANC (Bluetooth 6.0):** custando praticamente o mesmo valor do T13 ANC intermediário (cerca de **R$ 169**), é hoje o grande destaque da família ao saltar para **ANC de até 50 dB**, **drivers de 13 mm** e até **49 horas totais**.
+- QCY T13 clássico (sem ANC): ainda faz sentido perto de R$ 137 a R$ 142 se você quer a máxima simplicidade, IPX5 contra suor e 40 horas de bateria total sem se importar com cancelamento ativo.
+- QCY T13 Pro ANC (Bluetooth 6.0): custando praticamente o mesmo valor do T13 ANC intermediário (cerca de R$ 169), é hoje o grande destaque da família ao saltar para ANC de até 50 dB, drivers de 13 mm e até 49 horas totais.
 
 Se você busca som equilibrado, aplicativo em português e estabilidade sem pagar R$ 300 ou mais em marcas tradicionais, como mostramos na análise se o [JBL Tune 230NC TWS é bom](/jbl-tune-230nc-tws-e-bom/), a família T13 entrega muito por real investido.
 
@@ -42,14 +42,14 @@ Muita gente compra o modelo errado achando que todos têm cancelamento de ruído
 
 | Característica | QCY T13 TWS (Clássico) | QCY T13 ANC | QCY T13 Pro ANC (Atual) |
 | :--- | :--- | :--- | :--- |
-| **Cancelamento Ativo (ANC)** | Não possui (apenas ENC em chamadas) | Sim, até 28 dB + modo transparência | **Sim, até 50 dB (4 modos no app)** |
-| **Versão Bluetooth** | Bluetooth 5.1 | Bluetooth 5.3 | **Bluetooth 6.0** |
-| **Tamanho dos drivers** | 7,2 mm dinâmico | 10 mm biodiafragma | **13 mm dinâmico** |
-| **Bateria nos fones** | Até 8 horas por carga | Até 7h (ANC off) / 5,5h (ANC on) | **Até 11 horas por carga** |
-| **Bateria total com estojo** | Até 40 horas | Até 30 horas | **Até 49 horas** |
-| **Microfones em chamadas** | 4 microfones ENC | 4 microfones ENC | 4 microfones ENC |
-| **Resistência à água** | IPX5 | IPX5 | IPX5 |
-| **Faixa de preço Amazon BR** | R$ 137 a R$ 143 | Cerca de R$ 170 | **Cerca de R$ 169** |
+| Cancelamento Ativo (ANC) | Não possui (apenas ENC em chamadas) | Sim, até 28 dB + modo transparência | Sim, até 50 dB (4 modos no app) |
+| Versão Bluetooth | Bluetooth 5.1 | Bluetooth 5.3 | Bluetooth 6.0 |
+| Tamanho dos drivers | 7,2 mm dinâmico | 10 mm biodiafragma | 13 mm dinâmico |
+| Bateria nos fones | Até 8 horas por carga | Até 7h (ANC off) / 5,5h (ANC on) | Até 11 horas por carga |
+| Bateria total com estojo | Até 40 horas | Até 30 horas | Até 49 horas |
+| Microfones em chamadas | 4 microfones ENC | 4 microfones ENC | 4 microfones ENC |
+| Resistência à água | IPX5 | IPX5 | IPX5 |
+| Faixa de preço Amazon BR | R$ 137 a R$ 143 | Cerca de R$ 170 | Cerca de R$ 169 |
 
 ---
 
@@ -67,38 +67,38 @@ Avaliamos os seis pilares que realmente definem se um intra-auricular TWS vai ag
 ### 1. Qualidade sonora: equilíbrio raro na faixa de entrada
 O maior mérito da QCY na linha T13 é fugir daquele som abafado e cheio de graves embolados típico de fones muito baratos.
 
-No **QCY T13 clássico (driver de 7,2 mm)**, o som tem boa energia nos graves, vocais limpos e agudos suaves que não cansam o ouvido em playlists longas. Já o **T13 ANC (10 mm)** ganhou um pouco mais de corpo e abertura estéreo.
+No QCY T13 clássico (driver de 7,2 mm), o som tem boa energia nos graves, vocais limpos e agudos suaves que não cansam o ouvido em playlists longas. Já o T13 ANC (10 mm) ganhou um pouco mais de corpo e abertura estéreo.
 
-O salto mais evidente aparece no **QCY T13 Pro ANC**, cujos **drivers de 13 mm** entregam batidas mais profundas e palco sonoro mais largo para pop, rock, eletrônica e filmes, mantendo ótima clareza vocal para podcasts e aulas online.
+O salto mais evidente aparece no QCY T13 Pro ANC, cujos drivers de 13 mm entregam batidas mais profundas e palco sonoro mais largo para pop, rock, eletrônica e filmes, mantendo ótima clareza vocal para podcasts e aulas online.
 
 ### 2. Cancelamento de ruído (ANC) e uso no transporte público
-Este ponto gera muita confusão nas perguntas de compradores: **o QCY T13 clássico NÃO tem cancelamento ativo de ruído para músicas**. Ele possui **ENC nos quatro microfones** (para limpar sua voz nas chamadas) e depende só da vedação física das ponteiras de silicone para isolar o som externo.
+Este ponto gera muita confusão nas perguntas de compradores: o QCY T13 clássico NÃO tem cancelamento ativo de ruído para músicas. Ele possui ENC nos quatro microfones (para limpar sua voz nas chamadas) e depende só da vedação física das ponteiras de silicone para isolar o som externo.
 
-No **T13 ANC**, o cancelamento ativo chega a **28 dB**, atenuando de forma honesta ventiladores, ar-condicionado e ruídos moderados de escritório.
+No T13 ANC, o cancelamento ativo chega a 28 dB, atenuando de forma honesta ventiladores, ar-condicionado e ruídos moderados de escritório.
 
-Já no **QCY T13 Pro ANC**, o sistema sobe para **até 50 dB** com quatro modos selecionáveis no aplicativo (interno, deslocamento, ruidoso e anti-vento), bloqueando motores de ônibus e metrô em um nível que antes só existia em fones acima de R$ 300.
+Já no QCY T13 Pro ANC, o sistema sobe para até 50 dB com quatro modos selecionáveis no aplicativo (interno, deslocamento, ruidoso e anti-vento), bloqueando motores de ônibus e metrô em um nível que antes só existia em fones acima de R$ 300.
 
 ### 3. Bateria de longa duração e recarga rápida
-A autonomia sempre foi o grande cartão de visitas do QCY T13. No modelo tradicional, são **8 horas reais nos fones** mais **32 horas no estojo** (40 horas totais), com recarga rápida que entrega **1 hora de som em apenas 5 minutos na case**.
+A autonomia sempre foi o grande cartão de visitas do QCY T13. No modelo tradicional, são 8 horas reais nos fones mais 32 horas no estojo (40 horas totais), com recarga rápida que entrega 1 hora de som em apenas 5 minutos na case.
 
-No **T13 Pro ANC**, a eficiência energética do chip **Bluetooth 6.0** levou a autonomia para **até 11 horas seguidas nos fones** e **49 horas combinadas**, permitindo passar uma semana inteira de trabalho e deslocamento sem lembrar do carregador USB-C.
+No T13 Pro ANC, a eficiência energética do chip Bluetooth 6.0 levou a autonomia para até 11 horas seguidas nos fones e 49 horas combinadas, permitindo passar uma semana inteira de trabalho e deslocamento sem lembrar do carregador USB-C.
 
 ### 4. Conforto, encaixe e resistência IPX5 para treinos
 Todos os modelos da família mantêm o formato intra-auricular com haste curta e três tamanhos de ponteiras de silicone (P, M e G). Por serem muito leves, acomodam bem na orelha sem gerar pressão incômoda durante três ou quatro horas seguidas.
 
-Com certificação **IPX5**, aguentam tranquilamente suor de musculação, caminhadas rápidas e garoa leve (mas não são feitos para chuveiro, como explicamos em [IPX5 pode tomar banho](/ipx5-pode-tomar-banho/)). Apenas para corridas intensas de rua ou saltos constantes, quem tem canal auditivo mais aberto pode preferir modelos com gancho auricular dedicado, como avaliamos no review se o [Lenovo XT80 é bom](/lenovo-xt80-e-bom/).
+Com certificação IPX5, aguentam tranquilamente suor de musculação, caminhadas rápidas e garoa leve (mas não são feitos para chuveiro, como explicamos em [IPX5 pode tomar banho](/ipx5-pode-tomar-banho/)). Apenas para corridas intensas de rua ou saltos constantes, quem tem canal auditivo mais aberto pode preferir modelos com gancho auricular dedicado, como avaliamos no review se o [Lenovo XT80 é bom](/lenovo-xt80-e-bom/).
 
 ### 5. Aplicativo QCY App e modo gamer de baixa latência
 Um diferencial enorme frente a concorrentes baratos é o suporte oficial ao **QCY App** (Android e iOS). Por dentro dele você consegue:
-* Ajustar o **equalizador gráfico de 10 bandas** (salvo na memória interna do próprio fone);
+* Ajustar o equalizador gráfico de 10 bandas (salvo na memória interna do próprio fone);
 * Remapear os gestos de toque nas hastes (evitando pausas acidentais ao ajeitar o fone);
-* Ativar o **Modo Jogo de baixa latência** (cerca de 68 ms) para manter sincronia labial em vídeos e jogos;
+* Ativar o Modo Jogo de baixa latência (cerca de 68 ms) para manter sincronia labial em vídeos e jogos;
 * Alternar níveis de ANC e modo transparência nas versões ANC e Pro.
 
 Caso você já tenha comprado o fone e queira dominar todos os gestos, luzes LED e pareamento rápido, consulte nosso guia de [como ligar o QCY T13](/como-ligar-o-qcy-t13/) e o manual de soluções para [QCY T13 problemas](/qcy-t13-problemas/).
 
 ### 6. Microfones em chamadas e reuniões
-Os quatro microfones com algoritmo **ENC** entregam uma das captações mais claras abaixo de R$ 180. Em home office, reuniões no Google Meet ou ligações de WhatsApp dentro de casa, a voz chega limpa e natural. Em ruas com muito vento lateral, o algoritmo ainda comprime um pouco os agudos da fala, mas mantém a conversa perfeitamente compreensível.
+Os quatro microfones com algoritmo ENC entregam uma das captações mais claras abaixo de R$ 180. Em home office, reuniões no Google Meet ou ligações de WhatsApp dentro de casa, a voz chega limpa e natural. Em ruas com muito vento lateral, o algoritmo ainda comprime um pouco os agudos da fala, mas mantém a conversa perfeitamente compreensível.
 
 ---
 
@@ -134,8 +134,8 @@ Auditamos os estoques ativos agora na Amazon Brasil e separamos as três versõe
       <span class="afpb__highlight_badge">🏆 Melhor versão da família (Bluetooth 6.0 + ANC 50 dB)</span>
       <h3 class="title_tag">1 - QCY T13 Pro ANC (driver de 13 mm, 49h e ANC de até 50 dB)</h3>
       <div class="product_description">
-        <p>Custando por volta de R$ 169 na Amazon Brasil, o <strong>QCY T13 Pro ANC</strong> é a escolha mais inteligente da família inteira porque praticamente empata em preço com o T13 ANC antigo entregando uma geração inteira de avanços.</p>
-        <p>Ele traz <strong>Bluetooth 6.0</strong>, cancelamento ativo de ruído de até <strong>50 dB</strong> com quatro modos, drivers maiores de <strong>13 mm</strong>, proteção <strong>IPX5</strong> e autonomia estendida para até <strong>49 horas combinadas</strong>.</p>
+        <p>Custando por volta de R$ 169 na Amazon Brasil, o QCY T13 Pro ANC é a escolha mais inteligente da família inteira porque praticamente empata em preço com o T13 ANC antigo entregando uma geração inteira de avanços.</p>
+        <p>Ele traz Bluetooth 6.0, cancelamento ativo de ruído de até 50 dB com quatro modos, drivers maiores de 13 mm, proteção IPX5 e autonomia estendida para até 49 horas combinadas.</p>
       </div>
     </div>
   </div>
@@ -175,8 +175,8 @@ Auditamos os estoques ativos agora na Amazon Brasil e separamos as três versõe
       <span class="afpb__highlight_badge">💰 Mais barato e campeão de vendas (+13,7 mil avaliações)</span>
       <h3 class="title_tag">2 - QCY T13 TWS Clássico (o best-seller com 40h e 4 mics ENC)</h3>
       <div class="product_description">
-        <p>Com mais de <strong>13.700 avaliações reais</strong> na Amazon Brasil e média de 4,6 estrelas, o <strong>QCY T13 TWS tradicional</strong> (cerca de R$ 137 a R$ 143) continua sendo uma aposta certeira para quem não faz questão de cancelamento ativo de ruído.</p>
-        <p>Ele entrega 8 horas seguidas de uso, 40 horas no estojo, recarga rápida de 5 minutos para 1 hora de música, resistência <strong>IPX5</strong> e suporte completo ao aplicativo QCY. Se quiser ver testes focados só nesta versão, leia também nosso <a href="/qcy-t13-review/">QCY T13 review</a>.</p>
+        <p>Com mais de 13.700 avaliações reais na Amazon Brasil e média de 4,6 estrelas, o QCY T13 TWS tradicional (cerca de R$ 137 a R$ 143) continua sendo uma aposta certeira para quem não faz questão de cancelamento ativo de ruído.</p>
+        <p>Ele entrega 8 horas seguidas de uso, 40 horas no estojo, recarga rápida de 5 minutos para 1 hora de música, resistência IPX5 e suporte completo ao aplicativo QCY. Se quiser ver testes focados só nesta versão, leia também nosso <a href="/qcy-t13-review/">QCY T13 review</a>.</p>
       </div>
     </div>
   </div>
@@ -216,7 +216,7 @@ Auditamos os estoques ativos agora na Amazon Brasil e separamos as três versõe
       <span class="afpb__highlight_badge">⚖️ Intermediário consagrado (+4,5 mil avaliações)</span>
       <h3 class="title_tag">3 - QCY T13 ANC (Bluetooth 5.3, 28 dB e driver de 10 mm)</h3>
       <div class="product_description">
-        <p>O <strong>QCY T13 ANC</strong> intermediário consolidou a reputação da linha com nota 4,7 em mais de 4.500 avaliações, entregando Bluetooth 5.3, drivers de 10 mm, modo transparência e cancelamento de 28 dB por cerca de R$ 169.</p>
+        <p>O QCY T13 ANC intermediário consolidou a reputação da linha com nota 4,7 em mais de 4.500 avaliações, entregando Bluetooth 5.3, drivers de 10 mm, modo transparência e cancelamento de 28 dB por cerca de R$ 169.</p>
         <p>Ele só perde em custo-benefício hoje para o novo T13 Pro ANC quando ambos aparecem no mesmo valor, mas continua sendo uma ótima compra se surgir em promoção abaixo dos R$ 150 ou se você preferir a cor branca pronta para entrega.</p>
       </div>
     </div>
@@ -252,19 +252,19 @@ Auditamos os estoques ativos agora na Amazon Brasil e separamos as três versõe
 
 Se você está em dúvida se fecha o pedido na QCY ou olha marcas concorrentes próximas dos R$ 150 a R$ 200, vale entender rapidamente o posicionamento de cada uma:
 
-* **Contra a Baseus:** modelos novos como o <a href="/baseus-bp1-nc/" target="_blank" rel="nofollow noopener"><strong>Baseus BP1 NC</strong></a> (R$ 141) e o <a href="/baseus-bp1-pro/" target="_blank" rel="nofollow noopener"><strong>Baseus BP1 Pro</strong></a> (R$ 199) já brigam forte com Bluetooth 6.0 e LDAC. Vale comparar na nossa análise se [fone de ouvido Baseus é bom](/fone-de-ouvido-baseus-e-bom/).
-* **Contra a JBL:** a JBL oferece graves mais quentes e rede de assistência física ampla, mas cobra mais caro pelos mesmos recursos de ANC. Veja o comparativo completo em [QCY ou JBL](/qcy-ou-jbl/).
-* **Dentro da própria QCY:** se você quiser subir o nível para LDAC, multiponto e driver duplo, confira toda a família no guia dos [melhores fones Bluetooth QCY](/melhores-fones-bluetooth-qcy/) e entenda a procedência da marca em [fone QCY é bom](/fone-qcy-e-bom/).
+* Contra a Baseus: modelos novos como o <a href="/baseus-bp1-nc/" target="_blank" rel="nofollow noopener">Baseus BP1 NC</a> (R$ 141) e o <a href="/baseus-bp1-pro/" target="_blank" rel="nofollow noopener">Baseus BP1 Pro</a> (R$ 199) já brigam forte com Bluetooth 6.0 e LDAC. Vale comparar na nossa análise se [fone de ouvido Baseus é bom](/fone-de-ouvido-baseus-e-bom/).
+* Contra a JBL: a JBL oferece graves mais quentes e rede de assistência física ampla, mas cobra mais caro pelos mesmos recursos de ANC. Veja o comparativo completo em [QCY ou JBL](/qcy-ou-jbl/).
+* Dentro da própria QCY: se você quiser subir o nível para LDAC, multiponto e driver duplo, confira toda a família no guia dos [melhores fones Bluetooth QCY](/melhores-fones-bluetooth-qcy/) e entenda a procedência da marca em [fone QCY é bom](/fone-qcy-e-bom/).
 
 ---
 
 ## Perguntas frequentes sobre o fone QCY T13
 
 ### O fone QCY T13 é bom para correr e ir à academia?
-Sim. Todas as versões contam com proteção **IPX5** contra suor e respingos de chuva leve. Para musculação e caminhadas o encaixe intra-auricular segura muito bem; para corridas de alta intensidade, teste os três tamanhos de ponteira de silicone da caixa até achar a vedação mais firme.
+Sim. Todas as versões contam com proteção IPX5 contra suor e respingos de chuva leve. Para musculação e caminhadas o encaixe intra-auricular segura muito bem; para corridas de alta intensidade, teste os três tamanhos de ponteira de silicone da caixa até achar a vedação mais firme.
 
 ### Qual a diferença entre QCY T13, T13 ANC e T13 Pro ANC?
-O **T13 clássico** tem Bluetooth 5.1, 40h de bateria e não possui ANC. O **T13 ANC** adiciona Bluetooth 5.3, driver de 10 mm e ANC de 28 dB (30h totais). Já o **T13 Pro ANC** traz Bluetooth 6.0, driver de 13 mm, ANC de até 50 dB e até 49h totais.
+O T13 clássico tem Bluetooth 5.1, 40h de bateria e não possui ANC. O T13 ANC adiciona Bluetooth 5.3, driver de 10 mm e ANC de 28 dB (30h totais). Já o T13 Pro ANC traz Bluetooth 6.0, driver de 13 mm, ANC de até 50 dB e até 49h totais.
 
 ### O QCY T13 funciona bem no iPhone e no computador?
 Sim. Ele utiliza os codecs padrão AAC e SBC, conectando facilmente em iPhones, celulares Android, notebooks Windows e Macs. O aplicativo oficial QCY também funciona tanto na App Store quanto na Google Play.
@@ -278,4 +278,4 @@ Como qualquer TWS econômico, pode ocorrer dessincronia ocasional entre os lados
 
 Sem dúvida: **o fone QCY T13 é bom e continua sendo uma das melhores portas de entrada no áudio Bluetooth no Brasil**.
 
-Se você quer o máximo de recursos custando cerca de R$ 169, vá direto no <a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener"><strong>QCY T13 Pro ANC</strong></a> com Bluetooth 6.0, 49 horas de bateria e ANC de até 50 dB. Se a prioridade for economizar o máximo possível levando 40 horas de bateria comprovadas por mais de 13 mil compradores, o <a href="/qcy-t13/" target="_blank" rel="nofollow noopener"><strong>QCY T13 TWS clássico</strong></a> segue sendo uma escolha muito confiável.
+Se você quer o máximo de recursos custando cerca de R$ 169, vá direto no <a href="/qcy-t13-pro-anc/" target="_blank" rel="nofollow noopener">QCY T13 Pro ANC</a> com Bluetooth 6.0, 49 horas de bateria e ANC de até 50 dB. Se a prioridade for economizar o máximo possível levando 40 horas de bateria comprovadas por mais de 13 mil compradores, o <a href="/qcy-t13/" target="_blank" rel="nofollow noopener">QCY T13 TWS clássico</a> segue sendo uma escolha muito confiável.

@@ -121,13 +121,13 @@ Para facilitar a consulta rápida em qualquer momento, montamos a tabela com tod
 
 | Comportamento da Luz | Posição dos Fones | Situação de Energia | Significado Prático |
 | :--- | :--- | :--- | :--- |
-| **Verde contínuo** | Fones dentro da case | Fora ou no carregador | Fones com 100% de bateria recarregada |
-| **Verde contínuo** | Fones fora da case | Estojo no carregador | Case totalmente recarregada (100%) |
-| **Âmbar contínuo** | Fones dentro da case | Fora ou no carregador | Fones estão recebendo carga ativa |
-| **Âmbar contínuo** | Fones fora da case | Fora do carregador | Case tem menos de uma carga completa restante |
-| **Branca piscando** | Fones dentro da case | Botão traseiro seguro | Modo de emparelhamento Bluetooth ativo |
-| **Âmbar piscando** | Fones dentro da case | Falha de sistema | Necessário resetar configurações de fábrica |
-| **Luz apagada** | Fones dentro da case | Sem energia na case | Bateria do estojo esgotada totalmente |
+| Verde contínuo | Fones dentro da case | Fora ou no carregador | Fones com 100% de bateria recarregada |
+| Verde contínuo | Fones fora da case | Estojo no carregador | Case totalmente recarregada (100%) |
+| Âmbar contínuo | Fones dentro da case | Fora ou no carregador | Fones estão recebendo carga ativa |
+| Âmbar contínuo | Fones fora da case | Fora do carregador | Case tem menos de uma carga completa restante |
+| Branca piscando | Fones dentro da case | Botão traseiro seguro | Modo de emparelhamento Bluetooth ativo |
+| Âmbar piscando | Fones dentro da case | Falha de sistema | Necessário resetar configurações de fábrica |
+| Luz apagada | Fones dentro da case | Sem energia na case | Bateria do estojo esgotada totalmente |
 
 ---
 
@@ -135,7 +135,7 @@ Para facilitar a consulta rápida em qualquer momento, montamos a tabela com tod
 
 Embora os AirPods sejam projetados prioritariamente para o sistema da Apple, você pode utilizá-los sem dificuldades em aparelhos Android ou computadores Windows:
 
-No Android, a melhor solução é instalar aplicativos gratuitos e leves da Google Play Store, como o **MaterialPods** ou o **CAPod**. Eles recriam a janela pop-up animada ao abrir o estojo e colocam o ícone de bateria na barra de notificações.
+No Android, a melhor solução é instalar aplicativos gratuitos e leves da Google Play Store, como o MaterialPods ou o CAPod. Eles recriam a janela pop-up animada ao abrir o estojo e colocam o ícone de bateria na barra de notificações.
 
 No Windows 11, ao emparelhar os AirPods, o sistema operacional exibe o percentual aproximado de bateria dos fones diretamente no menu *Configurações > Dispositivos Bluetooth*.
 

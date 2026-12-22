@@ -31,12 +31,12 @@ Veja lado a lado as diferenças de formato, conectividade extra e perfil de uso 
 
 | Modelo | Formato | Modos de uso | Proteção / Destaque | Melhor indicação |
 | :--- | :--- | :--- | :--- | :--- |
-| **I2GO Bass 300** | Headphone on-ear dobrável | Bluetooth, MicroSD, P2 | Drivers 40 mm, 10h de uso | Melhor custo-benefício geral |
-| **Telefunken TF-H800ANC** | Headphone over-ear | Bluetooth, MicroSD, P2 | Cancelamento ativo de ruído (ANC) | Melhor isolamento para viagens |
-| **Fone Condução Óssea MP3/TF IPX5** | Esportivo aberto (open-ear) | Bluetooth 5.2, MicroSD/TF | Visor digital + IPX5 contra suor | Melhor para corrida e treinos |
-| **XTRAD LC-849 RGB** | Headphone over-ear | Bluetooth, MicroSD, P2, FM | Iluminação RGB + rádio FM | Melhor visual gamer e versátil |
-| **Fone Esportivo Condução SD** | Esportivo leve (open-ear) | Bluetooth, MicroSD | Resistente a suor, ultraleve | Melhor opção esportiva barata |
-| **Headphone Bluetooth Cartão SD** | Headphone dobrável | Bluetooth, MicroSD | Controle físico integrado | Melhor opção de entrada simples |
+| I2GO Bass 300 | Headphone on-ear dobrável | Bluetooth, MicroSD, P2 | Drivers 40 mm, 10h de uso | Melhor custo-benefício geral |
+| Telefunken TF-H800ANC | Headphone over-ear | Bluetooth, MicroSD, P2 | Cancelamento ativo de ruído (ANC) | Melhor isolamento para viagens |
+| Fone Condução Óssea MP3/TF IPX5 | Esportivo aberto (open-ear) | Bluetooth 5.2, MicroSD/TF | Visor digital + IPX5 contra suor | Melhor para corrida e treinos |
+| XTRAD LC-849 RGB | Headphone over-ear | Bluetooth, MicroSD, P2, FM | Iluminação RGB + rádio FM | Melhor visual gamer e versátil |
+| Fone Esportivo Condução SD | Esportivo leve (open-ear) | Bluetooth, MicroSD | Resistente a suor, ultraleve | Melhor opção esportiva barata |
+| Headphone Bluetooth Cartão SD | Headphone dobrável | Bluetooth, MicroSD | Controle físico integrado | Melhor opção de entrada simples |
 
 ---
 
@@ -46,7 +46,7 @@ Mesmo com a popularidade dos serviços de streaming, o fone com leitor de cartã
 
 A primeira é a **segurança em corridas e caminhadas ao ar livre**. Deixar o smartphone em casa reduz drasticamente o risco de furto em praças, parques e avenidas movimentadas, além de eliminar o peso balançando no bolso do short. Para comparar outras opções, veja nosso guia de [melhor fone de ouvido para corrida](/melhor-fone-de-ouvido-para-corrida/).
 
-A segunda vantagem é a **autonomia real em viagens longas e regiões sem sinal de internet**. Como o aparelho não precisa manter uma conexão de rádio constante nem baixar dados móveis, você evita quedas de áudio em estradas, trilhas ou voos.
+A segunda vantagem é a autonomia real em viagens longas e regiões sem sinal de internet. Como o aparelho não precisa manter uma conexão de rádio constante nem baixar dados móveis, você evita quedas de áudio em estradas, trilhas ou voos.
 
 Por fim, muitos modelos desse segmento combinam três ou quatro modos no mesmo equipamento: cartão microSD, Bluetooth para parear com o celular quando quiser, cabo auxiliar P2 3,5 mm e até sintonizador de rádio FM.
 
@@ -67,9 +67,9 @@ Selecionamos modelos com estoque ativo verificado na Amazon Brasil, cobrindo des
       <span class="afpb__highlight_badge">🏆 Melhor custo-benefício geral</span>
       <h3 class="title_tag">1 - I2GO Bass 300 (o headphone mais equilibrado da categoria)</h3>
       <div class="product_description">
-        <p>O <strong>I2GO Bass 300</strong> lidera as preferências de quem quer um fone confiável de marca conhecida no Brasil por menos de R$ 100. Sua estrutura dobrável facilita guardar na mochila, enquanto as almofadas macias acomodam bem sessões de estudo ou transporte.</p>
+        <p>O I2GO Bass 300 lidera as preferências de quem quer um fone confiável de marca conhecida no Brasil por menos de R$ 100. Sua estrutura dobrável facilita guardar na mochila, enquanto as almofadas macias acomodam bem sessões de estudo ou transporte.</p>
         <p>Os drivers dinâmicos de 40 mm entregam assinatura voltada para graves presentes, mantendo vozes claras em podcasts e playlists de academia. Você pode alternar rapidamente entre Bluetooth, cartão microSD e o cabo auxiliar P2 que já acompanha a caixa.</p>
-        <p>Com microfone integrado, controles físicos fáceis de achar pelo tato e autonomia de até <strong>10 horas de reprodução</strong>, ele acerta no básico bem-feito e oferece garantia nacional simplificada.</p>
+        <p>Com microfone integrado, controles físicos fáceis de achar pelo tato e autonomia de até 10 horas de reprodução, ele acerta no básico bem-feito e oferece garantia nacional simplificada.</p>
       </div>
     </div>
   </div>
@@ -109,7 +109,7 @@ Selecionamos modelos com estoque ativo verificado na Amazon Brasil, cobrindo des
       <span class="afpb__highlight_badge">🔇 Melhor isolamento com ANC</span>
       <h3 class="title_tag">2 - Telefunken TF-H800ANC (headphone com ANC e entrada microSD)</h3>
       <div class="product_description">
-        <p>É raro encontrar um fone que combine <strong>cancelamento ativo de ruído (ANC)</strong> verdadeiro com slot para cartão de memória. O <strong>Telefunken TF-H800ANC</strong> preenche exatamente essa lacuna, entregando acabamento mais robusto e conchas circum-aurais confortáveis.</p>
+        <p>É raro encontrar um fone que combine cancelamento ativo de ruído (ANC) verdadeiro com slot para cartão de memória. O Telefunken TF-H800ANC preenche exatamente essa lacuna, entregando acabamento mais robusto e conchas circum-aurais confortáveis.</p>
         <p>No desempenho sonoro, seus drivers de 40 mm oferecem resposta mais limpa nos médios e agudos do que os headphones genéricos baratos. O sistema ANC atenua bem o ruído contínuo de motores de ônibus, aviões e escritórios movimentados.</p>
         <p>Ele permite alternar entre cartão microSD, conexão Bluetooth estável e cabo auxiliar, tornando-se a opção mais indicada para viagens rodoviárias, voos ou concentração em estudos sem depender do celular.</p>
       </div>
@@ -151,9 +151,9 @@ Selecionamos modelos com estoque ativo verificado na Amazon Brasil, cobrindo des
       <span class="afpb__highlight_badge">🏃 Melhor para corrida e academia</span>
       <h3 class="title_tag">3 - Fone condução óssea esportivo MP3/TF IPX5 com visor digital</h3>
       <div class="product_description">
-        <p>Para quem corre na rua, pedala ou treina pesado, headphones fechados esquentam demais e escorregam com o suor. Este <strong>fone esportivo de condução óssea com modo MP3 e cartão TF</strong> resolve o problema com design aberto que não entra no canal auditivo.</p>
+        <p>Para quem corre na rua, pedala ou treina pesado, headphones fechados esquentam demais e escorregam com o suor. Este fone esportivo de condução óssea com modo MP3 e cartão TF resolve o problema com design aberto que não entra no canal auditivo.</p>
         <p>Por deixar o ouvido livre, você acompanha sua playlist gravada no cartão microSD enquanto continua escutando buzinas, bicicletas e pedestres ao redor. O arco flexível atrás da nuca mantém o fone travado mesmo em tiros de corrida.</p>
-        <p>O modelo traz ainda <strong>visor digital de bateria</strong> integrado, <strong>Bluetooth 5.2</strong> para quando quiser parear com o smartphone e <strong>certificação IPX5</strong> resistente a suor e respingos de chuva.</p>
+        <p>O modelo traz ainda visor digital de bateria integrado, Bluetooth 5.2 para quando quiser parear com o smartphone e certificação IPX5 resistente a suor e respingos de chuva.</p>
       </div>
     </div>
   </div>
@@ -193,9 +193,9 @@ Selecionamos modelos com estoque ativo verificado na Amazon Brasil, cobrindo des
       <span class="afpb__highlight_badge">🌈 Melhor visual RGB e multifunção</span>
       <h3 class="title_tag">4 - XTRAD LC-849 (headphone Bluetooth com cartão SD, P2 e luz RGB)</h3>
       <div class="product_description">
-        <p>O <strong>XTRAD LC-849</strong> aposta na versatilidade máxima e no visual chamativo com iluminação LED RGB nas conchas laterais. Ele agrada especialmente adolescentes, gamers casuais e quem gosta de um acessório estiloso para o dia a dia.</p>
+        <p>O XTRAD LC-849 aposta na versatilidade máxima e no visual chamativo com iluminação LED RGB nas conchas laterais. Ele agrada especialmente adolescentes, gamers casuais e quem gosta de um acessório estiloso para o dia a dia.</p>
         <p>Na parte acústica, entrega um som voltado para diversão, com graves realçados e bom volume em faixas de pop, funk e eletrônica. As hastes possuem regulagem de altura e almofadas macias que envolvem a orelha confortavelmente.</p>
-        <p>Além da leitura direta de arquivos MP3 via <strong>cartão microSD</strong>, ele aceita pareamento Bluetooth, conexão via <strong>cabo P2</strong> para computador ou console e traz microfone embutido para atender chamadas rapidamente.</p>
+        <p>Além da leitura direta de arquivos MP3 via cartão microSD, ele aceita pareamento Bluetooth, conexão via cabo P2 para computador ou console e traz microfone embutido para atender chamadas rapidamente.</p>
       </div>
     </div>
   </div>
@@ -277,7 +277,7 @@ Selecionamos modelos com estoque ativo verificado na Amazon Brasil, cobrindo des
       <span class="afpb__highlight_badge">💵 Melhor headphone barato de entrada</span>
       <h3 class="title_tag">6 - Headphone Bluetooth sem fio com suporte a cartão de memória</h3>
       <div class="product_description">
-        <p>Substituindo antigos clássicos de entrada como o P-47 que perderam estoque estável, este <strong>headphone Bluetooth com suporte a cartão de memória</strong> entrega a proposta clássica de arco dobrável econômico para ouvir músicas offline sem gastar muito.</p>
+        <p>Substituindo antigos clássicos de entrada como o P-47 que perderam estoque estável, este headphone Bluetooth com suporte a cartão de memória entrega a proposta clássica de arco dobrável econômico para ouvir músicas offline sem gastar muito.</p>
         <p>Ele atende muito bem quem busca um fone reserva para deixar no trabalho, dar de presente para crianças ou ouvir podcasts, rádio e arquivos MP3 gravados no cartão sem medo de estragar um equipamento caro.</p>
         <p>As conchas acolchoadas dobram para dentro, facilitando guardar em qualquer compartimento pequeno, e os controles na própria lateral permitem pular faixas e controlar o volume com praticidade.</p>
       </div>
@@ -327,15 +327,15 @@ Antes de comprar o fone — e o cartão microSD — observe quatro detalhes téc
 ### 1. Capacidade máxima e formatação FAT32
 A maioria dos fones com slot microSD aceita cartões de **até 32 GB** com estabilidade. Cartões de 64 GB ou 128 GB costumam vir em exFAT e frequentemente não são lidos pelo chip MP3 interno.
 
-Um microSD de 32 GB formatado em **FAT32** comporta entre 5.000 e 7.000 faixas em MP3 — suficiente para meses de treino sem repetir músicas.
+Um microSD de 32 GB formatado em FAT32 comporta entre 5.000 e 7.000 faixas em MP3 — suficiente para meses de treino sem repetir músicas.
 
 ### 2. Formatos de áudio aceitos
-Salve as músicas em **MP3** (128 a 320 kbps) ou **WMA** direto na pasta raiz do cartão, sem acentos especiais no nome. Formatos pesados como FLAC raramente tocam nesses leitores.
+Salve as músicas em MP3 (128 a 320 kbps) ou WMA direto na pasta raiz do cartão, sem acentos especiais no nome. Formatos pesados como FLAC raramente tocam nesses leitores.
 
 ### 3. Headphone ou condução óssea?
-Para estudar ou viajar sentado com graves mais cheios, escolha um **headphone** como o **I2GO Bass 300** ou o **Telefunken TF-H800ANC**. Vale também conferir nosso conteúdo sobre [melhor headphone sem fio](/melhor-headphone-sem-fio/) para complementar sua pesquisa.
+Para estudar ou viajar sentado com graves mais cheios, escolha um headphone como o I2GO Bass 300 ou o Telefunken TF-H800ANC. Vale também conferir nosso conteúdo sobre [melhor headphone sem fio](/melhor-headphone-sem-fio/) para complementar sua pesquisa.
 
-Para **corrida e ciclismo**, prefira um fone de **condução óssea IPX5**. Se você também nada em piscina, confira nosso guia de [melhores fones de condução óssea](/melhor-fone-de-ouvido-conducao-ossea/) com memória selada IPX8.
+Para corrida e ciclismo, prefira um fone de condução óssea IPX5. Se você também nada em piscina, confira nosso guia de [melhores fones de condução óssea](/melhor-fone-de-ouvido-conducao-ossea/) com memória selada IPX8.
 
 ### 4. Botões físicos e bateria no modo MP3
 Sem tela para escolher faixas, botões físicos separados para trocar modo (*M*), pausar e avançar evitam erros em movimento. No modo MP3, a autonomia real costuma ficar entre 8 e 15 horas.
@@ -362,10 +362,10 @@ Sim. Todos os 6 modelos da lista funcionam como fones Bluetooth normais com celu
 
 A melhor escolha depende de onde você vai ouvir suas músicas offline:
 
-* **Melhor custo-benefício geral:** <a href="/i2go-bass-300/" target="_blank" rel="nofollow noopener"><strong>I2GO Bass 300</strong></a>, com cabo P2 incluso, bom som e marca consolidada.
-* **Melhor para viagens e isolamento:** <a href="/telefunken-tf-h800anc/" target="_blank" rel="nofollow noopener"><strong>Telefunken TF-H800ANC</strong></a>, unindo ANC ativo, conchas fechadas e slot microSD.
-* **Melhor para corrida e academia:** <a href="/fone-conducao-ossea-mp3-tf/" target="_blank" rel="nofollow noopener"><strong>Fone Condução Óssea MP3/TF IPX5</strong></a>, com visor digital, resistência ao suor e ouvido aberto.
-* **Melhor visual gamer e versátil:** <a href="/xtrad-lc-849/" target="_blank" rel="nofollow noopener"><strong>XTRAD LC-849</strong></a>, com luz RGB, entrada P2 e leitor SD.
-* **Opções econômicas abaixo de R$ 65:** <a href="/fone-esportivo-conducao-sd/" target="_blank" rel="nofollow noopener"><strong>Fone Esportivo Condução SD</strong></a> (treinos) e <a href="/headphone-bluetooth-cartao-sd/" target="_blank" rel="nofollow noopener"><strong>Headphone Bluetooth Cartão SD</strong></a> (uso casual).
+* Melhor custo-benefício geral: <a href="/i2go-bass-300/" target="_blank" rel="nofollow noopener">I2GO Bass 300</a>, com cabo P2 incluso, bom som e marca consolidada.
+* Melhor para viagens e isolamento: <a href="/telefunken-tf-h800anc/" target="_blank" rel="nofollow noopener">Telefunken TF-H800ANC</a>, unindo ANC ativo, conchas fechadas e slot microSD.
+* Melhor para corrida e academia: <a href="/fone-conducao-ossea-mp3-tf/" target="_blank" rel="nofollow noopener">Fone Condução Óssea MP3/TF IPX5</a>, com visor digital, resistência ao suor e ouvido aberto.
+* Melhor visual gamer e versátil: <a href="/xtrad-lc-849/" target="_blank" rel="nofollow noopener">XTRAD LC-849</a>, com luz RGB, entrada P2 e leitor SD.
+* Opções econômicas abaixo de R$ 65: <a href="/fone-esportivo-conducao-sd/" target="_blank" rel="nofollow noopener">Fone Esportivo Condução SD</a> (treinos) e <a href="/headphone-bluetooth-cartao-sd/" target="_blank" rel="nofollow noopener">Headphone Bluetooth Cartão SD</a> (uso casual).
 
 Formate seu cartão de até 32 GB em FAT32 com arquivos MP3 na pasta raiz para garantir leitura imediata logo no primeiro uso.

@@ -19,7 +19,7 @@ Quem escuta um monitor [intra-auricular](/melhor-fone-de-ouvido-intra-auricular/
 
 O desafio é navegar pelo catálogo extenso da marca. Entre revisões frequentes de hardware e versões antigas fora de linha, comprar às cegas pode resultar em agudos ríspidos demais ou encaixe desconfortável no canal auditivo. Para conferir todos os detalhes sobre as melhores marcas de fone de ouvido, [clique aqui](/melhores-marcas-de-fone-de-ouvido/).
 
-Testamos os modelos com oferta ativa no Brasil avaliando subgraves, espacialidade para jogos competitivos, facilidade de amplificação e construção. Confira o ranking atualizado dos **melhores fones KZ** para investir com acerto técnico.
+Testamos os modelos com oferta ativa no Brasil avaliando subgraves, espacialidade para jogos competitivos, facilidade de amplificação e construção. Confira o ranking atualizado dos melhores fones KZ para investir com acerto técnico.
 
 ---
 
@@ -34,7 +34,7 @@ Ao contrário dos fones intra-auriculares comuns de farmácia, o portfólio cabe
   </figure>
 </div>
 
-Outro pilar é a modularidade: todos os fones abaixo usam **cabos destacáveis de 2 pinos (0,75 mm)**. Se o fio romper perto do plugue P2 após anos de uso, basta trocá-lo em segundos ou acoplar um módulo Bluetooth dedicado. O formato anatômico ainda garante **isolamento passivo de 26 dB a 36 dB**, barrando baterias acústicas no palco ou barulhos externos durante partidas ranqueadas.
+Outro pilar é a modularidade: todos os fones abaixo usam cabos destacáveis de 2 pinos (0,75 mm). Se o fio romper perto do plugue P2 após anos de uso, basta trocá-lo em segundos ou acoplar um módulo Bluetooth dedicado. O formato anatômico ainda garante isolamento passivo de 26 dB a 36 dB, barrando baterias acústicas no palco ou barulhos externos durante partidas ranqueadas.
 
 ---
 
@@ -53,8 +53,8 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">🏆 Melhor fone KZ no geral</span>
       <h3 class="title_tag">1 - KZ ZS10 Pro 2 (o melhor fone KZ para palco, música e jogos)</h3>
       <div class="product_description">
-        <p>O <strong>KZ ZS10 Pro 2</strong> evolui diretamente as consagradas gerações ZS10 Pro e ZS10 Pro X, corrigindo asperezas nos agudos e adicionando <strong>4 chaves físicas de equalização (tuning switches)</strong> na lateral. Com painel frontal em liga metálica vazada e concha em resina translúcida, fixa-se com segurança mesmo em movimentações intensas de palco.</p>
-        <p>Cada lado une <strong>1 driver dinâmico super-linear de 10 mm</strong> (focado no impacto dos subgraves) a <strong>duas armaduras balanceadas duplas 31736</strong> para médios-agudos e ultra-agudos, somando 5 transdutores por orelha via crossover eletrônico. O palco sonoro largo e a imagem estéreo milimétrica permitem rastrear passos e recargas em <em>Valorant</em> e <em>CS2</em> sem que explosões encubram vozes.</p>
+        <p>O KZ ZS10 Pro 2 evolui diretamente as consagradas gerações ZS10 Pro e ZS10 Pro X, corrigindo asperezas nos agudos e adicionando 4 chaves físicas de equalização (tuning switches) na lateral. Com painel frontal em liga metálica vazada e concha em resina translúcida, fixa-se com segurança mesmo em movimentações intensas de palco.</p>
+        <p>Cada lado une 1 driver dinâmico super-linear de 10 mm (focado no impacto dos subgraves) a duas armaduras balanceadas duplas 31736 para médios-agudos e ultra-agudos, somando 5 transdutores por orelha via crossover eletrônico. O palco sonoro largo e a imagem estéreo milimétrica permitem rastrear passos e recargas em <em>Valorant</em> e <em>CS2</em> sem que explosões encubram vozes.</p>
         <p>Com 25 a 28 Ohms de impedância e 108 dB de sensibilidade, toca alto direto em celulares, interfaces de áudio ou sistemas sem fio de retorno, acompanhando cabo plano prateado.</p>
       </div>
     </div>
@@ -95,8 +95,8 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">🔊 Melhor para graves e customização</span>
       <h3 class="title_tag">2 - KZ Castor Pro (duplo driver dinâmico e graves ajustáveis)</h3>
       <div class="product_description">
-        <p>Sucessor direto do Castor original, o <strong>KZ Castor Pro</strong> resolve um dilema clássico: entregar graves viscerais sem abafar os vocais. A marca ampliou a cavidade interna e posicionou dois drivers dinâmicos de 10 mm em câmaras independentes — um exclusivo para baixas frequências e outro dedicado aos médios e agudos.</p>
-        <p>Seu painel de <strong>4 microchaves físicas</strong> (com ferramenta inclusa) libera 16 combinações reais de curva sonora. Ativando as duas primeiras chaves, o subgrave ganha textura de subwoofer ideal para eletrônica, hip-hop, contrabaixistas e bateristas; priorizando as chaves altas, o fone assume perfil limpo inspirado na curva Harman.</p>
+        <p>Sucessor direto do Castor original, o KZ Castor Pro resolve um dilema clássico: entregar graves viscerais sem abafar os vocais. A marca ampliou a cavidade interna e posicionou dois drivers dinâmicos de 10 mm em câmaras independentes — um exclusivo para baixas frequências e outro dedicado aos médios e agudos.</p>
+        <p>Seu painel de 4 microchaves físicas (com ferramenta inclusa) libera 16 combinações reais de curva sonora. Ativando as duas primeiras chaves, o subgrave ganha textura de subwoofer ideal para eletrônica, hip-hop, contrabaixistas e bateristas; priorizando as chaves altas, o fone assume perfil limpo inspirado na curva Harman.</p>
         <p>Devido ao arranjo duplo (impedância de 16 a 40 Ohms e sensibilidade de 101 a 104 dB), ele funciona bem no celular, mas ganha controle extra quando ligado a um adaptador USB-C amplificado.</p>
       </div>
     </div>
@@ -137,7 +137,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">⚖️ Melhor híbrido custo-benefício</span>
       <h3 class="title_tag">3 - KZ ZSN Pro 2 (equilíbrio híbrido para músicos e uso diário)</h3>
       <div class="product_description">
-        <p>A linha ZSN sempre foi a porta de entrada híbrida da marca, mas gerações antigas sofriam com picos agressivos entre 5 kHz e 8 kHz em pratos de bateria. O <strong>KZ ZSN Pro 2</strong> eliminou essa estridência recalibrando o crossover e combinando uma armadura balanceada 30095 revisada ao driver dinâmico super-linear de 10 mm.</p>
+        <p>A linha ZSN sempre foi a porta de entrada híbrida da marca, mas gerações antigas sofriam com picos agressivos entre 5 kHz e 8 kHz em pratos de bateria. O KZ ZSN Pro 2 eliminou essa estridência recalibrando o crossover e combinando uma armadura balanceada 30095 revisada ao driver dinâmico super-linear de 10 mm.</p>
         <p>O som resultante traz assinatura em "V" enérgica e madura: graves rápidos, violões e teclados bem recortados à frente da mixagem e agudos arejados sem sibilância áspera nos vocais. Atende com segurança cantores, guitarristas e tecladistas que buscam retorno confiável gastando pouco.</p>
         <p>Com 26 Ohms e sensibilidade de 108 dB, qualquer saída simples empurra o modelo com volume de sobra, pesando apenas 5 gramas por cápsula.</p>
       </div>
@@ -179,7 +179,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">💰 Campeão barato para o dia a dia</span>
       <h3 class="title_tag">4 - KZ EDX Pro X (a evolução certeira abaixo de R$ 90)</h3>
       <div class="product_description">
-        <p>Depois do sucesso massivo do EDX Pro clássico no Brasil, o <strong>KZ EDX Pro X</strong> refina a fórmula de entrada com um driver dinâmico magnético composto de 10 mm ajustado para menor distorção harmônica em volumes altos, mantendo preço super competitivo.</p>
+        <p>Depois do sucesso massivo do EDX Pro clássico no Brasil, o KZ EDX Pro X refina a fórmula de entrada com um driver dinâmico magnético composto de 10 mm ajustado para menor distorção harmônica em volumes altos, mantendo preço super competitivo.</p>
         <p>Enquanto o antecessor carregava demais no médio-grave, a versão Pro X limpa a passagem para as vozes, melhorando a nitidez de podcasts, videoaulas, reuniões e faixas acústicas. Continua divertido e pulsante nos graves para o cotidiano, com bom ataque e espacialidade honesta para driver único.</p>
         <p>Feito em resina leve com adorno metálico, opera em 23 Ohms e 108 dB de sensibilidade, preservando o cabo flat destacável de 2 pinos (Pino C) para trocas baratas.</p>
       </div>
@@ -221,7 +221,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">🎯 Melhor ultrabarato natural</span>
       <h3 class="title_tag">5 - KZ EDC Pro (sonoridade madura pelo menor preço da linha)</h3>
       <div class="product_description">
-        <p>Com orçamento enxuto e foco em equilíbrio, o <strong>KZ EDC Pro</strong> virou queridinho de canais brasileiros de audiofilia. Fugindo dos graves e agudos inflados comuns em modelos de entrada antigos, aposta em curva tonal coerente, natural e livre de picos artificiais.</p>
+        <p>Com orçamento enxuto e foco em equilíbrio, o KZ EDC Pro virou queridinho de canais brasileiros de audiofilia. Fugindo dos graves e agudos inflados comuns em modelos de entrada antigos, aposta em curva tonal coerente, natural e livre de picos artificiais.</p>
         <p>Seu driver dinâmico super-linear de diafragma fino reproduz vozes, violões, MPB, jazz e rock clássico com fidelidade surpreendente na casa dos cinquenta reais. Os subgraves dão corpo sem invadir detalhes da gravação, favorecendo escutas longas sem cansaço auditivo.</p>
         <p>A cápsula reduzida veste muito bem em canais auditivos pequenos que costumam estranhar monitores grandes. Trabalha em 23,5 Ohms e 108 dB com cabo OFC destacável.</p>
       </div>
@@ -263,7 +263,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">🎸 Clássico de retorno de palco</span>
       <h3 class="title_tag">6 - KZ ZSN Pro X (presença viva para bandas, cultos e monitoramento)</h3>
       <div class="product_description">
-        <p>Veterano em palcos e ministérios musicais pelo Brasil, o <strong>KZ ZSN Pro X</strong> combina cobertura superior em liga de zinco brilhante e base em resina resistente, aguentando a rotina pesada de ensaios e transporte em cases de instrumentos.</p>
+        <p>Veterano em palcos e ministérios musicais pelo Brasil, o KZ ZSN Pro X combina cobertura superior em liga de zinco brilhante e base em resina resistente, aguentando a rotina pesada de ensaios e transporte em cases de instrumentos.</p>
         <p>O conjunto híbrido (driver dinâmico magnético duplo de 10 mm + armadura balanceada 30095 no bocal) prioriza ataque rápido e projeção nos médios-altos. Ao vivo, destaca com nitidez o clique do metrônomo, a voz guia e ataques de guitarra ou caixa sem exigir volume máximo do amplificador de retorno.</p>
         <p>Com altíssima sensibilidade de 112 dB e 25 Ohms, toca muito alto em qualquer bodypack e traz cabo trançado banhado a prata.</p>
       </div>
@@ -305,8 +305,8 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">🛡️ Construção full metal equilibrada</span>
       <h3 class="title_tag">7 - KZ D-Fi (driver dinâmico duplo ímã com foco em fidelidade tonal)</h3>
       <div class="product_description">
-        <p>Fugindo das cápsulas plásticas coloridas, o <strong>KZ D-Fi</strong> impressiona pelo chassi espelhado inteiramente fundido em liga metálica, reduzindo ressonâncias internas e passando sensação premium abaixo dos cem reais.</p>
-        <p>Internamente, traz um <strong>driver dinâmico exclusivo de 10 mm com ímã duplo e cavidade dupla</strong>. Sem dividir frequências entre transdutores distintos, entrega coerência de fase exemplar e som neutro-quente coeso — ótimo para editores de vídeo, streamers em lives ou quem ouve álbuns completos com fidelidade à masterização.</p>
+        <p>Fugindo das cápsulas plásticas coloridas, o KZ D-Fi impressiona pelo chassi espelhado inteiramente fundido em liga metálica, reduzindo ressonâncias internas e passando sensação premium abaixo dos cem reais.</p>
+        <p>Internamente, traz um driver dinâmico exclusivo de 10 mm com ímã duplo e cavidade dupla. Sem dividir frequências entre transdutores distintos, entrega coerência de fase exemplar e som neutro-quente coeso — ótimo para editores de vídeo, streamers em lives ou quem ouve álbuns completos com fidelidade à masterização.</p>
         <p>Com perfil baixo que fica rente à orelha (23,5 a 48 Ohms e 110 dB conforme a versão padrão ou com chaves), permite longas sessões com ótimo isolamento.</p>
       </div>
     </div>
@@ -347,7 +347,7 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">🎼 Referência profissional (16 drivers BA)</span>
       <h3 class="title_tag">8 - KZ AS16 Pro (monitor analítico de 16 armaduras balanceadas)</h3>
       <div class="product_description">
-        <p>Voltado a músicos exigentes, técnicos de áudio e audiófilos analíticos, o <strong>KZ AS16 Pro</strong> dispensa drivers dinâmicos e utiliza <strong>8 armaduras balanceadas em cada lado (16 drivers BA no total)</strong>: duas 22955 nos graves, duas 29689 nos médios e quatro 31736 nos agudos.</p>
+        <p>Voltado a músicos exigentes, técnicos de áudio e audiófilos analíticos, o KZ AS16 Pro dispensa drivers dinâmicos e utiliza 8 armaduras balanceadas em cada lado (16 drivers BA no total): duas 22955 nos graves, duas 29689 nos médios e quatro 31736 nos agudos.</p>
         <p>Gerenciado por crossover eletrônico de três vias e duto triplo impresso em 3D, exibe velocidade de transientes impressionante: bumbo duplo rápido, contrabaixo de 5 cordas e aberturas vocais soam totalmente recortados e sem arrasto.</p>
         <p>Com 18 Ohms e 114 dB, brilha ligado a DACs dedicados e mesas digitais, enquanto o molde anatômico semi-custom garante vedação máxima no palco.</p>
       </div>
@@ -389,8 +389,8 @@ Selecionamos apenas modelos originais com estoque imediato verificado na Amazon 
       <span class="afpb__highlight_badge">📡 Liberdade sem fio para seu KZ</span>
       <h3 class="title_tag">9 - Módulo KZ AZ09 Bluetooth 5.4 (transforme seu fone KZ em TWS)</h3>
       <div class="product_description">
-        <p>Em vez de comprar fones sem fio descartáveis quando a bateria interna vicia, a saída mais inteligente da marca é o <strong>módulo adaptador KZ AZ09 atualizado com Bluetooth 5.4</strong>. Trata-se do par de ganchos sem fio com estojo de recarga (fones vendidos separadamente) que substitui o cabo original em segundos.</p>
-        <p>No padrão <strong>Pino C (0,75 mm QDC)</strong>, acopla-se diretamente ao ZS10 Pro 2, Castor Pro, ZSN Pro 2, ZSN Pro X, D-Fi ou EDX Pro X, prendendo-se atrás da orelha em silicone macio sem cair na corrida ou musculação.</p>
+        <p>Em vez de comprar fones sem fio descartáveis quando a bateria interna vicia, a saída mais inteligente da marca é o módulo adaptador KZ AZ09 atualizado com Bluetooth 5.4. Trata-se do par de ganchos sem fio com estojo de recarga (fones vendidos separadamente) que substitui o cabo original em segundos.</p>
+        <p>No padrão Pino C (0,75 mm QDC), acopla-se diretamente ao ZS10 Pro 2, Castor Pro, ZSN Pro 2, ZSN Pro X, D-Fi ou EDX Pro X, prendendo-se atrás da orelha em silicone macio sem cair na corrida ou musculação.</p>
         <p>Traz codificação AAC/SBC estável, modo Boost/baixa latência por triplo clique, microfone embutido e cerca de 6 horas por carga (mais de 30 horas totais com a case USB-C).</p>
       </div>
     </div>
@@ -428,15 +428,15 @@ Compare lado a lado os transdutores, exigência elétrica e conectores de cada m
 
 | Modelo | Drivers (por lado) | Impedância / Sensib. | Chaves de Tuning | Padrão de Pino | Indicação Principal |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **KZ ZS10 Pro 2** | Híbrido (1DD + 4BA) | 25–28 Ω / 108 dB | Sim (4 níveis) | Pino C (0,75 mm) | Melhor geral: palco, FPS e música |
-| **KZ Castor Pro** | Duplo Dinâmico (2DD) | 16–40 Ω / 101–104 dB | Sim (4 níveis) | Pino C (0,75 mm) | Graves potentes e customização |
-| **KZ ZSN Pro 2** | Híbrido (1DD + 1BA) | 26 Ω / 108 dB | Não | Pino C (0,75 mm) | Custo-benefício híbrido equilibrado |
-| **KZ EDX Pro X** | 1DD Composto (10 mm) | 23 Ω / 108 dB | Não | Pino C (0,75 mm) | Entrada versátil para rotina diária |
-| **KZ EDC Pro** | 1DD Super-Linear | 23,5 Ω / 108 dB | Não | Pino B (0,75 mm) | Ultrabarato natural e orelhas menores |
-| **KZ ZSN Pro X** | Híbrido (1DD + 1BA) | 25 Ω / 112 dB | Não | Pino C (0,75 mm) | Retorno ao vivo em igrejas e bandas |
-| **KZ D-Fi** | 1DD Ímã Duplo | 23,5–48 Ω / 110 dB | Variável por versão | Pino C (0,75 mm) | Chassi metálico e som neutro-quente |
-| **KZ AS16 Pro** | 8 Armaduras (8BA) | 18 Ω / 114 dB | Não | Pino C (0,75 mm) | Monitoramento profissional analítico |
-| **Módulo KZ AZ09** | Receptor BT 5.4 | Suporta 16–64 Ω | Modo Boost / Game | Pino C (0,75 mm) | Usar fones KZ sem fio nos treinos |
+| KZ ZS10 Pro 2 | Híbrido (1DD + 4BA) | 25–28 Ω / 108 dB | Sim (4 níveis) | Pino C (0,75 mm) | Melhor geral: palco, FPS e música |
+| KZ Castor Pro | Duplo Dinâmico (2DD) | 16–40 Ω / 101–104 dB | Sim (4 níveis) | Pino C (0,75 mm) | Graves potentes e customização |
+| KZ ZSN Pro 2 | Híbrido (1DD + 1BA) | 26 Ω / 108 dB | Não | Pino C (0,75 mm) | Custo-benefício híbrido equilibrado |
+| KZ EDX Pro X | 1DD Composto (10 mm) | 23 Ω / 108 dB | Não | Pino C (0,75 mm) | Entrada versátil para rotina diária |
+| KZ EDC Pro | 1DD Super-Linear | 23,5 Ω / 108 dB | Não | Pino B (0,75 mm) | Ultrabarato natural e orelhas menores |
+| KZ ZSN Pro X | Híbrido (1DD + 1BA) | 25 Ω / 112 dB | Não | Pino C (0,75 mm) | Retorno ao vivo em igrejas e bandas |
+| KZ D-Fi | 1DD Ímã Duplo | 23,5–48 Ω / 110 dB | Variável por versão | Pino C (0,75 mm) | Chassi metálico e som neutro-quente |
+| KZ AS16 Pro | 8 Armaduras (8BA) | 18 Ω / 114 dB | Não | Pino C (0,75 mm) | Monitoramento profissional analítico |
+| Módulo KZ AZ09 | Receptor BT 5.4 | Suporta 16–64 Ω | Modo Boost / Game | Pino C (0,75 mm) | Usar fones KZ sem fio nos treinos |
 
 ---
 
@@ -445,12 +445,12 @@ Compare lado a lado os transdutores, exigência elétrica e conectores de cada m
 Olhar apenas o número de drivers na caixa costuma induzir a compras equivocadas. Dominar três pontos práticos garante que você extraia 100% da capacidade acústica do seu fone:
 
 ### Driver dinâmico (DD), armadura balanceada (BA) ou híbrido?
-* **Driver dinâmico (DD):** Alto-falante circular com membrana móvel (usado no EDC Pro, EDX Pro X, D-Fi e em par duplo no Castor Pro). Move bastante ar físico, entregando subgraves quentes, encorpados e timbre coeso.
-* **Armadura balanceada (BA):** Microtransdutor de alta velocidade herdado da indústria de retorno profissional (8 unidades por lado no AS16 Pro). Revela ataques rápidos de cordas, respiração vocal e microdetalhes com precisão analítica.
-* **Híbrido (DD + BA):** Combina o impacto grave do driver dinâmico à definição aguda das armaduras (ZSN Pro 2, ZSN Pro X e ZS10 Pro 2), formando o conjunto mais versátil para música, palco e jogos.
+* Driver dinâmico (DD): Alto-falante circular com membrana móvel (usado no EDC Pro, EDX Pro X, D-Fi e em par duplo no Castor Pro). Move bastante ar físico, entregando subgraves quentes, encorpados e timbre coeso.
+* Armadura balanceada (BA): Microtransdutor de alta velocidade herdado da indústria de retorno profissional (8 unidades por lado no AS16 Pro). Revela ataques rápidos de cordas, respiração vocal e microdetalhes com precisão analítica.
+* Híbrido (DD + BA): Combina o impacto grave do driver dinâmico à definição aguda das armaduras (ZSN Pro 2, ZSN Pro X e ZS10 Pro 2), formando o conjunto mais versátil para música, palco e jogos.
 
 ### Conector de 2 pinos (Pino B vs Pino C) e reposição de cabos
-Comprar o cabo reserva ou módulo sem fio incorreto é um tropeço frequente. Quase toda a safra moderna da marca — ZS10 Pro 2, Castor Pro, ZSN Pro 2, ZSN Pro X, EDX Pro X, D-Fi e AS16 Pro — usa o **Pino C (padrão QDC de 0,75 mm)**, onde os pinos ficam protegidos por uma borda plástica saliente contra empenamentos. Já o compacto EDC Pro adota o **Pino B** (encaixe reto sem aba). Confira sempre essa especificação antes de pedir acessórios extras.
+Comprar o cabo reserva ou módulo sem fio incorreto é um tropeço frequente. Quase toda a safra moderna da marca — ZS10 Pro 2, Castor Pro, ZSN Pro 2, ZSN Pro X, EDX Pro X, D-Fi e AS16 Pro — usa o Pino C (padrão QDC de 0,75 mm), onde os pinos ficam protegidos por uma borda plástica saliente contra empenamentos. Já o compacto EDC Pro adota o Pino B (encaixe reto sem aba). Confira sempre essa especificação antes de pedir acessórios extras.
 
 ### Impedância, sensibilidade e adaptadores USB-C (dongle DAC)
 Em celulares sem entrada P2, fuja de adaptadores USB-C genéricos de camelô: sem conversor dedicado, eles comprimem os graves e geram chiado constante (*hiss*) em fones sensíveis de 108 dB a 114 dB. Um *dongle DAC* acessível com chip CX31993, ALC5686 ou o adaptador USB-C original da Apple entrega fundo silencioso, amplia o palco sonoro e desperta toda a dinâmica do Castor Pro e do AS16 Pro.
@@ -470,10 +470,10 @@ Quer ver o porte real das cápsulas e acompanhar um comparativo direto entre os 
 ## Perguntas frequentes sobre os fones KZ (FAQ)
 
 ### Qual é o melhor fone KZ para retorno de palco e igrejas?
-Bateristas e baixistas têm referência rítmica impecável no **KZ Castor Pro** e no **KZ ZS10 Pro 2**. Já cantores, violonistas e tecladistas encontram nitidez vocal superior no **KZ ZS10 Pro 2** (intermediário) ou no **KZ AS16 Pro** (profissional de 16 armaduras). Para equipar bandas inteiras gastando menos, o **KZ ZSN Pro 2** e o **ZSN Pro X** resolvem com sobra.
+Bateristas e baixistas têm referência rítmica impecável no KZ Castor Pro e no KZ ZS10 Pro 2. Já cantores, violonistas e tecladistas encontram nitidez vocal superior no KZ ZS10 Pro 2 (intermediário) ou no KZ AS16 Pro (profissional de 16 armaduras). Para equipar bandas inteiras gastando menos, o KZ ZSN Pro 2 e o ZSN Pro X resolvem com sobra.
 
 ### Qual fone KZ é mais indicado para jogos competitivos (FPS)?
-O **KZ ZS10 Pro 2** lidera em *CS2, Valorant e Warzone* por separar explosões graves dos passos agudos com direção exata e zero atraso via cabo. Com orçamento menor, o **KZ ZSN Pro 2** e o **KZ EDX Pro X** também superam facilmente headsets gamers básicos de entrada.
+O KZ ZS10 Pro 2 lidera em *CS2, Valorant e Warzone* por separar explosões graves dos passos agudos com direção exata e zero atraso via cabo. Com orçamento menor, o KZ ZSN Pro 2 e o KZ EDX Pro X também superam facilmente headsets gamers básicos de entrada.
 
 ### Um lado do meu fone KZ ficou com som baixo do nada: queimou?
 Na grande maioria dos casos é apenas suor ou cera obstruindo a grade metálica do bocal. Remova a borrachinha, limpe a tela a seco com uma escova macia virada para baixo e guarde o fone sempre com um sachê de sílica-gel no estojo para evitar oxidação interna por umidade.
@@ -487,8 +487,8 @@ Os modelos cabeados não usam ANC eletrônico a bateria, mas oferecem **isolamen
 
 A escolha certeira dentro da linha KZ depende do seu uso principal e de quanto pretende investir hoje:
 
-* **Melhor fone KZ geral para música, palco e jogos FPS:** o **KZ ZS10 Pro 2** reúne 5 transdutores por lado, palco amplo e 4 chaves seletoras em um conjunto difícil de superar.
-* **Graves encorpados e ajuste físico de som:** o **KZ Castor Pro** entrega impacto visceral de duplo driver dinâmico com 16 combinações de equalização na carcaça.
-* **Custo-benefício intermediário certeiro:** o **KZ ZSN Pro 2** equilibra definição híbrida e agudos macios por cerca de cento e quarenta reais, enquanto o **KZ D-Fi** agrada quem prefere corpo inteiriço em metal e som neutro.
-* **Economia máxima para rotina e estudos:** aposte no **KZ EDC Pro** na faixa de cinquenta reais para timbre natural e orelhas pequenas, ou no **KZ EDX Pro X** para graves mais vibrantes e conector Pino C.
-* **Uso profissional analítico ou rotina sem fios:** suba para o **KZ AS16 Pro** (16 armaduras) em palcos exigentes e some o **módulo KZ AZ09 Bluetooth 5.4** para treinar na academia sem cabos!
+* Melhor fone KZ geral para música, palco e jogos FPS: o KZ ZS10 Pro 2 reúne 5 transdutores por lado, palco amplo e 4 chaves seletoras em um conjunto difícil de superar.
+* Graves encorpados e ajuste físico de som: o KZ Castor Pro entrega impacto visceral de duplo driver dinâmico com 16 combinações de equalização na carcaça.
+* Custo-benefício intermediário certeiro: o KZ ZSN Pro 2 equilibra definição híbrida e agudos macios por cerca de cento e quarenta reais, enquanto o KZ D-Fi agrada quem prefere corpo inteiriço em metal e som neutro.
+* Economia máxima para rotina e estudos: aposte no KZ EDC Pro na faixa de cinquenta reais para timbre natural e orelhas pequenas, ou no KZ EDX Pro X para graves mais vibrantes e conector Pino C.
+* Uso profissional analítico ou rotina sem fios: suba para o KZ AS16 Pro (16 armaduras) em palcos exigentes e some o módulo KZ AZ09 Bluetooth 5.4 para treinar na academia sem cabos!

@@ -86,19 +86,45 @@ const files = fs.readdirSync(postsDir)
 
 let totalErrors = 0;
 
+const MAX_BOLDS_PER_ARTICLE = 10;
+
 for (const file of files) {
   const fullPath = path.join(postsDir, file);
-  const lines = fs.readFileSync(fullPath, 'utf8').split(/\r?\n/);
+  const raw = fs.readFileSync(fullPath, 'utf8');
+  const lines = raw.split(/\r?\n/);
   const errors = [];
+
+  // Ignorar frontmatter YAML para contagem de negritos no corpo
+  let bodyStartLine = 0;
+  if (lines[0]?.trim() === '---') {
+    for (let i = 1; i < lines.length; i++) {
+      if (lines[i].trim() === '---') {
+        bodyStartLine = i + 1;
+        break;
+      }
+    }
+  }
+
+  let totalBoldsInArticle = 0;
+  let inProductDesc = false;
 
   lines.forEach((line, idx) => {
     const ln = idx + 1;
+    if (idx < bodyStartLine) return;
+
+    if (/<div\s+class="product_description"/i.test(line)) inProductDesc = true;
 
     // 1. Links HTML <a ...>
     for (const m of line.matchAll(/<a\s+([^>]*)>([\s\S]*?)<\/a>/gi)) {
       const attrs = m[1];
-      const innerText = m[2].replace(/<[^>]+>/g, '').trim();
+      const rawInner = m[2];
+      const innerText = rawInner.replace(/<[^>]+>/g, '').trim();
       const hrefM = attrs.match(/href="([^"]+)"/i);
+
+      if (/<(strong|b)\b/i.test(rawInner) || /\*\*[^*]+\*\*/.test(rawInner)) {
+        errors.push(`L${ln} [LINK_EM_NEGRITO] Link HTML não pode conter negrito: "${innerText}"`);
+      }
+
       if (!hrefM) continue;
       const href = hrefM[1].trim();
 
@@ -131,10 +157,19 @@ for (const file of files) {
       }
     }
 
+    // 1b. Negrito envolvendo tag <a>
+    if (/<(strong|b)\b[^>]*>(?:(?!<\/\1>)[\s\S])*?<a\b/i.test(line) || /\*\*\s*<a\b/i.test(line)) {
+      errors.push(`L${ln} [LINK_EM_NEGRITO] Tag <a> envolvida por negrito (<strong>/<b>/**)`);
+    }
+
     // 2. Links Markdown [texto](url)
     for (const m of line.matchAll(/(?<!\!)\[([^\]]+)\]\(([^)]+)\)/g)) {
       const text = m[1].trim();
       const href = m[2].trim();
+
+      if (/\*\*[^*]+\*\*/.test(text) || /<(strong|b)\b/i.test(text)) {
+        errors.push(`L${ln} [LINK_EM_NEGRITO_MD] Link Markdown não pode conter negrito: [${text}](${href})`);
+      }
 
       if (STORE_URL_RE.test(href)) {
         errors.push(`L${ln} [URL_LOJA_BRUTA_MD] Link Markdown direto para loja em vez de Pretty Link: [${text}](${href})`);
@@ -157,7 +192,40 @@ for (const file of files) {
         errors.push(`L${ln} [LINK_QUEBRADO_MD] Destino /${slug}/ não existe em pretty-links.csv nem nos posts`);
       }
     }
+
+    // 2b. Negrito Markdown envolvendo link Markdown **[texto](url)**
+    if (/\*\*\s*\[[^\]]+\]\([^)]+\)\s*\*\*/.test(line)) {
+      errors.push(`L${ln} [LINK_EM_NEGRITO_MD] Link Markdown envolvido por **negrito**`);
+    }
+
+    // 3. Auditoria de excesso de negrito
+    const mdBolds = (line.match(/\*\*[^*\r\n]+?\*\*/g) || []).length;
+    const htmlBolds = (line.match(/<(strong|b)\b[^>]*>[\s\S]*?<\/\1>/gi) || []).length;
+    const lineBolds = mdBolds + htmlBolds;
+
+    if (lineBolds > 0) {
+      totalBoldsInArticle += lineBolds;
+
+      if (inProductDesc) {
+        errors.push(`L${ln} [NEGRITO_EM_CARD] Proibido usar negrito dentro de .product_description`);
+      }
+      if (/^\s*\|/.test(line) || /<t[dh]\b[^>]*>[\s\S]*?(<(strong|b)\b|\*\*)/i.test(line)) {
+        errors.push(`L${ln} [NEGRITO_EM_TABELA] Proibido usar negrito em células de tabela`);
+      }
+      if (/^\s*#{1,6}\s+/.test(line) || /<h[1-6]\b[^>]*>[\s\S]*?<(strong|b)\b/i.test(line)) {
+        errors.push(`L${ln} [NEGRITO_EM_CABECALHO] Proibido usar negrito dentro de títulos/cabeçalhos`);
+      }
+      if (lineBolds > 1) {
+        errors.push(`L${ln} [EXCESSO_NEGRITO_PARAGRAFO] ${lineBolds} negritos na mesma linha/parágrafo (máximo permitido: 1)`);
+      }
+    }
+
+    if (inProductDesc && /<\/div>/.test(line)) inProductDesc = false;
   });
+
+  if (totalBoldsInArticle > MAX_BOLDS_PER_ARTICLE) {
+    errors.push(`[EXCESSO_NEGRITO_ARTIGO] ${totalBoldsInArticle} negritos no artigo (máximo permitido: ${MAX_BOLDS_PER_ARTICLE})`);
+  }
 
   if (errors.length > 0) {
     console.log(`\n❌ ${file} (${errors.length} erro(s)):`);
@@ -166,8 +234,27 @@ for (const file of files) {
   }
 }
 
+// 4. Auditoria de links em negrito em src/data/posts.json (quando rodando auditoria geral)
+if (!filterArg) {
+  const wpPath = path.resolve('src/data/posts.json');
+  if (fs.existsSync(wpPath)) {
+    const wpPosts = JSON.parse(fs.readFileSync(wpPath, 'utf8'));
+    for (const p of wpPosts) {
+      const html = p.content?.rendered || '';
+      const hasLinkBold =
+        /<a\b[^>]*>(?:(?!<\/a>)[\s\S])*?<(strong|b)\b/i.test(html) ||
+        /<(strong|b)\b[^>]*>(?:(?!<\/\1>)[\s\S])*?<a\b/i.test(html);
+      if (hasLinkBold) {
+        console.log(`\n❌ posts.json [${p.slug}]:`);
+        console.log('   - [LINK_EM_NEGRITO_JSON] Link em negrito encontrado em src/data/posts.json');
+        totalErrors++;
+      }
+    }
+  }
+}
+
 if (totalErrors === 0) {
-  console.log(`✅ PASS: ${files.length} artigo(s) auditado(s) com 0 erros de Pretty Links!`);
+  console.log(`✅ PASS: ${files.length} artigo(s) auditado(s) com 0 erros de Pretty Links e Tipografia (negritos)!`);
   process.exit(0);
 } else {
   console.log(`\n🚫 FAIL: ${totalErrors} erro(s) encontrado(s). Corrija antes de liberar o localhost/deploy.`);

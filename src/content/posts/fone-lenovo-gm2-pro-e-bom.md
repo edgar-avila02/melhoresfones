@@ -17,7 +17,7 @@ tags:
 
 Quem procura um fone sem fio gamer gastando abaixo de R$ 100 quase sempre esbarra no famoso estojo angular com LEDs azuis e fica na dúvida: **fone Lenovo GM2 Pro é bom** mesmo ou é apenas visual chamativo?
 
-O **Lenovo ThinkPlus GM2 Pro** se tornou um fenômeno de vendas no Brasil por prometer exatamente o que o público de jogos mobile quer: **Bluetooth 5.3 estável**, **Modo Jogo de baixa latência**, **graves fortes** e **preço acessível** na casa de R$ 85 a R$ 105.
+O Lenovo ThinkPlus GM2 Pro se tornou um fenômeno de vendas no Brasil por prometer exatamente o que o público de jogos mobile quer: Bluetooth 5.3 estável, Modo Jogo de baixa latência, graves fortes e preço acessível na casa de R$ 85 a R$ 105.
 
 Mas depois de meses de testes e milhares de avaliações de compradores reais na Amazon Brasil, já sabemos exatamente onde ele brilha e onde entrega a sua faixa de preço. Avaliamos som, latência em jogos, bateria real (esclarecendo a confusão entre 5h e 9h!), microfone, reset de fábrica e as melhores alternativas em estoque hoje.
 
@@ -25,11 +25,11 @@ Mas depois de meses de testes e milhares de avaliações de compradores reais na
 
 ## Veredito rápido: o fone Lenovo GM2 Pro é bom e vale a pena?
 
-**Sim, o fone Lenovo GM2 Pro é bom para quem quer gastar perto de R$ 90 em um fone gamer casual com graves fortes, Bluetooth 5.3 e baixa latência no celular.**
+Sim, o fone Lenovo GM2 Pro é bom para quem quer gastar perto de R$ 90 em um fone gamer casual com graves fortes, Bluetooth 5.3 e baixa latência no celular.
 
 Ele surpreende pelo volume alto, encaixe confortável de silicone e resposta rápida ao ativar o Modo Jogo, superando facilmente fones genéricos baratinhos (como explicamos ao avaliar se o [fone i12 TWS é bom](/fone-i12-tws-e-bom/)).
 
-**Porém, não compre esperando milagre:** ele **NÃO possui cancelamento ativo de ruído (ANC)**, não conta com aplicativo equalizador oficial, o plástico do estojo é leve e a bateria real fica na média de **4 a 5 horas por carga** em volume alto (e não 9 horas contínuas como alguns relatos otimistas sugerem).
+Porém, não compre esperando milagre: ele NÃO possui cancelamento ativo de ruído (ANC), não conta com aplicativo equalizador oficial, o plástico do estojo é leve e a bateria real fica na média de 4 a 5 horas por carga em volume alto (e não 9 horas contínuas como alguns relatos otimistas sugerem).
 
 ---
 
@@ -37,16 +37,16 @@ Ele surpreende pelo volume alto, encaixe confortável de silicone e resposta rá
 
 | Especificação | Detalhe técnico real |
 | :--- | :--- |
-| **Versão Bluetooth** | Bluetooth 5.3 (alcance estável de até 10 m) |
-| **Tamanho dos drivers** | 10 mm dinâmico |
-| **Modos de áudio** | Modo Música e Modo Jogo (baixa latência ~40 a 60 ms) |
-| **Cancelamento de ruído** | Apenas ENC básico em chamadas (**NÃO tem ANC** para música) |
-| **Bateria nos fones** | 40 mAh (média real de **4h a 5h** por carga; até 7h em volume baixo) |
-| **Bateria do estojo** | 350 mAh (cerca de 3 a 4 recargas extras, total próximo de **20h a 25h**) |
-| **Entrada de carga** | USB-C (recarga completa em ~1h30) |
-| **Resistência à água** | Resistência básica a suor leve (sem certificação IPX alta oficial) |
-| **Aplicativo oficial** | Não possui |
-| **Avaliação Amazon BR** | **4,6 estrelas** em mais de 1.120 avaliações |
+| Versão Bluetooth | Bluetooth 5.3 (alcance estável de até 10 m) |
+| Tamanho dos drivers | 10 mm dinâmico |
+| Modos de áudio | Modo Música e Modo Jogo (baixa latência ~40 a 60 ms) |
+| Cancelamento de ruído | Apenas ENC básico em chamadas (NÃO tem ANC para música) |
+| Bateria nos fones | 40 mAh (média real de 4h a 5h por carga; até 7h em volume baixo) |
+| Bateria do estojo | 350 mAh (cerca de 3 a 4 recargas extras, total próximo de 20h a 25h) |
+| Entrada de carga | USB-C (recarga completa em ~1h30) |
+| Resistência à água | Resistência básica a suor leve (sem certificação IPX alta oficial) |
+| Aplicativo oficial | Não possui |
+| Avaliação Amazon BR | 4,6 estrelas em mais de 1.120 avaliações |
 
 ---
 
@@ -62,17 +62,17 @@ Separamos os seis critérios que realmente definem a experiência depois da prim
 </div>
 
 ### 1. Qualidade sonora: graves encorpados e volume alto
-A assinatura sonora do **Lenovo GM2 Pro** tem perfil claramente em "V" voltado para impacto: **graves e subgraves bem presentes**, ideais para eletrônica, funk, trap, hip-hop e explosões em jogos de tiro.
+A assinatura sonora do Lenovo GM2 Pro tem perfil claramente em "V" voltado para impacto: graves e subgraves bem presentes, ideais para eletrônica, funk, trap, hip-hop e explosões em jogos de tiro.
 
 Os médios são satisfatórios para podcasts e aulas, enquanto os agudos têm boa energia sem incomodar até 75% do volume. Acima de 85%, vozes agudas e pratos de bateria perdem um pouco de definição, comportamento totalmente esperado abaixo dos R$ 100.
 
 ### 2. Modo Jogo e latência real (Free Fire, COD Mobile e PUBG)
-Este é o ponto que mais conquista compradores. No **Modo Música**, o fone prioriza qualidade estéreo com um pequeno atraso típico do Bluetooth. Ao **segurar o touch do fone direito por 2 segundos**, ele alterna para o **Modo Jogo**.
+Este é o ponto que mais conquista compradores. No Modo Música, o fone prioriza qualidade estéreo com um pequeno atraso típico do Bluetooth. Ao segurar o touch do fone direito por 2 segundos, ele alterna para o Modo Jogo.
 
 Nesse modo, a sincronia entre passos, disparos e imagem em títulos como *Free Fire*, *Call of Duty Mobile* e vídeos no YouTube melhora de forma nítida. Ele não substitui um headset cabeado de torneio profissional, mas entrega experiência muito fluida para jogos casuais no smartphone.
 
 ### 3. Bateria real: por que uns falam 5 horas e outros 9 horas?
-Essa dúvida aparece em quase todas as pesquisas. Pelas especificações oficiais de fábrica (**células de 40 mAh em cada lado** e estojo de **350 mAh**), a autonomia real medida em bancada fica entre **4 horas e meia e 5 horas contínuas** com volume em torno de 70% a 80%.
+Essa dúvida aparece em quase todas as pesquisas. Pelas especificações oficiais de fábrica (células de 40 mAh em cada lado e estojo de 350 mAh), a autonomia real medida em bancada fica entre 4 horas e meia e 5 horas contínuas com volume em torno de 70% a 80%.
 
 Quem relata perto de 7 a 9 horas geralmente alternou uso em volume baixo (abaixo de 50%) ou contabilizou pausas na case. Com o estojo carregado, você soma perto de **20 a 25 horas totais**, suficiente para dois ou três dias de uso moderado antes de plugar no USB-C.
 
@@ -86,13 +86,13 @@ O microfone com redução básica de ruído (ENC) cumpre bem o papel dentro de c
 
 ### 6. Controles por toque e como resetar o Lenovo GM2 Pro
 Como o GM2 Pro não possui aplicativo para remapear botões, vale decorar os gestos de fábrica:
-* **1 toque (direito ou esquerdo):** aumentar volume (direito) ou diminuir volume (esquerdo), dependendo da revisão de firmware;
-* **2 toques (qualquer lado):** pausar/reproduzir música ou atender/encerrar ligação;
-* **3 toques:** próxima faixa (direito) ou faixa anterior (esquerdo);
-* **Segurar 2 segundos no lado direito:** alternar entre **Modo Jogo** e **Modo Música**;
-* **Segurar 2 segundos no lado esquerdo:** chamar assistente de voz (Siri / Google Assistente).
+* 1 toque (direito ou esquerdo): aumentar volume (direito) ou diminuir volume (esquerdo), dependendo da revisão de firmware;
+* 2 toques (qualquer lado): pausar/reproduzir música ou atender/encerrar ligação;
+* 3 toques: próxima faixa (direito) ou faixa anterior (esquerdo);
+* Segurar 2 segundos no lado direito: alternar entre Modo Jogo e Modo Música;
+* Segurar 2 segundos no lado esquerdo: chamar assistente de voz (Siri / Google Assistente).
 
-Se um dos lados parar de sincronizar, desligue o Bluetooth do celular, retire os dois fones e dê **5 toques rápidos consecutivos nos dois lados** (ou consulte nosso guia universal de [como resetar fone Bluetooth](/como-resetar-fone-bluetooth/)).
+Se um dos lados parar de sincronizar, desligue o Bluetooth do celular, retire os dois fones e dê 5 toques rápidos consecutivos nos dois lados (ou consulte nosso guia universal de [como resetar fone Bluetooth](/como-resetar-fone-bluetooth/)).
 
 ---
 
@@ -128,8 +128,8 @@ Auditamos os estoques ativos hoje na Amazon Brasil. Um detalhe importante: o an�
       <span class="afpb__highlight_badge">🎮 Melhor gamer de entrada (+1.120 avaliações | 4,6★)</span>
       <h3 class="title_tag">1 - Lenovo ThinkPlus GM2 Pro (Bluetooth 5.3 e Modo Jogo dedicado)</h3>
       <div class="product_description">
-        <p>Com média de <strong>4,6 estrelas em mais de 1.120 avaliações</strong> na Amazon Brasil (ofertas a partir de R$ 87 no Pix em "Ver opções"), o <strong>Lenovo GM2 Pro</strong> continua sendo o campeão de buscas para quem quer graves presentes e baixa latência gastando pouco.</p>
-        <p>Ele combina <strong>drivers de 10 mm</strong>, alternância rápida entre <strong>Modo Música e Modo Jogo</strong>, recarga USB-C e bom isolamento passivo das ponteiras de silicone.</p>
+        <p>Com média de 4,6 estrelas em mais de 1.120 avaliações na Amazon Brasil (ofertas a partir de R$ 87 no Pix em "Ver opções"), o Lenovo GM2 Pro continua sendo o campeão de buscas para quem quer graves presentes e baixa latência gastando pouco.</p>
+        <p>Ele combina drivers de 10 mm, alternância rápida entre Modo Música e Modo Jogo, recarga USB-C e bom isolamento passivo das ponteiras de silicone.</p>
       </div>
     </div>
   </div>
@@ -169,8 +169,8 @@ Auditamos os estoques ativos hoje na Amazon Brasil. Um detalhe importante: o an�
       <span class="afpb__highlight_badge">🔇 Melhor alternativa com ANC abaixo de R$ 100</span>
       <h3 class="title_tag">2 - Basike F1 TWS (Bluetooth 5.4, ANC ativo e 40h totais)</h3>
       <div class="product_description">
-        <p>Por cerca de <strong>R$ 96,80 com estoque direto</strong> na Amazon Brasil, o <strong>Basike F1</strong> é a alternativa mais inteligente se você gostou da faixa de preço do GM2 Pro, mas faz questão de <strong>cancelamento ativo de ruído (ANC)</strong> e quase o dobro de autonomia total.</p>
-        <p>Ele já trabalha com <strong>Bluetooth 5.4</strong>, modo de baixa latência para jogos, 40 horas combinadas na case e conforto discreto sem luzes neon chamativas. Veja toda a linha na análise se o <a href="/fone-de-ouvido-basike-e-bom/">fone de ouvido Basike é bom</a>.</p>
+        <p>Por cerca de R$ 96,80 com estoque direto na Amazon Brasil, o Basike F1 é a alternativa mais inteligente se você gostou da faixa de preço do GM2 Pro, mas faz questão de cancelamento ativo de ruído (ANC) e quase o dobro de autonomia total.</p>
+        <p>Ele já trabalha com Bluetooth 5.4, modo de baixa latência para jogos, 40 horas combinadas na case e conforto discreto sem luzes neon chamativas. Veja toda a linha na análise se o <a href="/fone-de-ouvido-basike-e-bom/">fone de ouvido Basike é bom</a>.</p>
       </div>
     </div>
   </div>
@@ -210,8 +210,8 @@ Auditamos os estoques ativos hoje na Amazon Brasil. Um detalhe importante: o an�
       <span class="afpb__highlight_badge">🏃 Melhor Lenovo para academia e corrida (Buy Box ativo)</span>
       <h3 class="title_tag">3 - Lenovo ThinkPlus XT80 (ganchos, botões físicos e visor LED)</h3>
       <div class="product_description">
-        <p>Se você prefere permanecer na própria marca Lenovo mas quer compra imediata com Buy Box ativo (cerca de <strong>R$ 98,80</strong> e mais de 1.390 avaliações), o <strong>Lenovo XT80</strong> troca o visual gamer do GM2 Pro por <strong>ganchos esportivos que não caem na corrida</strong>.</p>
-        <p>Ele ainda traz <strong>botões físicos reais</strong> (sem toques acidentais de suor) e visor digital de carga no estojo. Confira todos os detalhes na nossa análise se o <a href="/lenovo-xt80-e-bom/">Lenovo XT80 é bom</a>.</p>
+        <p>Se você prefere permanecer na própria marca Lenovo mas quer compra imediata com Buy Box ativo (cerca de R$ 98,80 e mais de 1.390 avaliações), o Lenovo XT80 troca o visual gamer do GM2 Pro por ganchos esportivos que não caem na corrida.</p>
+        <p>Ele ainda traz botões físicos reais (sem toques acidentais de suor) e visor digital de carga no estojo. Confira todos os detalhes na nossa análise se o <a href="/lenovo-xt80-e-bom/">Lenovo XT80 é bom</a>.</p>
       </div>
     </div>
   </div>
@@ -244,21 +244,21 @@ Auditamos os estoques ativos hoje na Amazon Brasil. Um detalhe importante: o an�
 
 ## Como o Lenovo GM2 Pro se compara a outros modelos da marca e rivais?
 
-* **Contra o resto da linha Lenovo:** o GM2 Pro ganha em visual gamer e latência, mas perde em fixação esportiva para o XT80 e em garantia direta de venda Amazon para o E310. Veja o panorama completo da fabricante em [fone Lenovo é bom](/fone-lenovo-e-bom/).
-* **Se puder investir mais R$ 50 a R$ 70:** subindo para a faixa de R$ 140 a R$ 160, você já entra em fones com **aplicativo equalizador completo, 4 microfones ENC e mais bateria**, como analisamos em [fone QCY T13 é bom](/fone-qcy-t13-e-bom/) e [fone de ouvido Baseus é bom](/fone-de-ouvido-baseus-e-bom/).
+* Contra o resto da linha Lenovo: o GM2 Pro ganha em visual gamer e latência, mas perde em fixação esportiva para o XT80 e em garantia direta de venda Amazon para o E310. Veja o panorama completo da fabricante em [fone Lenovo é bom](/fone-lenovo-e-bom/).
+* Se puder investir mais R$ 50 a R$ 70: subindo para a faixa de R$ 140 a R$ 160, você já entra em fones com aplicativo equalizador completo, 4 microfones ENC e mais bateria, como analisamos em [fone QCY T13 é bom](/fone-qcy-t13-e-bom/) e [fone de ouvido Baseus é bom](/fone-de-ouvido-baseus-e-bom/).
 
 ---
 
 ## Perguntas frequentes sobre o fone Lenovo GM2 Pro
 
 ### O Lenovo GM2 Pro tem cancelamento de ruído ativo (ANC)?
-Não. Embora alguns anúncios usem termos genéricos como *"redução de ruído"*, o GM2 Pro oferece apenas **isolamento passivo das borrachinhas** e **ENC simples para o microfone em chamadas**, sem cancelamento ativo (ANC) para músicas.
+Não. Embora alguns anúncios usem termos genéricos como *"redução de ruído"*, o GM2 Pro oferece apenas isolamento passivo das borrachinhas e ENC simples para o microfone em chamadas, sem cancelamento ativo (ANC) para músicas.
 
 ### Quanto tempo dura a bateria do Lenovo GM2 Pro na prática?
-Com volume entre 70% e 80%, os fones entregam de **4 a 5 horas seguidas** por carga. O estojo de 350 mAh garante mais 3 a 4 cargas completas, rendendo entre **20 e 25 horas totais** antes de precisar da tomada.
+Com volume entre 70% e 80%, os fones entregam de 4 a 5 horas seguidas por carga. O estojo de 350 mAh garante mais 3 a 4 cargas completas, rendendo entre 20 e 25 horas totais antes de precisar da tomada.
 
 ### Qual a diferença entre Lenovo GM2 Pro e GM2 Pro Max?
-O **GM2 Pro Max** (quando encontrado em importação) costuma trazer visual de estojo ligeiramente atualizado e pequenas revisões estéticas nos LEDs, mas mantém a mesma proposta acústica básica de entrada sem ANC e sem aplicativo. Na compra nacional, o GM2 Pro tradicional costuma ter mais avaliações reais de compradores.
+O GM2 Pro Max (quando encontrado em importação) costuma trazer visual de estojo ligeiramente atualizado e pequenas revisões estéticas nos LEDs, mas mantém a mesma proposta acústica básica de entrada sem ANC e sem aplicativo. Na compra nacional, o GM2 Pro tradicional costuma ter mais avaliações reais de compradores.
 
 ### O Lenovo GM2 Pro funciona bem no PC, notebook e iPhone?
 Sim. Por usar Bluetooth 5.3 padrão com codecs SBC e AAC, ele conecta normalmente em celulares Android, iPhones, tablets e notebooks Windows ou Mac.
@@ -267,7 +267,7 @@ Sim. Por usar Bluetooth 5.3 padrão com codecs SBC e AAC, ele conecta normalment
 
 ## Veredito final: vale a pena comprar o Lenovo GM2 Pro?
 
-Se o seu orçamento está cravado **abaixo de R$ 100** e o foco principal é jogar no celular com atraso reduzido e graves animados, o <a href="/lenovo-gm2-pro/" target="_blank" rel="nofollow noopener"><strong>Lenovo GM2 Pro</strong></a> entrega muito pelo que custa.
+Se o seu orçamento está cravado **abaixo de R$ 100** e o foco principal é jogar no celular com atraso reduzido e graves animados, o <a href="/lenovo-gm2-pro/" target="_blank" rel="nofollow noopener">Lenovo GM2 Pro</a> entrega muito pelo que custa.
 
-Caso queira **compra direta com ANC e mais bateria** na mesma faixa de preço, vá no <a href="/basike-f1/" target="_blank" rel="nofollow noopener"><strong>Basike F1 TWS</strong></a>; já se o foco for academia e corrida, escolha o <a href="/lenovo-xt80/" target="_blank" rel="nofollow noopener"><strong>Lenovo ThinkPlus XT80</strong></a>.
+Caso queira compra direta com ANC e mais bateria na mesma faixa de preço, vá no <a href="/basike-f1/" target="_blank" rel="nofollow noopener">Basike F1 TWS</a>; já se o foco for academia e corrida, escolha o <a href="/lenovo-xt80/" target="_blank" rel="nofollow noopener">Lenovo ThinkPlus XT80</a>.
 

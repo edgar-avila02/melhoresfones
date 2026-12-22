@@ -17,6 +17,7 @@ O Agente 03 deve auditar o texto linha por linha para garantir que soe 100% natu
   * *"Crucial"* / *"Essencial"* / *"Divisor de águas"*
   * Excesso de *"Além disso,"* no início de parágrafos consecutivos.
   * **Travessões (`—`, `–`) ou traços (` - `) desnecessários no meio de frases (vício de IA):** substitua sempre por vírgulas, ponto final, dois-pontos ou `"a"` em intervalos (ex: `30 a 50 horas`), mantendo hífen somente em palavras compostas oficiais (`custo-benefício`, `intra-auricular`, `over-ear`, `USB-C`).
+  * **Excesso de negrito e qualquer link em negrito (vício de IA):** remova 100% de `<strong>`, `<b>` ou `**...**` dentro ou envolvendo links (Pretty Links e links internos), dentro de `.product_description`, em tabelas e em listas longas de bullets. Na prosa, mantenha no máximo 1 destaque curto por parágrafo (espaçados) e **teto máximo de 10 negritos no artigo inteiro**.
 * ✅ **Estilo Humano Desejado & Regra de Parágrafos:**
   * **Parágrafos curtos (média de 2 a 3 linhas):** Os parágrafos **não devem ser muito grandes**. Mantenha obrigatoriamente a **média de 2 a 3 linhas visuais** (aproximadamente 25 a 45 palavras, ou 160 a 280 caracteres por parágrafo), quebrando imediatamente qualquer bloco longo (4+ linhas) para melhorar a legibilidade do texto;
   * Frases diretas e assertivas, com respiro visual constante;
@@ -28,7 +29,7 @@ O Agente 03 deve auditar o texto linha por linha para garantir que soe 100% natu
 ### 2. Auditoria Rápida de Conversão & Produtos da Amazon
 Antes de liberar o artigo, o Agente 03 executa a conferência técnica:
 1. **1ª Imagem Principal Oficial da Amazon:** Confirme que a tag `<img>` dentro de `.product_photo` está apontando para uma URL de imagem válida da Amazon (`https://m.media-amazon.com/images/I/...`) ou arquivo local baixado, sem links quebrados.
-2. **Tag de Afiliado Ativa:** Confirme que todos os botões `.afpb__btn` e menções de compra possuem a tag de afiliado comissionada do projeto: `tag=melhoresfon05-20` (ou redirecionamento com barra final `/[slug]/` registrado em `src/data/pretty-links.csv`).
+2. **Pretty Links e Tag de Afiliado Ativa (Sem Negrito):** Confirme que todos os botões `.afpb__btn` e menções clicáveis de produtos no corpo do texto usam Pretty Links `/[slug]/` em HTML `<a href="/[slug]/" target="_blank" rel="nofollow noopener">Nome do Produto</a>` (sem `<strong>`/`<b>`), cadastrados em `src/data/pretty-links.csv` com a tag `tag=melhoresfon05-20`, e passam com 0 erros em `node scripts/verify-pretty-links.js`.
 3. **Disponibilidade Confirmada:** Certifique-se de que nenhum modelo recomendado está fora de linha ou com anúncio inativo.
 
 ---
@@ -75,8 +76,9 @@ As meta tags são calibradas estritamente a partir do tema central e da H1 do ar
 | **10** | **Seção de Conclusão Obrigatória** | Seção `## Conclusão: ...` presente ao final, orientando a decisão de compra por perfil | [ ] OK |
 | **11** | **Legibilidade (Parágrafos de 2 a 3 linhas)** | Parágrafos curtos mantendo média de 2 a 3 linhas (sem blocos grandes) | [ ] OK |
 | **12** | **Atualização da Data de Publicação** | `pubDate` atualizada para a data do dia atual (`YYYY-MM-DD`) junto com `modDate` | [ ] OK |
+| **13** | **Tipografia Limpa (Zero Negrito em Links e Sem Excesso)** | ZERO links em negrito, ZERO negrito em `.product_description` e tabelas, máximo 1 negrito por parágrafo e no máximo 10 negritos no artigo inteiro (`node scripts/verify-pretty-links.js` com 0 erros) | [ ] OK |
 
-> ⚠️ **Regra Bloqueante:** Se qualquer um dos 12 itens falhar (inclusive manter data de publicação antiga, parágrafos muito grandes, vídeo quebrado ou ausência de conclusão), o arquivo NÃO pode ser liberado até a devida correção.
+> ⚠️ **Regra Bloqueante:** Se qualquer um dos 13 itens falhar (inclusive manter data de publicação antiga, parágrafos muito grandes, links em negrito, excesso de negrito, vídeo quebrado ou ausência de conclusão), o arquivo NÃO pode ser liberado até a devida correção.
 
 ---
 
@@ -99,9 +101,10 @@ As meta tags são calibradas estritamente a partir do tema central e da H1 do ar
    ```
 2. Salve o arquivo final no caminho oficial do blog:
    `src/content/posts/[slug].md`
-3. Se houver novos Pretty Links, recompile os redirecionamentos executando no terminal:
+3. Se houver novos Pretty Links, recompile os redirecionamentos e rode obrigatoriamente a auditoria de links e negritos no terminal:
    ```bash
    node scripts/generate-redirects.js
+   node scripts/verify-pretty-links.js
    ```
 4. Inicie (ou valide) o servidor local (`npm run dev -- --host --port 4321`) confirmando `HTTP 200 OK` na rota do artigo.
 5. Emita o Relatório de Entrega Local no chat com:

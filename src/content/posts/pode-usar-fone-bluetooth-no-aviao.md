@@ -40,11 +40,11 @@ Em voos internacionais, vale a regra da companhia que opera o voo. Se tiver dúv
 
 O segredo é lembrar que o modo avião desliga os rádios do celular, mas você pode ligar o Bluetooth de volta sem sair desse modo. Siga esta ordem:
 
-1. **Carregue o fone e o estojo em casa.** Não conte com power bank a bordo, pois a ANAC alertou companhias a restringirem esse uso.
-2. **Pareie o fone antes do embarque.** Assim, você evita mexer em configurações com a tripulação passando pelo corredor.
-3. **Ative o modo avião quando for solicitado.** Isso corta a rede celular e, em muitos aparelhos, o Wi-Fi.
-4. **Religue o Bluetooth manualmente.** Abra a central de controle e toque no ícone do Bluetooth.
-5. **Conecte o fone e toque o conteúdo.** Use arquivos baixados, já que não há internet a bordo na maioria dos voos.
+1. Carregue o fone e o estojo em casa. Não conte com power bank a bordo, pois a ANAC alertou companhias a restringirem esse uso.
+2. Pareie o fone antes do embarque. Assim, você evita mexer em configurações com a tripulação passando pelo corredor.
+3. Ative o modo avião quando for solicitado. Isso corta a rede celular e, em muitos aparelhos, o Wi-Fi.
+4. Religue o Bluetooth manualmente. Abra a central de controle e toque no ícone do Bluetooth.
+5. Conecte o fone e toque o conteúdo. Use arquivos baixados, já que não há internet a bordo na maioria dos voos.
 
 <div class="wp-block-image">
   <figure>

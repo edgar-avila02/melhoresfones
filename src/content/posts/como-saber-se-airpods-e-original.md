@@ -16,9 +16,9 @@ tags:
   - "tutorial"
 ---
 
-Para **saber se um AirPods é original**, o método mais confiável é confirmar se o fone atualiza a **versão oficial do firmware** no iOS e se o iPhone não exibe o alerta *"Não foi possível verificar os AirPods"*.
+Para saber se um AirPods é original, o método mais confiável é confirmar se o fone atualiza a versão oficial do firmware no iOS e se o iPhone não exibe o alerta *"Não foi possível verificar os AirPods"*.
 
-Além do software, fones autênticos contam com **Áudio Espacial com rastreamento dinâmico**, **Cancelamento Ativo de Ruído (ANC)** real e carcaça com dobradiça de metal fosco, botão traseiro nivelado e grelhas microperfuradas.
+Além do software, fones autênticos contam com Áudio Espacial com rastreamento dinâmico, Cancelamento Ativo de Ruído (ANC) real e carcaça com dobradiça de metal fosco, botão traseiro nivelado e grelhas microperfuradas.
 
 Apenas checar o número de série no portal da Apple deixou de ser suficiente. Em nossa bancada de testes, recebemos toda semana réplicas *1:1* que usam códigos clonados de unidades legítimas de vitrine. Veja também nossas dicas práticas de como [limpar fone de ouvido apple](/como-limpar-fone-de-ouvido-apple/) sem complicação.
 
@@ -40,7 +40,7 @@ O problema é que o site valida apenas se aquele código já saiu da fábrica al
 
 ### Como fazer a consulta correta no Check Coverage da Apple
 
-Nunca confie somente na etiqueta adesiva colada na caixa, pois ela é facilmente falsificada. Conecte os fones ao celular, abra **Ajustes > Bluetooth** e toque no ícone **"i"** ao lado dos AirPods.
+Nunca confie somente na etiqueta adesiva colada na caixa, pois ela é facilmente falsificada. Conecte os fones ao celular, abra Ajustes > Bluetooth e toque no ícone "i" ao lado dos AirPods.
 
 Copie o número de série exibido digitalmente no menu do sistema e acesse a página *checkcoverage.apple.com*. Compare os dados mostrados na tela com o histórico real da sua compra.
 
@@ -63,8 +63,8 @@ Este é o teste mais seguro e à prova de falhas que existe hoje. Os AirPods gen
 
 Nenhuma réplica do mercado — por mais cara que seja sua placa interna — consegue autenticar nos servidores criptografados da Apple para atualizar o firmware. Veja como checar em segundos:
 
-1. Conecte os AirPods ao iPhone e acesse **Ajustes > Bluetooth**.
-2. Toque no botão azul **"i"** ao lado do fone e role até a linha **Versão**.
+1. Conecte os AirPods ao iPhone e acesse Ajustes > Bluetooth.
+2. Toque no botão azul "i" ao lado do fone e role até a linha Versão.
 3. Anote o código alfanumérico exibido (como *7A305* ou *6A326*, conforme a geração).
 4. Compare esse número com a lista oficial de firmwares mais recentes no suporte da Apple.
 
@@ -84,9 +84,9 @@ O processamento acústico em tempo real expõe na hora o corte de custos das fal
 
 #### Rastreamento dinâmico da cabeça vs eco estéreo falso
 
-Modelos como AirPods Pro (1ª e 2ª geração), AirPods 3, AirPods 4 e AirPods Max trazem giroscópios e acelerômetros dedicados para o **Áudio Espacial Personalizado**.
+Modelos como AirPods Pro (1ª e 2ª geração), AirPods 3, AirPods 4 e AirPods Max trazem giroscópios e acelerômetros dedicados para o Áudio Espacial Personalizado.
 
-Para testar, abra a Central de Controle do iPhone, pressione a barra de volume e ative o modo **Rastreado**. Dê play em uma música compatível e gire o rosto devagar para os dois lados.
+Para testar, abra a Central de Controle do iPhone, pressione a barra de volume e ative o modo Rastreado. Dê play em uma música compatível e gire o rosto devagar para os dois lados.
 
 No fone verdadeiro, o palco sonoro fica ancorado na direção do celular: virando o rosto para a direita, a voz concentra-se no ouvido esquerdo. Nas cópias, o botão só liga um eco artificial fixo.
 
@@ -96,7 +96,7 @@ Ao ligar o **Cancelamento Ativo de Ruído (ANC)** em um AirPods legítimo, sons 
 
 Nas réplicas, o seletor de ANC na tela geralmente é apenas estético e não altera o isolamento acústico. Alguns clones até mudam levemente a equalização, mas sem gerar ondas antirruído reais.
 
-Já o **Modo Ambiente** original entrega transparência limpa e natural para conversar sem tirar os fones. Nos modelos piratas, o microfone barato produz chiado constante e distorce com a própria voz.
+Já o Modo Ambiente original entrega transparência limpa e natural para conversar sem tirar os fones. Nos modelos piratas, o microfone barato produz chiado constante e distorce com a própria voz.
 
 <div class="wp-block-image">
   <figure>
@@ -117,7 +117,7 @@ Falsificações não têm acesso ao protocolo seguro da nuvem da Apple. Na prát
 
 #### Localização de precisão na rede Buscar (Find My)
 
-Os estojos modernos integram Bluetooth de baixa energia aliado aos chips de banda ultralarga **U1** ou **U2**. Isso transforma a case em um rastreador tão preciso quanto uma AirTag.
+Os estojos modernos integram Bluetooth de baixa energia aliado aos chips de banda ultralarga U1 ou U2. Isso transforma a case em um rastreador tão preciso quanto uma AirTag.
 
 Abra o app **Buscar** no iPhone: o fone original mostra a seta de direção com distância exata em metros e permite tocar bipes separados para o lado esquerdo, direito ou para o estojo.
 
@@ -129,13 +129,13 @@ O controle de tolerância nos moldes industriais da Apple é altíssimo. Colocar
 
 #### Dobradiça da tampa e clique magnético de fechamento
 
-Analise a dobradiça metálica atrás do estojo. Nos AirPods autênticos, a peça é fabricada em **metal fosco escovado**, fria ao toque, perfeitamente alinhada e sem qualquer jogo lateral.
+Analise a dobradiça metálica atrás do estojo. Nos AirPods autênticos, a peça é fabricada em metal fosco escovado, fria ao toque, perfeitamente alinhada e sem qualquer jogo lateral.
 
 Ao abrir e soltar a tampa, os ímãs internos produzem um estalo firme, seco e encorpado. Nas cópias, a dobradiça costuma ser plástico cromado brilhante, com folga ao balançar e barulho oco ao fechar.
 
 #### Botão de emparelhamento traseiro e difusor do LED indicador
 
-Deslize o dedo sobre o botão circular traseiro. Na construção original, ele é **100% nivelado** com a curvatura do estojo, quase imperceptível de olhos fechados e com clique macio.
+Deslize o dedo sobre o botão circular traseiro. Na construção original, ele é 100% nivelado com a curvatura do estojo, quase imperceptível de olhos fechados e com clique macio.
 
 Na frente da case, observe o ponto do LED. A Apple aplica uma microlente difusora cinza-clara nivelada que espalha uma luz uniforme e suave, sem estourar o brilho no escuro.
 
@@ -155,10 +155,10 @@ Na bancada, usamos uma balança digital de precisão (0,1 g) para desmascarar cl
 
 | Componente / Modelo | Peso Original Oficial | Variação Típica em Réplicas |
 |---|---|---|
-| **AirPods Pro 2 (Estojo MagSafe)** | **50,8 g** (estojo vazio) | Entre 36 g e 42 g (bem mais leve) |
-| **AirPods Pro 2 (Cada fone)** | **5,3 g** por unidade | Entre 3,2 g e 4,1 g |
-| **AirPods 3 (Estojo de recarga)** | **37,9 g** | Entre 27 g e 32 g |
-| **AirPods 3 (Cada fone)** | **4,28 g** por unidade | Em torno de 3,0 g |
+| AirPods Pro 2 (Estojo MagSafe) | 50,8 g (estojo vazio) | Entre 36 g e 42 g (bem mais leve) |
+| AirPods Pro 2 (Cada fone) | 5,3 g por unidade | Entre 3,2 g e 4,1 g |
+| AirPods 3 (Estojo de recarga) | 37,9 g | Entre 27 g e 32 g |
+| AirPods 3 (Cada fone) | 4,28 g por unidade | Em torno de 3,0 g |
 
 Fabricantes piratas economizam usando células de bateria minúsculas e removendo dissipadores metálicos internos. Se um estojo de AirPods Pro pesar menos de 45 gramas com os fones dentro, descarte na hora.
 
@@ -166,10 +166,10 @@ Fabricantes piratas economizam usando células de bateria minúsculas e removend
 
 Se a proposta envolve uma caixa dita nova e lacrada, examine os detalhes gráficos externos antes de fechar negócio:
 
-- **Tipografia oficial:** A marca usa exclusivamente a fonte *San Francisco* com impressão nítida em cinza-escuro. Caixas falsas usam fontes como Arial, letras borradas ou espaçamento irregular entre palavras.
-- **Tradução e espaçamento:** Erros gramaticais, palavras grudadas após vírgulas e textos em mandarim misturados com etiquetas da Anatel mal recortadas entregam montagens clandestinas.
+- Tipografia oficial: A marca usa exclusivamente a fonte *San Francisco* com impressão nítida em cinza-escuro. Caixas falsas usam fontes como Arial, letras borradas ou espaçamento irregular entre palavras.
+- Tradução e espaçamento: Erros gramaticais, palavras grudadas após vírgulas e textos em mandarim misturados com etiquetas da Anatel mal recortadas entregam montagens clandestinas.
 - **Lacre de puxar (*Pull-tab*):** O lacre de papel original rasga de forma contínua e macia pela seta verde. Falsificações ainda recorrem a plástico termoencolhível brilhante ou fitas duras que rasgam a caixa.
-- **Cabo incluso:** O cabo legítimo (USB-C trançado nos atuais ou Lightning emborrachado fosco) vem enrolado em berço de papelão moldado rígido, enquanto réplicas usam bandejas plásticas finas e tortas.
+- Cabo incluso: O cabo legítimo (USB-C trançado nos atuais ou Lightning emborrachado fosco) vem enrolado em berço de papelão moldado rígido, enquanto réplicas usam bandejas plásticas finas e tortas.
 
 ## Tutorial em vídeo: como testar qualquer modelo de AirPods na prática
 
@@ -224,4 +224,4 @@ Se o orçamento estiver curto para um modelo novo da maçã, evite arriscar seu 
 
 As falsificações evoluíram na aparência externa, tornando perigoso confiar apenas em fotos do anúncio ou no código da caixa. A validação real acontece quando exigimos integração entre hardware e iOS.
 
-Antes de liberar o pagamento ao vendedor, cheque sempre a **versão atualizada do firmware**, teste o **rastreamento dinâmico de cabeça** e examine a **dobradiça de metal fosco**. Se falhar em um único item, cancele a compra na hora.
+Antes de liberar o pagamento ao vendedor, cheque sempre a versão atualizada do firmware, teste o rastreamento dinâmico de cabeça e examine a dobradiça de metal fosco. Se falhar em um único item, cancele a compra na hora.

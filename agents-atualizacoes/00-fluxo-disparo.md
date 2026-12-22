@@ -118,9 +118,15 @@ flowchart TD
 ---
 
 ## 🚨 Regra Bloqueante: Pretty Links Obrigatórios e Redirect para a Amazon
-- Todos os links de botões de compra e conversão `.afpb__btn` devem ser Pretty Links limpos no formato `/[slug-do-produto]/` (ex: `/sony-wh-1000xm4/`, `/shokz-openrun-pro-2/`).
-- 🚫 **PROIBIDO** colocar links diretos da Amazon ou links encurtados externos no corpo do texto.
-- O Orquestrador deve cadastrar os Pretty Links no `src/data/pretty-links.csv` apontando para a Amazon com `tag=melhoresfon05-20` e compilar via `node scripts/generate-redirects.js` para atualizar o `public/_redirects`.
+- Todos os links de botões de compra `.afpb__btn` **e todas as menções clicáveis a produtos no texto corrido** devem ser Pretty Links limpos no formato HTML `<a href="/[slug-do-produto]/" target="_blank" rel="nofollow noopener">Nome do Produto</a>` (**sem `<strong>`**).
+- 🚫 **PROIBIDO** colocar links diretos da Amazon ou links encurtados externos no corpo do texto, ou usar Pretty Links em Markdown sem `target="_blank" rel="nofollow noopener"`.
+- O Orquestrador deve cadastrar os Pretty Links no `src/data/pretty-links.csv` apontando para a Amazon com `tag=melhoresfon05-20`, compilar via `node scripts/generate-redirects.js` e validar com `node scripts/verify-pretty-links.js` (0 erros).
+
+---
+
+## 🚨 Regra Bloqueante: Zero Negrito em Links e Sem Excesso de Negrito no Texto
+- **ZERO negrito em links:** nunca envolver ou colocar `<strong>`, `<b>` ou `**...**` dentro de links (nem em Pretty Links de afiliado nem em links internos editoriais).
+- **Uso cirúrgico de negrito (Anti-IA):** proibido colocar negrito dentro de `.product_description`, tabelas, cabeçalhos ou em todo item de listas longas; manter no máximo 1 negrito curto por parágrafo (espaçados) e **teto máximo de 10 negritos no artigo inteiro**, auditado automaticamente por `node scripts/verify-pretty-links.js`.
 
 ---
 

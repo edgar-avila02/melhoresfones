@@ -19,9 +19,9 @@ tags:
 
 **Não. Dirigir carro ou pilotar moto usando fone de ouvido Bluetooth é proibido pela lei brasileira**, independentemente de o fone ser sem fio, de você estar usando apenas um lado ou de o aparelho estar com o modo transparência ativado.
 
-A proibição está prevista no **Artigo 252, inciso VI, do Código de Trânsito Brasileiro (CTB)**, que configura **infração de natureza média**, com multa no valor de **R$ 130,16** e acréscimo de **4 pontos na CNH**.
+A proibição está prevista no Artigo 252, inciso VI, do Código de Trânsito Brasileiro (CTB), que configura infração de natureza média, com multa no valor de R$ 130,16 e acréscimo de 4 pontos na CNH.
 
-Se o agente de trânsito constatar que você também estava **segurando ou manuseando o celular** para trocar música ou atender uma chamada pelo fone, o enquadramento sobe para o **parágrafo único do Art. 252**, virando **infração gravíssima** com multa de **R$ 293,47** e **7 pontos na habilitação**.
+Se o agente de trânsito constatar que você também estava segurando ou manuseando o celular para trocar música ou atender uma chamada pelo fone, o enquadramento sobe para o parágrafo único do Art. 252, virando infração gravíssima com multa de R$ 293,47 e 7 pontos na habilitação.
 
 A seguir, explicamos em detalhes como a fiscalização enquadra fones Bluetooth, o que vale para carro parado no semáforo, fone em apenas uma orelha, capacete de moto e quais alternativas são 100% liberadas pela legislação.
 
@@ -29,14 +29,14 @@ A seguir, explicamos em detalhes como a fiscalização enquadra fones Bluetooth,
 
 ## O que diz exatamente o Artigo 252 do CTB sobre fones de ouvido?
 
-O texto oficial da **Lei nº 9.503/1997 (Código de Trânsito Brasileiro)** é objetivo ao listar o que o motorista não pode fazer ao volante:
+O texto oficial da Lei nº 9.503/1997 (Código de Trânsito Brasileiro) é objetivo ao listar o que o motorista não pode fazer ao volante:
 
-> **Art. 252.** Dirigir o veículo: (...) **VI** utilizando-se de fones nos ouvidos conectados a aparelhagem sonora ou de telefone celular.
+> Art. 252. Dirigir o veículo: (...) VI utilizando-se de fones nos ouvidos conectados a aparelhagem sonora ou de telefone celular.
 
-No **Manual Brasileiro de Fiscalização de Trânsito (MBFT)**, essa conduta é dividida em dois códigos de enquadramento distintos para o auto de infração:
+No Manual Brasileiro de Fiscalização de Trânsito (MBFT), essa conduta é dividida em dois códigos de enquadramento distintos para o auto de infração:
 
-* **Código 736-61:** dirigir utilizando fones nos ouvidos conectados a aparelhagem sonora (música, podcast, rádio ou mídia do carro/celular).
-* **Código 736-62:** dirigir utilizando telefone celular (inclusive com fone auricular conectado ao smartphone durante ligação).
+* Código 736-61: dirigir utilizando fones nos ouvidos conectados a aparelhagem sonora (música, podcast, rádio ou mídia do carro/celular).
+* Código 736-62: dirigir utilizando telefone celular (inclusive com fone auricular conectado ao smartphone durante ligação).
 
 O ponto que mais pega motoristas de surpresa é achar que a lei só valeria para fones com fio por ser de 1997. A palavra *"conectados"* no CTB engloba tanto conexão física por cabo quanto **conexão sem fio via Bluetooth**. Para a fiscalização, um fone TWS intra-auricular ou headphone sem fio se enquadra exatamente na mesma proibição.
 
@@ -44,9 +44,9 @@ O ponto que mais pega motoristas de surpresa é achar que a lei só valeria para
 
 ## Usar apenas um lado do fone Bluetooth dá multa?
 
-**Sim, usar fone em apenas um ouvido também gera multa.** Esse é o mito mais repetido em grupos de motoristas de aplicativo e entregadores.
+Sim, usar fone em apenas um ouvido também gera multa. Esse é o mito mais repetido em grupos de motoristas de aplicativo e entregadores.
 
-Apesar de o texto da lei usar o plural *"fones nos ouvidos"*, o entendimento consolidado no **Manual Brasileiro de Fiscalização de Trânsito (MBFT)** determina que a autuação ocorre quando o condutor utiliza **um ou ambos os ouvidos** com fone conectado a celular ou aparelho sonoro.
+Apesar de o texto da lei usar o plural *"fones nos ouvidos"*, o entendimento consolidado no Manual Brasileiro de Fiscalização de Trânsito (MBFT) determina que a autuação ocorre quando o condutor utiliza um ou ambos os ouvidos com fone conectado a celular ou aparelho sonoro.
 
 O motivo é técnico e ligado à segurança viária: mesmo com uma orelha livre, o cérebro humano divide atenção auditiva e perde precisão espacial para localizar de qual direção vem uma sirene de ambulância, uma buzina ou a aproximação rápida de uma motocicleta no ponto cego.
 
@@ -54,13 +54,13 @@ O motivo é técnico e ligado à segurança viária: mesmo com uma orelha livre,
 
 ## E se o fone Bluetooth estiver com modo transparência ou desligado?
 
-Mesmo que o seu fone moderno tenha **Modo Transparência (Ambiente)** ou tecnologia aberta de condução óssea, o agente de trânsito não tem como verificar à distância se o cancelamento de ruído está ligado, se o modo ambiente está ativo ou se o volume está alto.
+Mesmo que o seu fone moderno tenha Modo Transparência (Ambiente) ou tecnologia aberta de condução óssea, o agente de trânsito não tem como verificar à distância se o cancelamento de ruído está ligado, se o modo ambiente está ativo ou se o volume está alto.
 
 Além disso, existe uma diferença prática importante:
 
-* **Fone com áudio ou conectado ao celular:** infração caracterizada na hora, com multa de R$ 130,16 e 4 pontos.
-* **Fone desligado ou sem conexão:** embora tecnicamente o tipo legal mencione fones conectados a aparelhagem sonora ou celular, na prática o agente pode lavrar o auto de infração ao visualizar o acessório na orelha em movimento, gerando toda a dor de cabeça de um recurso administrativo depois.
-* **Aparelho auditivo médico:** **não é proibido.** Próteses auditivas utilizadas por pessoas com deficiência auditiva (com laudo e observação quando aplicável na CNH) são dispositivos de saúde, totalmente permitidos pela legislação.
+* Fone com áudio ou conectado ao celular: infração caracterizada na hora, com multa de R$ 130,16 e 4 pontos.
+* Fone desligado ou sem conexão: embora tecnicamente o tipo legal mencione fones conectados a aparelhagem sonora ou celular, na prática o agente pode lavrar o auto de infração ao visualizar o acessório na orelha em movimento, gerando toda a dor de cabeça de um recurso administrativo depois.
+* Aparelho auditivo médico: não é proibido. Próteses auditivas utilizadas por pessoas com deficiência auditiva (com laudo e observação quando aplicável na CNH) são dispositivos de saúde, totalmente permitidos pela legislação.
 
 ---
 
@@ -70,18 +70,18 @@ Confira lado a lado a diferença entre cada situação no trânsito brasileiro:
 
 | Conduta ao volante | Base legal (CTB) | Natureza | Valor da multa | Pontos CNH |
 | :--- | :--- | :--- | :--- | :--- |
-| **Dirigir com fone Bluetooth (1 ou 2 lados)** | Art. 252, inciso VI | Média | **R$ 130,16** | **4 pontos** |
-| **Dirigir com fone conectado ao celular** | Art. 252, inciso VI (736-62) | Média | **R$ 130,16** | **4 pontos** |
-| **Segurar ou manusear o celular dirigindo** | Art. 252, parágrafo único | Gravíssima | **R$ 293,47** | **7 pontos** |
-| **Usar o Bluetooth / viva-voz do som do carro** | Permitido (mãos livres) | Não é infração | **R$ 0,00** | **0 pontos** |
-| **Usar Android Auto / Apple CarPlay por voz** | Permitido (sem manusear) | Não é infração | **R$ 0,00** | **0 pontos** |
-| **Parar o carro estacionado para atender** | Permitido (motorista não em circulação) | Não é infração | **R$ 0,00** | **0 pontos** |
+| Dirigir com fone Bluetooth (1 ou 2 lados) | Art. 252, inciso VI | Média | R$ 130,16 | 4 pontos |
+| Dirigir com fone conectado ao celular | Art. 252, inciso VI (736-62) | Média | R$ 130,16 | 4 pontos |
+| Segurar ou manusear o celular dirigindo | Art. 252, parágrafo único | Gravíssima | R$ 293,47 | 7 pontos |
+| Usar o Bluetooth / viva-voz do som do carro | Permitido (mãos livres) | Não é infração | R$ 0,00 | 0 pontos |
+| Usar Android Auto / Apple CarPlay por voz | Permitido (sem manusear) | Não é infração | R$ 0,00 | 0 pontos |
+| Parar o carro estacionado para atender | Permitido (motorista não em circulação) | Não é infração | R$ 0,00 | 0 pontos |
 
 ---
 
 ## Carro parado no semáforo ou congestionamento pode usar fone?
 
-**Não.** Pela interpretação do Código de Trânsito Brasileiro, a parada momentânea no sinal vermelho, em fila de congestionamento ou em cruzamento é chamada de **imobilização temporária em circulação**.
+Não. Pela interpretação do Código de Trânsito Brasileiro, a parada momentânea no sinal vermelho, em fila de congestionamento ou em cruzamento é chamada de imobilização temporária em circulação.
 
 O veículo continua inserido no fluxo da via e o condutor segue exercendo a direção. Portanto, colocar os fones no ouvido ou pegar o celular na mão enquanto espera o sinal abrir continua sujeito à mesma multa de R$ 130,16 (ou R$ 293,47 se manusear o aparelho).
 
@@ -91,7 +91,7 @@ O uso só deixa de configurar infração quando o veículo está **regularmente 
 
 ## Motociclista pode usar fone Bluetooth ou intercomunicador no capacete?
 
-Para quem pilota motocicleta, a regra exige atenção redobrada, pois há uma distinção clara entre **fones intra-auriculares comuns** e **intercomunicadores homologados de capacete**.
+Para quem pilota motocicleta, a regra exige atenção redobrada, pois há uma distinção clara entre fones intra-auriculares comuns e intercomunicadores homologados de capacete.
 
 <div class="wp-block-image">
   <figure>
@@ -100,8 +100,8 @@ Para quem pilota motocicleta, a regra exige atenção redobrada, pois há uma di
   </figure>
 </div>
 
-* **Fones Bluetooth intra-auriculares sob o capacete:** são **proibidos** pelo mesmo Art. 252, inciso VI. Além da multa de R$ 130,16 e 4 pontos, a pressão do forro do capacete sobre a haste do fone machuca a orelha e isola sons vitais do trânsito.
-* **Intercomunicador embutido no capacete (alto-falantes na forração):** não entra no canal auditivo como um fone tradicional, funcionando de modo mais próximo ao alto-falante interno de um carro. Ainda assim, o tema gera debate na fiscalização se o motociclista estiver usando para ligações telefônicas ou distraído em alta velocidade, e muitos agentes só toleram o dispositivo quando integrado ao capacete sem fones inseridos nos ouvidos.
+* Fones Bluetooth intra-auriculares sob o capacete: são proibidos pelo mesmo Art. 252, inciso VI. Além da multa de R$ 130,16 e 4 pontos, a pressão do forro do capacete sobre a haste do fone machuca a orelha e isola sons vitais do trânsito.
+* Intercomunicador embutido no capacete (alto-falantes na forração): não entra no canal auditivo como um fone tradicional, funcionando de modo mais próximo ao alto-falante interno de um carro. Ainda assim, o tema gera debate na fiscalização se o motociclista estiver usando para ligações telefônicas ou distraído em alta velocidade, e muitos agentes só toleram o dispositivo quando integrado ao capacete sem fones inseridos nos ouvidos.
 
 ---
 
@@ -126,9 +126,9 @@ Assista à explicação prática em vídeo abaixo sobre a aplicação do Artigo 
 
 Fora o prejuízo financeiro e os pontos na carteira, a física do som explica por que fones intra-auriculares reduzem a segurança ao dirigir.
 
-Mesmo sem cancelamento ativo ligado, as ponteiras de silicone criam **isolamento acústico passivo de 15 a 25 decibéis**. Em modelos modernos com **ANC ativo**, a redução chega facilmente a **40 ou 50 dB** nas frequências graves e médias, exatamente a faixa em que se encontram motores pesados, buzinas abafadas, frenagens bruscas e barulhos mecânicos do próprio carro (como um pneu furado ou falha no freio).
+Mesmo sem cancelamento ativo ligado, as ponteiras de silicone criam isolamento acústico passivo de 15 a 25 decibéis. Em modelos modernos com ANC ativo, a redução chega facilmente a 40 ou 50 dB nas frequências graves e médias, exatamente a faixa em que se encontram motores pesados, buzinas abafadas, frenagens bruscas e barulhos mecânicos do próprio carro (como um pneu furado ou falha no freio).
 
-Estudos de segurança viária conduzidos por montadoras, como a pesquisa europeia da Ford sobre distração auditiva, apontaram que motoristas ouvindo música ou áudio em fones de ouvido levam em média **mais de 4 segundos extras** para identificar perigos externos e veículos de emergência em comparação com quem ouve som ambiente na cabine. A 60 km/h, quatro segundos equivalem a mais de **66 metros percorridos sem reação**.
+Estudos de segurança viária conduzidos por montadoras, como a pesquisa europeia da Ford sobre distração auditiva, apontaram que motoristas ouvindo música ou áudio em fones de ouvido levam em média mais de 4 segundos extras para identificar perigos externos e veículos de emergência em comparação com quem ouve som ambiente na cabine. A 60 km/h, quatro segundos equivalem a mais de 66 metros percorridos sem reação.
 
 ---
 
@@ -143,10 +143,10 @@ Se você precisa atender ligações importantes a trabalho ou seguir rotas no Wa
   </figure>
 </div>
 
-1. **Bluetooth nativo da central multimídia:** pareie o celular diretamente ao rádio do carro para ouvir músicas, orientações do GPS e ligações nos alto-falantes das portas, atendendo pelo botão do volante ou comando de voz.
-2. **Android Auto e Apple CarPlay:** espelham mapas e chamadas na tela do painel com comandos por voz (*"Ok Google"* ou *"E aí Siri"*), evitando tirar as mãos do volante.
-3. **Adaptador Bluetooth auxiliar (P2 ou transmissor FM):** se o seu carro for mais antigo e não tiver Bluetooth de fábrica, um receptor Bluetooth simples ligado à entrada P2 (AUX) ou ao acendedor de 12V resolve em minutos por menos de R$ 50.
-4. **Suporte veicular no painel + viva-voz do celular:** fixe o smartphone em local que não bloqueie sua visão do para-brisa, configure a rota antes de dar a partida e use o viva-voz sem segurar o aparelho.
+1. Bluetooth nativo da central multimídia: pareie o celular diretamente ao rádio do carro para ouvir músicas, orientações do GPS e ligações nos alto-falantes das portas, atendendo pelo botão do volante ou comando de voz.
+2. Android Auto e Apple CarPlay: espelham mapas e chamadas na tela do painel com comandos por voz (*"Ok Google"* ou *"E aí Siri"*), evitando tirar as mãos do volante.
+3. Adaptador Bluetooth auxiliar (P2 ou transmissor FM): se o seu carro for mais antigo e não tiver Bluetooth de fábrica, um receptor Bluetooth simples ligado à entrada P2 (AUX) ou ao acendedor de 12V resolve em minutos por menos de R$ 50.
+4. Suporte veicular no painel + viva-voz do celular: fixe o smartphone em local que não bloqueie sua visão do para-brisa, configure a rota antes de dar a partida e use o viva-voz sem segurar o aparelho.
 
 E quando você estiver como passageiro em viagens de carro, ônibus ou avião (fora do volante!), aí sim o fone sem fio brilha. Vale conferir nosso guia sobre se [pode usar fone Bluetooth no avião](/pode-usar-fone-bluetooth-no-aviao/) e nossa seleção dos [melhores fones de ouvido sem fio](/melhores-fones-de-ouvidos-sem-fio/) para viagens longas.
 
@@ -154,18 +154,18 @@ E quando você estiver como passageiro em viagens de carro, ônibus ou avião (f
 
 ## A fiscalização precisa abordar o carro para aplicar a multa?
 
-**Não necessariamente.** Segundo as fichas do Manual Brasileiro de Fiscalização de Trânsito (MBFT), a infração do Art. 252, inciso VI, pode ser autuada **sem abordagem** sempre que o agente visualizar claramente o condutor usando o fone nos ouvidos com o veículo em movimento e registrar a observação detalhada no auto de infração.
+Não necessariamente. Segundo as fichas do Manual Brasileiro de Fiscalização de Trânsito (MBFT), a infração do Art. 252, inciso VI, pode ser autuada sem abordagem sempre que o agente visualizar claramente o condutor usando o fone nos ouvidos com o veículo em movimento e registrar a observação detalhada no auto de infração.
 
-Por outro lado, a abordagem ajuda a eliminar dúvidas quando há vidros escurecidos ou distância elevada. Caso você receba uma multa injusta (por exemplo, estando usando aparelho auditivo médico ou sem nenhum fone no veículo), você tem direito de apresentar **Defesa Prévia** e **Recurso à JARI**, anexando laudo médico ou apontando falhas de preenchimento na descrição do auto.
+Por outro lado, a abordagem ajuda a eliminar dúvidas quando há vidros escurecidos ou distância elevada. Caso você receba uma multa injusta (por exemplo, estando usando aparelho auditivo médico ou sem nenhum fone no veículo), você tem direito de apresentar Defesa Prévia e Recurso à JARI, anexando laudo médico ou apontando falhas de preenchimento na descrição do auto.
 
-Para motoristas que não cometeram nenhuma outra infração nos últimos 12 meses, a **infração média** (Art. 252, VI) também permite solicitar a conversão da multa em **advertência por escrito** conforme o Art. 267 do CTB.
+Para motoristas que não cometeram nenhuma outra infração nos últimos 12 meses, a infração média (Art. 252, VI) também permite solicitar a conversão da multa em advertência por escrito conforme o Art. 267 do CTB.
 
 ---
 
 ## Perguntas frequentes sobre dirigir com fone de ouvido Bluetooth
 
 ### Qual é o valor da multa por dirigir com fone de ouvido em 2026?
-O valor oficial da infração média prevista no Art. 252, inciso VI, do CTB é de **R$ 130,16**, somando **4 pontos na Carteira Nacional de Habilitação (CNH)**. Se houver manuseio do celular ao mesmo tempo, o valor sobe para **R$ 293,47** e **7 pontos** (infração gravíssima).
+O valor oficial da infração média prevista no Art. 252, inciso VI, do CTB é de R$ 130,16, somando 4 pontos na Carteira Nacional de Habilitação (CNH). Se houver manuseio do celular ao mesmo tempo, o valor sobe para R$ 293,47 e 7 pontos (infração gravíssima).
 
 ### Fone de condução óssea (orelha aberta) pode usar dirigindo?
 Embora os fones de condução óssea deixem o canal auditivo fisicamente aberto para ouvir o ambiente, a legislação brasileira não abre exceção para essa tecnologia no trânsito. Como o dispositivo fica apoiado junto às orelhas e conectado ao celular ou áudio, o motorista continua sujeito à autuação no Art. 252, VI. Para entender onde esse formato realmente faz sentido (como corrida na rua e ciclismo), veja nosso ranking de [melhor fone de ouvido condução óssea](/melhor-fone-de-ouvido-conducao-ossea/).
